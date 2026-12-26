@@ -922,6 +922,14 @@ button { cursor: pointer; border: none; background: none; }
           </label>
         </div>
       </div>
+      <div class="export-card">
+        <h3>Sample Studio &amp; Reset</h3>
+        <p>Load a realistic demo collection (Ohuhu 48 Sweetness + 36 Skin, Copic staples, custom markers &amp; 4 saved blend recipes) or clear back to blank.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:2px;">
+          <button class="pill-btn primary" id="btn-load-sample">Load Sample Data</button>
+          <button class="pill-btn" id="btn-reset-all" style="color:var(--danger);">Reset All</button>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -1093,8 +1101,9 @@ button { cursor: pointer; border: none; background: none; }
       </div>
       <p style="margin:0;font-size:11px;color:var(--text-muted);">Independent studio tool, not affiliated with Copic or Ohuhu. Digital hex swatches approximate physical ink and vary by paper.</p>
     </div>
-    <div class="modal-foot">
-      <button class="pill-btn primary" id="btn-welcome-go">Start Swatching</button>
+    <div class="modal-foot" style="justify-content:space-between;">
+      <button class="pill-btn" id="btn-welcome-fresh">Start Fresh (Blank)</button>
+      <button class="pill-btn primary" id="btn-welcome-sample">Explore Sample Studio</button>
     </div>
   </div>
 </div>
@@ -2545,6 +2554,64 @@ button { cursor: pointer; border: none; background: none; }
     openModal("modal-help");
   });
 
+  
+  function loadSampleStudio() {
+    const sampleOwned = new Set();
+    // Add Ohuhu 48 Sweetness Pastels + Ohuhu 36 Skin / Portrait
+    getKitMarkers("ohuhu-sweet").forEach(m => sampleOwned.add(m.id));
+    getKitMarkers("ohuhu-skin").forEach(m => sampleOwned.add(m.id));
+    // Add Copic Sketch staples
+    ["C:0","C:100","C:E00","C:E02","C:E11","C:E21","C:R20","C:R22","C:R24","C:R27","C:B00","C:B02","C:B24","C:B26","C:Y11","C:Y15","C:YG03","C:YG17","C:G05","C:G28","C:C-1","C:C-3","C:C-5"].forEach(id => {
+      if (markerById(id)) sampleOwned.add(id);
+    });
+
+    // Sample Custom Markers (Arrtx & Caliart)
+    const sampleCustom = [
+      { id: "X:sample1", brand: "Arrtx", code: "R14", newCode: "", oldHon: "", oldOahu: "", oldKaala: "", name: "Coral Rose", hex: "#F28B82", family: "Red", setMask: 0, isCustom: true },
+      { id: "X:sample2", brand: "Caliart", code: "BG12", newCode: "", oldHon: "", oldOahu: "", oldKaala: "", name: "Mint Cream", hex: "#A8E6CF", family: "Blue-Green", setMask: 0, isCustom: true }
+    ];
+    sampleCustom.forEach(c => sampleOwned.add(c.id));
+
+    // Sample Wishlist / Low Ink
+    const sampleWish = new Set(["C:BV00","C:RV02","C:E04","C:BG10","C:V12","C:YR02"].filter(id => markerById(id)));
+
+    // Sample Saved Blending Palettes
+    const samplePalettes = [
+      { name: "Soft Peach Skin", ids: ["C:E00", "C:E02", "C:E11", "C:E21"] },
+      { name: "Rose Petal Blush", ids: ["C:R20", "C:R22", "C:R24", "C:R27"] },
+      { name: "Cozy Ocean Sky", ids: ["C:B00", "C:B02", "C:B24", "C:B26"] },
+      { name: "Botanical Leaf", ids: ["C:YG03", "C:YG17", "C:G05", "C:G28"] }
+    ];
+
+    state.custom = sampleCustom;
+    state.owned = sampleOwned;
+    state.wish = sampleWish;
+    state.palettes = samplePalettes;
+    state.blendIds = ["C:R20", "C:R22", "C:R24", "C:R27"];
+    persist(false);
+    renderLibrary();
+    renderBlender();
+    renderCpPicker();
+    renderMatchResults(document.getElementById("match-hex-input").value);
+    showToast(`Loaded Sample Studio (${state.owned.size} owned, 4 palettes)`);
+  }
+
+  function resetAllData() {
+    if (!confirm("Clear all owned markers, wishlist, custom markers, calibrated hexes, and saved palettes?")) return;
+    state.owned.clear();
+    state.wish.clear();
+    state.custom = [];
+    state.hexMap = {};
+    state.palettes = [];
+    localStorage.setItem(K.edits, "0");
+    persist(false);
+    renderLibrary();
+    renderBlender();
+    renderCpPicker();
+    renderMatchResults(document.getElementById("match-hex-input").value);
+    showToast("Studio reset to blank");
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     applyAppearance(); renderFamilyChips(); updateHeaderCount(); updateBackupReminderUI();
     document.getElementById("ohuhu-code-mode").value = state.ohuhuMode;
@@ -2570,7 +2637,10 @@ button { cursor: pointer; border: none; background: none; }
     document.addEventListener("click", e => { if (!e.target.closest(".theme-wrap")) pop.classList.remove("open"); });
 
     document.getElementById("btn-open-welcome").addEventListener("click", () => openModal("modal-welcome"));
-    document.getElementById("btn-welcome-go").addEventListener("click", () => { localStorage.setItem(K.welcome, "1"); closeModal("modal-welcome"); });
+    document.getElementById("btn-welcome-fresh").addEventListener("click", () => { localStorage.setItem(K.welcome, "1"); closeModal("modal-welcome"); });
+    document.getElementById("btn-welcome-sample").addEventListener("click", () => { localStorage.setItem(K.welcome, "1"); loadSampleStudio(); closeModal("modal-welcome"); });
+    document.getElementById("btn-load-sample").addEventListener("click", loadSampleStudio);
+    document.getElementById("btn-reset-all").addEventListener("click", resetAllData);
     document.querySelectorAll("[data-close]").forEach(b => b.addEventListener("click", () => {
       if (b.dataset.close === "modal-welcome") localStorage.setItem(K.welcome, "1");
       closeModal(b.dataset.close);
