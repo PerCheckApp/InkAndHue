@@ -670,7 +670,11 @@ button { cursor: pointer; border: none; background: none; }
               Upload Line Art
               <input type="file" id="cp-file" accept="image/*" style="display:none;">
             </label>
-            <button class="pill-btn" id="btn-cp-demo">Load Demo Page</button>
+            <select id="cp-demo-select" class="select" style="padding:6px 10px;font-size:12px;border-radius:999px;">
+              <option value="mandala">Demo: Botanical Mandala</option>
+              <option value="butterfly">Demo: Stained-Glass Butterfly</option>
+              <option value="cottage">Demo: Cozy Cottage Window</option>
+            </select>
             <button class="pill-btn" id="btn-cp-undo" disabled>Undo</button>
             <button class="pill-btn" id="btn-cp-reset" disabled>Reset</button>
             <button class="pill-btn" id="btn-cp-save" disabled>Save PNG</button>
@@ -1702,84 +1706,310 @@ button { cursor: pointer; border: none; background: none; }
       </button>`).join("");
   }
 
-  function drawDemoColoringPage() {
-    const W = 720, H = 560;
-    cpCanvas.width = W; cpCanvas.height = H;
-    cpCtx.fillStyle = "#FFFFFF";
-    cpCtx.fillRect(0, 0, W, H);
-    cpCtx.strokeStyle = "#181818";
-    cpCtx.lineWidth = 6;
-    cpCtx.lineCap = "round";
-    cpCtx.lineJoin = "round";
+  function buildDemoSvg(kind) {
+    const S = 'stroke="#181818" stroke-linejoin="round" stroke-linecap="round"';
 
-    // Cozy framed backdrop
-    cpCtx.strokeRect(24, 24, W - 48, H - 48);
+    if (kind === "butterfly") {
+      // Symmetrical Stained-Glass Butterfly, Faceted Crystals & Art Nouveau Frame (840x640)
+      const rightWing = `
+        <g id="wing-half">
+          <!-- Forewing base -->
+          <path d="M 426 276 C 470 190, 585 110, 696 126 C 756 135, 766 196, 738 250 C 710 304, 650 342, 560 356 C 494 366, 450 354, 426 334 Z" fill="#FFFFFF" ${S} stroke-width="5"/>
+          <!-- Forewing stained-glass cells -->
+          <path d="M 432 280 C 482 222, 558 176, 620 174 C 608 214, 578 248, 526 268 C 484 284, 452 288, 432 286 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <path d="M 632 164 C 674 146, 718 148, 728 176 C 736 198, 718 228, 686 244 C 656 232, 636 202, 632 164 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <path d="M 434 300 C 482 292, 542 276, 608 242 C 632 268, 646 298, 634 320 C 570 338, 492 342, 434 322 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <path d="M 622 250 C 656 232, 690 246, 706 268 C 694 294, 670 314, 644 320 C 646 294, 638 268, 622 250 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <ellipse cx="678" cy="188" rx="22" ry="15" transform="rotate(-24 678 188)" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <circle cx="534" cy="224" r="18" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <circle cx="568" cy="306" r="16" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <circle cx="712" cy="226" r="10" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <circle cx="676" cy="284" r="11" fill="#FFFFFF" ${S} stroke-width="3.5"/>
 
-    // Table surface line
-    cpCtx.beginPath(); cpCtx.moveTo(24, 415); cpCtx.lineTo(W - 24, 415); cpCtx.stroke();
+          <!-- Hindwing base -->
+          <path d="M 426 338 C 492 344, 594 352, 646 398 C 684 432, 678 494, 632 522 C 584 550, 514 536, 474 484 C 446 446, 432 400, 426 364 Z" fill="#FFFFFF" ${S} stroke-width="5"/>
+          <!-- Hindwing stained-glass cells -->
+          <path d="M 434 354 C 494 360, 566 376, 610 412 C 590 434, 554 446, 514 438 C 474 428, 444 398, 434 354 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <path d="M 516 448 C 556 456, 598 446, 628 424 C 652 448, 650 486, 618 504 C 584 522, 538 508, 516 448 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <path d="M 442 396 C 464 428, 488 448, 508 456 C 516 488, 534 508, 556 518 C 514 522, 474 488, 452 442 C 444 426, 440 410, 442 396 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <circle cx="584" cy="474" r="20" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <circle cx="584" cy="474" r="9" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <circle cx="628" cy="466" r="10" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <circle cx="540" cy="404" r="12" fill="#FFFFFF" ${S} stroke-width="3.5"/>
 
-    // Window & Sun / Clouds in background
-    cpCtx.beginPath(); cpCtx.arc(140, 120, 48, 0, Math.PI * 2); cpCtx.fillStyle = "#FFFFFF"; cpCtx.fill(); cpCtx.stroke();
-    cpCtx.beginPath(); cpCtx.arc(540, 118, 34, 0, Math.PI * 2); cpCtx.arc(578, 112, 40, 0, Math.PI * 2); cpCtx.arc(616, 122, 30, 0, Math.PI * 2);
-    cpCtx.closePath(); cpCtx.fill(); cpCtx.stroke();
+          <!-- Antenna -->
+          <path d="M 426 232 C 442 186, 468 158, 496 156" fill="none" ${S} stroke-width="4.5"/>
+          <circle cx="498" cy="156" r="7" fill="#FFFFFF" ${S} stroke-width="4"/>
 
-    // Teacup saucer
-    cpCtx.beginPath(); cpCtx.ellipse(360, 422, 165, 34, 0, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
+          <!-- Corner Faceted Crystal Cluster (right) -->
+          <g transform="translate(690,468)">
+            <polygon points="34,0 64,26 56,120 12,120 4,26" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+            <polygon points="34,0 64,26 34,42 4,26" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+            <line x1="34" y1="42" x2="34" y2="120" ${S} stroke-width="3.5"/>
+            <polygon points="82,42 104,62 96,120 62,120 66,60" fill="#FFFFFF" ${S} stroke-width="4"/>
+            <polygon points="82,42 104,62 82,74 66,60" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+            <line x1="82" y1="74" x2="80" y2="120" ${S} stroke-width="3.5"/>
+          </g>
 
-    // Teacup handle
-    cpCtx.beginPath(); cpCtx.arc(478, 322, 46, -Math.PI * 0.45, Math.PI * 0.45); cpCtx.stroke();
-    cpCtx.beginPath(); cpCtx.arc(478, 322, 26, -Math.PI * 0.42, Math.PI * 0.42); cpCtx.stroke();
+          <!-- Top-right corner leaf & star -->
+          <path d="M 730 56 C 756 56, 780 76, 784 106 C 754 102, 734 82, 730 56 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <line x1="734" y1="60" x2="778" y2="100" ${S} stroke-width="3"/>
+          <polygon points="628,74 636,92 654,100 636,108 628,126 620,108 602,100 620,92" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        </g>`;
 
-    // Teacup body
-    cpCtx.beginPath();
-    cpCtx.moveTo(240, 260);
-    cpCtx.quadraticCurveTo(245, 418, 360, 418);
-    cpCtx.quadraticCurveTo(475, 418, 480, 260);
-    cpCtx.closePath();
-    cpCtx.fill(); cpCtx.stroke();
-
-    // Decorative band on cup
-    cpCtx.beginPath(); cpCtx.moveTo(246, 315); cpCtx.quadraticCurveTo(360, 336, 474, 315); cpCtx.stroke();
-    cpCtx.beginPath(); cpCtx.moveTo(258, 355); cpCtx.quadraticCurveTo(360, 376, 462, 355); cpCtx.stroke();
-
-    // Heart emblem on cup
-    cpCtx.beginPath();
-    cpCtx.moveTo(360, 365);
-    cpCtx.bezierCurveTo(334, 346, 332, 320, 350, 320);
-    cpCtx.bezierCurveTo(356, 320, 360, 326, 360, 330);
-    cpCtx.bezierCurveTo(360, 326, 364, 320, 370, 320);
-    cpCtx.bezierCurveTo(388, 320, 386, 346, 360, 365);
-    cpCtx.closePath(); cpCtx.fill(); cpCtx.stroke();
-
-    // Cup rim & tea surface
-    cpCtx.beginPath(); cpCtx.ellipse(360, 260, 120, 24, 0, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
-
-    // Botanical leaves & flower sprouting above cup
-    const drawLeaf = (cx, cy, rx, ry, rot) => {
-      cpCtx.save(); cpCtx.translate(cx, cy); cpCtx.rotate(rot);
-      cpCtx.beginPath(); cpCtx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
-      cpCtx.restore();
-    };
-    drawLeaf(270, 200, 44, 22, -0.55);
-    drawLeaf(450, 200, 44, 22, 0.55);
-    drawLeaf(305, 148, 38, 19, -0.95);
-    drawLeaf(415, 148, 38, 19, 0.95);
-
-    // Center flower petals
-    for (let i = 0; i < 6; i++) {
-      const ang = (i * Math.PI) / 3;
-      drawLeaf(360 + Math.cos(ang) * 34, 178 + Math.sin(ang) * 34, 22, 16, ang);
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 640" width="840" height="640">
+        <rect width="840" height="640" fill="#FFFFFF"/>
+        <!-- Art Nouveau Double Frame -->
+        <rect x="20" y="20" width="800" height="600" rx="18" fill="#FFFFFF" ${S} stroke-width="5"/>
+        <rect x="34" y="34" width="772" height="572" rx="12" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <!-- Halo Sunburst behind butterfly -->
+        <circle cx="420" cy="316" r="228" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <circle cx="420" cy="316" r="204" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <!-- Crescent Moon above -->
+        <path d="M 420 56 A 42 42 0 1 0 420 140 A 30 30 0 1 1 420 56 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <circle cx="442" cy="98" r="10" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <!-- Right & Mirrored Left Wings + Crystals -->
+        ${rightWing}
+        <g transform="translate(840,0) scale(-1,1)">${rightWing}</g>
+        <!-- Butterfly Body (center, drawn on top for crisp overlap) -->
+        <ellipse cx="420" cy="244" rx="16" ry="15" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <ellipse cx="420" cy="296" rx="18" ry="42" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <path d="M 404 332 C 402 396, 408 456, 420 474 C 432 456, 438 396, 436 332 Z" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <line x1="404" y1="364" x2="436" y2="364" ${S} stroke-width="3.5"/>
+        <line x1="406" y1="396" x2="434" y2="396" ${S} stroke-width="3.5"/>
+        <line x1="409" y1="428" x2="431" y2="428" ${S} stroke-width="3.5"/>
+        <!-- Center Bottom Diamond Jewel -->
+        <polygon points="420,516 456,554 420,592 384,554" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <polygon points="420,532 440,554 420,576 400,554" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+      </svg>`;
     }
-    cpCtx.beginPath(); cpCtx.arc(360, 178, 20, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
 
-    state.cpBaseImg = cpCtx.getImageData(0, 0, W, H);
-    state.cpUndo = [];
-    state.cpUsedIds = [];
-    updateCpButtons();
-    renderCpUsed();
+    if (kind === "cottage") {
+      // Cozy Cottage Window Scene with Clipped Sky, Draped Curtains, Potted Monstera, Books & Teacup (840x640)
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 640" width="840" height="640">
+        <defs>
+          <clipPath id="win-clip">
+            <path d="M 210 430 L 210 230 A 210 185 0 0 1 630 230 L 630 430 Z"/>
+          </clipPath>
+          <clipPath id="mug-clip">
+            <path d="M 500 398 L 598 398 L 590 486 C 588 498, 510 498, 508 486 Z"/>
+          </clipPath>
+          <clipPath id="pot-clip">
+            <polygon points="240,396 360,396 344,492 256,492"/>
+          </clipPath>
+        </defs>
+        <rect width="840" height="640" fill="#FFFFFF"/>
+        <!-- Outer Room Frame -->
+        <rect x="20" y="20" width="800" height="600" rx="14" fill="#FFFFFF" ${S} stroke-width="5"/>
+        <!-- Subtle Wallpaper Stripes (left & right walls) -->
+        <line x1="90" y1="20" x2="90" y2="492" ${S} stroke-width="3"/>
+        <line x1="150" y1="20" x2="150" y2="492" ${S} stroke-width="3"/>
+        <line x1="690" y1="20" x2="690" y2="492" ${S} stroke-width="3"/>
+        <line x1="750" y1="20" x2="750" y2="492" ${S} stroke-width="3"/>
+
+        <!-- Outer Arched Window Frame -->
+        <path d="M 192 444 L 192 230 A 228 202 0 0 1 648 230 L 648 444 Z" fill="#FFFFFF" ${S} stroke-width="5"/>
+
+        <!-- Clipped Outdoor Landscape inside Window -->
+        <g clip-path="url(#win-clip)">
+          <rect x="200" y="40" width="440" height="400" fill="#FFFFFF"/>
+          <!-- Sun / Moon -->
+          <circle cx="322" cy="146" r="38" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <circle cx="322" cy="146" r="24" fill="#FFFFFF" ${S} stroke-width="3"/>
+          <!-- Clean Puffy Cloud (single closed contour, zero internal lines) -->
+          <path d="M 442 184 L 566 184 C 582 184, 592 172, 592 158 C 592 144, 581 133, 567 133 C 564 114, 548 100, 528 100 C 512 100, 498 109, 492 122 C 487 118, 480 116, 472 116 C 455 116, 442 129, 442 146 C 430 148, 422 158, 422 168 C 422 178, 430 184, 442 184 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <!-- Rolling Hills -->
+          <path d="M 190 330 Q 320 264 460 326 Q 560 282 650 324 L 650 440 L 190 440 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <path d="M 190 368 Q 340 318 490 364 Q 580 342 650 368 L 650 440 L 190 440 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+          <!-- Distant Tiny Cottage -->
+          <rect x="444" y="274" width="46" height="36" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <polygon points="436,274 467,246 498,274" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+          <rect x="461" y="290" width="12" height="20" fill="#FFFFFF" ${S} stroke-width="3"/>
+        </g>
+
+        <!-- Window Arch Inner Border & Mullions -->
+        <path d="M 210 430 L 210 230 A 210 185 0 0 1 630 230 L 630 430 Z" fill="none" ${S} stroke-width="4.5"/>
+        <rect x="414" y="45" width="12" height="385" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <rect x="210" y="232" width="420" height="12" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+
+        <!-- Left & Right Draped Curtains -->
+        <path d="M 118 40 L 246 40 C 236 155, 224 235, 198 312 L 222 492 L 118 492 Z" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <path d="M 152 40 C 154 150, 152 240, 166 312 L 154 492" fill="none" ${S} stroke-width="3.5"/>
+        <path d="M 188 40 C 186 150, 180 238, 182 312 L 190 492" fill="none" ${S} stroke-width="3.5"/>
+        <rect x="116" y="302" width="88" height="22" rx="10" fill="#FFFFFF" ${S} stroke-width="4"/>
+
+        <path d="M 722 40 L 594 40 C 604 155, 616 235, 642 312 L 618 492 L 722 492 Z" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <path d="M 688 40 C 686 150, 688 240, 674 312 L 686 492" fill="none" ${S} stroke-width="3.5"/>
+        <path d="M 652 40 C 654 150, 660 238, 658 312 L 650 492" fill="none" ${S} stroke-width="3.5"/>
+        <rect x="636" y="302" width="88" height="22" rx="10" fill="#FFFFFF" ${S} stroke-width="4"/>
+
+        <!-- Curtain Rod -->
+        <rect x="102" y="32" width="636" height="16" rx="8" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <circle cx="96" cy="40" r="12" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <circle cx="744" cy="40" r="12" fill="#FFFFFF" ${S} stroke-width="4"/>
+
+        <!-- Wooden Windowsill & Wainscoting Wall Below -->
+        <rect x="20" y="492" width="800" height="128" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <rect x="60" y="532" width="210" height="66" rx="6" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <rect x="315" y="532" width="210" height="66" rx="6" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <rect x="570" y="532" width="210" height="66" rx="6" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+        <rect x="92" y="486" width="656" height="26" rx="8" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+
+        <!-- Stacked Books (Center-Right on Sill) -->
+        <rect x="386" y="456" width="112" height="30" rx="5" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <line x1="402" y1="456" x2="402" y2="486" ${S} stroke-width="3.5"/>
+        <line x1="482" y1="456" x2="482" y2="486" ${S} stroke-width="3.5"/>
+        <rect x="394" y="428" width="96" height="28" rx="5" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <line x1="410" y1="428" x2="410" y2="456" ${S} stroke-width="3.5"/>
+        <line x1="474" y1="428" x2="474" y2="456" ${S} stroke-width="3.5"/>
+        <!-- Small Candle on Books -->
+        <rect x="424" y="382" width="36" height="46" rx="4" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <path d="M 442 350 C 452 364, 452 378, 442 380 C 432 378, 432 364, 442 350 Z" fill="#FFFFFF" ${S} stroke-width="3.5"/>
+
+        <!-- Ceramic Mug (handle drawn BEFORE cup body so it attaches cleanly!) -->
+        <path d="M 590 412 C 626 412, 626 468, 588 468" fill="none" ${S} stroke-width="14"/>
+        <path d="M 590 412 C 626 412, 626 468, 588 468" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+        <path d="M 500 398 L 598 398 L 590 486 C 588 498, 510 498, 508 486 Z" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <!-- Clipped Decorative Band on Mug -->
+        <g clip-path="url(#mug-clip)">
+          <line x1="496" y1="426" x2="602" y2="426" ${S} stroke-width="3.5"/>
+          <line x1="496" y1="464" x2="602" y2="464" ${S} stroke-width="3.5"/>
+          <polygon points="524,426 538,445 524,464 510,445" fill="#FFFFFF" ${S} stroke-width="3"/>
+          <polygon points="550,426 564,445 550,464 536,445" fill="#FFFFFF" ${S} stroke-width="3"/>
+          <polygon points="576,426 590,445 576,464 562,445" fill="#FFFFFF" ${S} stroke-width="3"/>
+        </g>
+        <path d="M 500 398 L 598 398 L 590 486 C 588 498, 510 498, 508 486 Z" fill="none" ${S} stroke-width="4.5"/>
+        <ellipse cx="549" cy="398" rx="49" ry="11" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <!-- Cozy Steam Swirls -->
+        <path d="M 532 374 C 524 360, 540 348, 532 334" fill="none" ${S} stroke-width="3.5"/>
+        <path d="M 564 374 C 556 360, 572 348, 564 334" fill="none" ${S} stroke-width="3.5"/>
+
+        <!-- Lush Potted Plant (Left on Sill) -->
+        <!-- Leaves behind pot rim -->
+        <path d="M 300 376 C 242 342, 206 286, 224 252 C 254 254, 294 294, 300 376 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <line x1="230" y1="260" x2="294" y2="366" ${S} stroke-width="3"/>
+        <path d="M 300 376 C 358 342, 394 286, 376 252 C 346 254, 306 294, 300 376 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <line x1="370" y1="260" x2="306" y2="366" ${S} stroke-width="3"/>
+        <path d="M 300 376 C 266 306, 272 232, 300 206 C 328 232, 334 306, 300 376 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <line x1="300" y1="216" x2="300" y2="368" ${S} stroke-width="3"/>
+        <path d="M 288 378 C 232 372, 198 344, 202 318 C 234 316, 268 338, 288 378 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <path d="M 312 378 C 368 372, 402 344, 398 318 C 366 316, 332 338, 312 378 Z" fill="#FFFFFF" ${S} stroke-width="4"/>
+        <!-- Ceramic Pot with Clipped Zigzag -->
+        <polygon points="240,396 360,396 344,492 256,492" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+        <g clip-path="url(#pot-clip)">
+          <polyline points="236,444 260,420 284,444 308,420 332,444 356,420 370,434" fill="none" ${S} stroke-width="3.5"/>
+          <polyline points="236,470 260,446 284,470 308,446 332,470 356,446 370,460" fill="none" ${S} stroke-width="3.5"/>
+        </g>
+        <polygon points="240,396 360,396 344,492 256,492" fill="none" ${S} stroke-width="4.5"/>
+        <rect x="230" y="376" width="140" height="22" rx="7" fill="#FFFFFF" ${S} stroke-width="4.5"/>
+      </svg>`;
+    }
+
+    // Default: 12-Fold Botanical Floral Mandala (800x800, 150+ mathematically aligned regions)
+    const cx = 400, cy = 400;
+    const p = (r, deg) => {
+      const rad = (deg * Math.PI) / 180;
+      return [+(cx + r * Math.cos(rad)).toFixed(2), +(cy + r * Math.sin(rad)).toFixed(2)];
+    };
+    let els = [];
+    // Outer decorative frame + corner blossoms
+    els.push(`<rect x="18" y="18" width="764" height="764" rx="20" fill="#FFFFFF" ${S} stroke-width="5"/>`);
+    els.push(`<rect x="32" y="32" width="736" height="736" rx="14" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+    [[82,82],[718,82],[82,718],[718,718]].forEach(([bx,by]) => {
+      for (let i = 0; i < 4; i++) {
+        const a = i * 90 + 45;
+        const rad = a * Math.PI / 180;
+        els.push(`<ellipse cx="${(bx + Math.cos(rad)*18).toFixed(1)}" cy="${(by + Math.sin(rad)*18).toFixed(1)}" rx="18" ry="10" transform="rotate(${a} ${(bx + Math.cos(rad)*18).toFixed(1)} ${(by + Math.sin(rad)*18).toFixed(1)})" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+      }
+      els.push(`<circle cx="${bx}" cy="${by}" r="12" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+    });
+
+    // Ring 1 (outermost): 24 pointed scallops
+    for (let i = 0; i < 24; i++) {
+      const a = i * 15;
+      const [x1,y1] = p(314, a - 7.5), [x2,y2] = p(314, a + 7.5), [xt,yt] = p(366, a);
+      const [c1x,c1y] = p(348, a - 6), [c2x,c2y] = p(348, a + 6);
+      els.push(`<path d="M ${x1} ${y1} Q ${c1x} ${c1y} ${xt} ${yt} Q ${c2x} ${c2y} ${x2} ${y2} Z" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+    }
+    els.push(`<circle cx="${cx}" cy="${cy}" r="316" fill="#FFFFFF" ${S} stroke-width="4.5"/>`);
+    els.push(`<circle cx="${cx}" cy="${cy}" r="292" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+
+    // Ring 2: 24 alternating beads & diamonds inside band
+    for (let i = 0; i < 24; i++) {
+      const a = i * 15;
+      const [mx,my] = p(304, a);
+      if (i % 2 === 0) {
+        els.push(`<circle cx="${mx}" cy="${my}" r="9" fill="#FFFFFF" ${S} stroke-width="3"/>`);
+      } else {
+        const [a1,b1] = p(313, a), [a2,b2] = p(304, a + 2.4), [a3,b3] = p(295, a), [a4,b4] = p(304, a - 2.4);
+        els.push(`<polygon points="${a1},${b1} ${a2},${b2} ${a3},${b3} ${a4},${b4}" fill="#FFFFFF" ${S} stroke-width="3"/>`);
+      }
+    }
+
+    // Ring 3: 12 large outer lotus petals (offset 15 deg)
+    for (let i = 0; i < 12; i++) {
+      const a = i * 30 + 15;
+      const [x1,y1] = p(198, a - 14), [x2,y2] = p(198, a + 14), [xt,yt] = p(290, a);
+      const [c1x,c1y] = p(262, a - 16), [c2x,c2y] = p(262, a + 16);
+      els.push(`<path d="M ${x1} ${y1} C ${c1x} ${c1y}, ${c1x} ${c1y}, ${xt} ${yt} C ${c2x} ${c2y}, ${c2x} ${c2y}, ${x2} ${y2} Z" fill="#FFFFFF" ${S} stroke-width="4"/>`);
+      const [ix1,iy1] = p(214, a - 8), [ix2,iy2] = p(214, a + 8), [ixt,iyt] = p(270, a);
+      els.push(`<path d="M ${ix1} ${iy1} Q ${ixt} ${iyt} ${ix2} ${iy2} Z" fill="#FFFFFF" ${S} stroke-width="3"/>`);
+    }
+
+    // Ring 4: 12 primary lotus petals (0, 30, 60...)
+    for (let i = 0; i < 12; i++) {
+      const a = i * 30;
+      const [x1,y1] = p(150, a - 15), [x2,y2] = p(150, a + 15), [xt,yt] = p(274, a);
+      const [c1x,c1y] = p(230, a - 20), [c2x,c2y] = p(230, a + 20);
+      els.push(`<path d="M ${x1} ${y1} C ${c1x} ${c1y}, ${c1x} ${c1y}, ${xt} ${yt} C ${c2x} ${c2y}, ${c2x} ${c2y}, ${x2} ${y2} Z" fill="#FFFFFF" ${S} stroke-width="4"/>`);
+      const [dx,dy] = p(222, a);
+      els.push(`<circle cx="${dx}" cy="${dy}" r="14" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+    }
+
+    // Ring 5: Middle scalloped medallion
+    els.push(`<circle cx="${cx}" cy="${cy}" r="168" fill="#FFFFFF" ${S} stroke-width="4.5"/>`);
+    els.push(`<circle cx="${cx}" cy="${cy}" r="144" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+    for (let i = 0; i < 24; i++) {
+      const a = i * 15;
+      const [x1,y1] = p(144, a), [x2,y2] = p(168, a);
+      els.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" ${S} stroke-width="3"/>`);
+    }
+
+    // Ring 6: 12 inner teardrop petals
+    for (let i = 0; i < 12; i++) {
+      const a = i * 30;
+      const [x1,y1] = p(64, a - 13), [x2,y2] = p(64, a + 13), [xt,yt] = p(140, a);
+      const [c1x,c1y] = p(116, a - 18), [c2x,c2y] = p(116, a + 18);
+      els.push(`<path d="M ${x1} ${y1} Q ${c1x} ${c1y} ${xt} ${yt} Q ${c2x} ${c2y} ${x2} ${y2} Z" fill="#FFFFFF" ${S} stroke-width="4"/>`);
+      const [px,py] = p(104, a);
+      els.push(`<circle cx="${px}" cy="${py}" r="9" fill="#FFFFFF" ${S} stroke-width="3"/>`);
+    }
+
+    // Center Rosette
+    els.push(`<circle cx="${cx}" cy="${cy}" r="64" fill="#FFFFFF" ${S} stroke-width="4.5"/>`);
+    for (let i = 0; i < 8; i++) {
+      const a = i * 45;
+      const [x1,y1] = p(24, a - 18), [x2,y2] = p(24, a + 18), [xt,yt] = p(60, a);
+      els.push(`<path d="M ${x1} ${y1} Q ${xt} ${yt} ${x2} ${y2} Z" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+    }
+    els.push(`<circle cx="${cx}" cy="${cy}" r="24" fill="#FFFFFF" ${S} stroke-width="4"/>`);
+    els.push(`<circle cx="${cx}" cy="${cy}" r="10" fill="#FFFFFF" ${S} stroke-width="3.5"/>`);
+
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+      <rect width="800" height="800" fill="#FFFFFF"/>
+      ${els.join("")}
+    </svg>`;
   }
 
-  function loadColoringImage(src) {
+  function drawDemoColoringPage(kind) {
+    const sel = document.getElementById("cp-demo-select");
+    const chosen = kind || (sel ? sel.value : "mandala");
+    const svgStr = buildDemoSvg(chosen);
+    const dataUrl = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgStr);
+    loadColoringImage(dataUrl, true);
+  }
+
+  function loadColoringImage(src, silent) {
     const img = new Image();
     img.onload = () => {
       const maxDim = 960;
@@ -1794,7 +2024,7 @@ button { cursor: pointer; border: none; background: none; }
       state.cpUsedIds = [];
       updateCpButtons();
       renderCpUsed();
-      showToast("Coloring page loaded — tap any white area to fill!");
+      if (!silent) showToast("Coloring page loaded — tap any white area to fill!");
     };
     img.src = src;
   }
@@ -2147,7 +2377,7 @@ button { cursor: pointer; border: none; background: none; }
       title: "Coloring Page Tap-to-Fill Preview",
       body: `<p style="margin:0;">Test your marker palette digitally before coloring real paper!</p>
         <ul style="margin:0;padding-left:18px;display:grid;gap:6px;font-size:13px;color:var(--text-muted);">
-          <li><strong>Upload Line Art:</strong> Load any black-and-white coloring page (or tap <em>Load Demo Page</em>).</li>
+          <li><strong>Upload Line Art:</strong> Load any black-and-white coloring page (or pick one of the 3 built-in <em>Demo</em> pages).</li>
           <li><strong>Tap to Fill:</strong> Pick a marker on the right and tap any enclosed white area to flood-fill it.</li>
           <li><strong>Tolerance Slider:</strong> Increase slightly if edges leave thin white halos; decrease if ink leaks through faint lines.</li>
           <li><strong>Used Markers Strip:</strong> Automatically records every code you used—tap <em>Save PNG</em> to keep your color test.</li>
@@ -2396,7 +2626,7 @@ button { cursor: pointer; border: none; background: none; }
       const f = e.target.files[0]; if (!f) return;
       const r = new FileReader(); r.onload = () => loadColoringImage(r.result); r.readAsDataURL(f); e.target.value = "";
     });
-    document.getElementById("btn-cp-demo").addEventListener("click", () => { drawDemoColoringPage(); showToast("Demo coloring page loaded!"); });
+    document.getElementById("cp-demo-select").addEventListener("change", e => { drawDemoColoringPage(e.target.value); showToast("Loaded " + e.target.options[e.target.selectedIndex].text); });
     document.getElementById("btn-cp-undo").addEventListener("click", () => {
       if (!state.cpUndo.length) return;
       cpCtx.putImageData(state.cpUndo.pop(), 0, 0);
