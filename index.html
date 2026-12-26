@@ -449,6 +449,37 @@ button { cursor: pointer; border: none; background: none; }
   }
   .toast { bottom: calc(78px + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* Compact Library Filter Card */
+.lib-filter-card { padding: 12px 14px; margin-bottom: 12px; }
+.lib-top-controls { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 10px; }
+.lib-select-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.lib-select-row .select { width: 100%; min-width: 0; padding: 8px 10px; font-size: 13px; }
+@media (min-width: 768px) {
+  .lib-top-controls { grid-template-columns: 1.6fr 1fr; align-items: center; }
+}
+
+.chip-row.scroll-row {
+  flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  padding-bottom: 2px; margin-bottom: 10px;
+}
+.chip-row.scroll-row::-webkit-scrollbar { display: none; }
+.chip-row.scroll-row .chip { flex-shrink: 0; }
+
+.lib-action-row {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+}
+.lib-drawer {
+  display: none; margin-top: 10px; padding: 10px 12px;
+  border-radius: var(--radius-sm); background: var(--surface-2); border: 1px solid var(--border);
+}
+.lib-drawer.open { display: grid; gap: 10px; }
+.lib-drawer-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.lib-drawer-sets { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.lib-footer-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border);
+}
 </style>
 </head>
 <body>
@@ -497,51 +528,71 @@ button { cursor: pointer; border: none; background: none; }
 <main class="main">
   <!-- ===== TAB 1: SWATCH LIBRARY ===== -->
   <section id="tab-library" class="panel active">
-    <div class="card" style="margin-bottom:14px;">
-      <div class="controls-row">
-        <input type="search" id="lib-search" class="input search-input" placeholder="Search any code (Honolulu, Oahu, Kaala, 2025 New, Copic) or name...">
-        <select id="lib-brand" class="select">
-          <option value="all">All Brands (901+)</option>
-          <option value="Copic">Copic Sketch (358)</option>
-          <option value="Ohuhu">Ohuhu All Lines (543)</option>
-          <option value="Ohuhu-Honolulu">Ohuhu Honolulu (364)</option>
-          <option value="Ohuhu-Oahu">Ohuhu Oahu (321)</option>
-          <option value="Ohuhu-Kaala">Ohuhu Kaala (185)</option>
-          <option value="Custom">Custom Markers</option>
-        </select>
-        <select id="lib-status" class="select">
-          <option value="all">All Status</option>
-          <option value="owned">Owned Only</option>
-          <option value="wish">Wishlist / Low Ink</option>
-          <option value="missing">Not Owned</option>
-        </select>
-        <select id="ohuhu-code-mode" class="select" title="Ohuhu cap code display">
-          <option value="honolulu">Ohuhu: Honolulu Classic</option>
-          <option value="new">Ohuhu: 2025 New Codes</option>
-          <option value="oahu">Ohuhu: Oahu Classic</option>
-          <option value="kaala">Ohuhu: Kaala Classic</option>
-        </select>
+    <div class="card lib-filter-card">
+      <div class="lib-top-controls">
+        <input type="search" id="lib-search" class="input" style="width:100%;padding:8px 12px;font-size:13.5px;" placeholder="Search code or color name (e.g. R20, RV08, Sakura)...">
+        <div class="lib-select-row">
+          <select id="lib-brand" class="select">
+            <option value="all">All Brands (901+)</option>
+            <option value="Copic">Copic Sketch (358)</option>
+            <option value="Ohuhu">Ohuhu All (543)</option>
+            <option value="Ohuhu-Honolulu">Honolulu (364)</option>
+            <option value="Ohuhu-Oahu">Oahu (321)</option>
+            <option value="Ohuhu-Kaala">Kaala (185)</option>
+            <option value="Custom">Custom</option>
+          </select>
+          <select id="lib-status" class="select">
+            <option value="all">All Status</option>
+            <option value="owned">Owned Only</option>
+            <option value="wish">Wishlist / Low Ink</option>
+            <option value="missing">Not Owned</option>
+          </select>
+        </div>
       </div>
-      <div class="chip-row" id="family-chips"></div>
-      <div class="sets-bar">
-        <button class="set-btn advisor-cta" id="btn-open-advisor">&#128269; Set Duplicate Advisor</button>
-        <strong>Quick Check-Off:</strong><button type="button" class="help-btn" data-help="quicksets" title="How Quick Sets & Set Advisor work" aria-label="Quick Sets info">?</button>
-        <button class="set-btn" data-set="ohuhu-sweet">Ohuhu 48 Sweetness</button>
-        <button class="set-btn" data-set="ohuhu-bloss">Ohuhu 48 Blossoming</button>
-        <button class="set-btn" data-set="ohuhu-mid">Ohuhu 48 Mid-Tones</button>
-        <button class="set-btn" data-set="ohuhu-104">Ohuhu 104</button>
-        <button class="set-btn" data-set="ohuhu-120">Ohuhu 120</button>
-        <button class="set-btn" data-set="ohuhu-168">Ohuhu 168</button>
-        <button class="set-btn" data-set="ohuhu-320">Ohuhu 320</button>
-        <button class="set-btn" data-set="ohuhu-skin">Ohuhu 36 Skin</button>
-        <button class="set-btn" data-set="ohuhu-grey">Ohuhu 36 Grey</button>
-        <button class="set-btn" data-set="copic-12">Copic 12 Basic</button>
-        <button class="set-btn" data-set="copic-skin">Copic Skin</button>
-        <button class="set-btn" data-set="copic-grays">Copic Grays</button>
+
+      <div class="chip-row scroll-row" id="family-chips"></div>
+
+      <div class="lib-action-row">
+        <button class="pill-btn primary" id="btn-open-advisor" style="padding:6px 12px;font-size:12px;">&#128269; Set Advisor</button>
+        <button class="pill-btn" id="btn-toggle-drawer" style="padding:6px 12px;font-size:12px;" aria-expanded="false">&#9889; Quick Sets &amp; Codes &#9662;</button>
+        <button type="button" class="help-btn" data-help="library" title="How Swatch Library works" aria-label="Swatch Library info" style="margin-left:auto;">?</button>
       </div>
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+
+      <div class="lib-drawer" id="lib-drawer">
+        <div class="lib-drawer-row">
+          <label for="ohuhu-code-mode" style="font-size:12px;font-weight:700;color:var(--text-muted);">Ohuhu Cap Codes:</label>
+          <select id="ohuhu-code-mode" class="select" style="padding:6px 10px;font-size:12px;flex:1;min-width:170px;" title="Ohuhu cap code display">
+            <option value="honolulu">Honolulu Classic</option>
+            <option value="new">2025 New Codes</option>
+            <option value="oahu">Oahu Classic</option>
+            <option value="kaala">Kaala Classic</option>
+          </select>
+        </div>
+        <div>
+          <div style="display:flex;align-items:center;margin-bottom:6px;">
+            <strong style="font-size:11.5px;color:var(--text-muted);">QUICK CHECK-OFF RETAIL SETS</strong>
+            <button type="button" class="help-btn" data-help="quicksets" title="How Quick Sets work" aria-label="Quick Sets info">?</button>
+          </div>
+          <div class="lib-drawer-sets">
+            <button class="set-btn" data-set="ohuhu-sweet">Ohuhu 48 Sweetness</button>
+            <button class="set-btn" data-set="ohuhu-bloss">Ohuhu 48 Blossoming</button>
+            <button class="set-btn" data-set="ohuhu-mid">Ohuhu 48 Mid-Tones</button>
+            <button class="set-btn" data-set="ohuhu-104">Ohuhu 104</button>
+            <button class="set-btn" data-set="ohuhu-120">Ohuhu 120</button>
+            <button class="set-btn" data-set="ohuhu-168">Ohuhu 168</button>
+            <button class="set-btn" data-set="ohuhu-320">Ohuhu 320</button>
+            <button class="set-btn" data-set="ohuhu-skin">Ohuhu 36 Skin</button>
+            <button class="set-btn" data-set="ohuhu-grey">Ohuhu 36 Grey</button>
+            <button class="set-btn" data-set="copic-12">Copic 12 Basic</button>
+            <button class="set-btn" data-set="copic-skin">Copic Skin</button>
+            <button class="set-btn" data-set="copic-grays">Copic Grays</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lib-footer-row">
         <div style="font-size:12px;color:var(--text-muted);" id="lib-summary">Showing 0 markers</div>
-        <button type="button" class="pill-btn" style="padding:4px 10px;font-size:11px;" data-help="library">? How Swatch Library Works</button>
+        <div style="font-size:11px;color:var(--text-muted);" id="lib-code-pill">Ohuhu: Honolulu</div>
       </div>
     </div>
     <div class="swatch-grid" id="swatch-grid"></div>
@@ -2443,10 +2494,24 @@ button { cursor: pointer; border: none; background: none; }
       document.getElementById(id).addEventListener("input", () => { state.limit = 60; renderLibrary(); });
       document.getElementById(id).addEventListener("change", () => { state.limit = 60; renderLibrary(); });
     });
+    function updateCodePill() {
+      const labels = { honolulu: "Ohuhu: Honolulu", new: "Ohuhu: 2025 New", oahu: "Ohuhu: Oahu", kaala: "Ohuhu: Kaala" };
+      const el = document.getElementById("lib-code-pill");
+      if (el) el.textContent = labels[state.ohuhuMode] || "Ohuhu: Honolulu";
+    }
+    updateCodePill();
     document.getElementById("ohuhu-code-mode").addEventListener("change", e => {
       state.ohuhuMode = e.target.value;
+      updateCodePill();
       persist(false); renderLibrary(); renderBlender(); renderCpActiveMarker(); renderCpPicker();
       renderMatchResults(document.getElementById("match-hex-input").value);
+    });
+    const drawerBtn = document.getElementById("btn-toggle-drawer");
+    const drawerEl = document.getElementById("lib-drawer");
+    drawerBtn.addEventListener("click", () => {
+      const open = drawerEl.classList.toggle("open");
+      drawerBtn.setAttribute("aria-expanded", String(open));
+      drawerBtn.innerHTML = open ? "&#9889; Quick Sets &amp; Codes &#9652;" : "&#9889; Quick Sets &amp; Codes &#9662;";
     });
     document.getElementById("family-chips").addEventListener("click", e => {
       const b = e.target.closest("[data-fam]");
