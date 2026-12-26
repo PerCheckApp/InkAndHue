@@ -1,4 +1,4 @@
-const CACHE_NAME = 'inkandhue-v1-6';
+const CACHE_NAME = 'inkandhue-v1-8';
 const CORE_ASSETS = [
   './',
   './index.html',
