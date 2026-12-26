@@ -19,6 +19,7 @@
     document.documentElement.classList.add('ios-standalone');
   }
 </script>
+
 <style>
 /* ===== THEME & MODE TOKENS ===== */
 :root {
@@ -49,129 +50,39 @@
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-/* Color Style: Matcha Sage */
 [data-theme="sage"] {
-  --bg: #F5F7F4;
-  --surface: #FFFFFF;
-  --surface-2: #EBF0E8;
-  --surface-3: #DCE5D8;
-  --text: #1A241C;
-  --text-muted: #5A6B5D;
-  --border: #D5DFD1;
-  --accent: #3D7A5A;
-  --accent-hover: #2F6347;
-  --accent-soft: #E1F0E8;
+  --bg: #F5F7F4; --surface: #FFFFFF; --surface-2: #EBF0E8; --surface-3: #DCE5D8;
+  --text: #1A241C; --text-muted: #5A6B5D; --border: #D5DFD1;
+  --accent: #3D7A5A; --accent-hover: #2F6347; --accent-soft: #E1F0E8;
 }
-
-/* Color Style: Slate Ink */
 [data-theme="slate"] {
-  --bg: #F6F8FB;
-  --surface: #FFFFFF;
-  --surface-2: #ECF1F7;
-  --surface-3: #DEE6F0;
-  --text: #141C27;
-  --text-muted: #59677A;
-  --border: #D7E0EC;
-  --accent: #2E64B5;
-  --accent-hover: #235094;
-  --accent-soft: #E3EEFC;
+  --bg: #F6F8FB; --surface: #FFFFFF; --surface-2: #ECF1F7; --surface-3: #DEE6F0;
+  --text: #141C27; --text-muted: #59677A; --border: #D7E0EC;
+  --accent: #2E64B5; --accent-hover: #235094; --accent-soft: #E3EEFC;
 }
-
-/* Color Style: Rose Atelier */
 [data-theme="rose"] {
-  --bg: #FCF7F9;
-  --surface: #FFFFFF;
-  --surface-2: #F6EBF0;
-  --surface-3: #ECDCE4;
-  --text: #271920;
-  --text-muted: #765B67;
-  --border: #E8D5DF;
-  --accent: #B84A76;
-  --accent-hover: #9A3B61;
-  --accent-soft: #FAE6EE;
+  --bg: #FCF7F9; --surface: #FFFFFF; --surface-2: #F6EBF0; --surface-3: #ECDCE4;
+  --text: #271920; --text-muted: #765B67; --border: #E8D5DF;
+  --accent: #B84A76; --accent-hover: #9A3B61; --accent-soft: #FAE6EE;
 }
-
-/* Color Style: Amber Paper */
 [data-theme="amber"] {
-  --bg: #FCF9F0;
-  --surface: #FFFFFF;
-  --surface-2: #F5EEDB;
-  --surface-3: #EAE0C5;
-  --text: #251E14;
-  --text-muted: #72644E;
-  --border: #E6D9BD;
-  --accent: #B86F1A;
-  --accent-hover: #995B12;
-  --accent-soft: #FBF0DC;
+  --bg: #FCF9F0; --surface: #FFFFFF; --surface-2: #F5EEDB; --surface-3: #EAE0C5;
+  --text: #251E14; --text-muted: #72644E; --border: #E6D9BD;
+  --accent: #B86F1A; --accent-hover: #995B12; --accent-soft: #FBF0DC;
 }
 
-/* ===== DARK MODE OVERRIDES ===== */
 [data-mode="dark"] {
-  --bg: #141311;
-  --surface: #1D1B18;
-  --surface-2: #26231F;
-  --surface-3: #322E28;
-  --text: #F2EEE8;
-  --text-muted: #A39B90;
-  --border: #34302A;
-  --accent: #E27A53;
-  --accent-hover: #EE8C68;
-  --accent-soft: #38231B;
-  --accent-text: #14110E;
-  --ok: #5AC493;
-  --ok-soft: #1B3328;
-  --warn: #E8A948;
-  --warn-soft: #362A16;
-  --danger: #EA6A5E;
-  --danger-soft: #3A1D1B;
-  --shadow-sm: 0 1px 4px rgba(0,0,0,.35);
-  --shadow-md: 0 10px 28px rgba(0,0,0,.45);
-  --shadow-lg: 0 22px 54px rgba(0,0,0,.65);
+  --bg: #141311; --surface: #1D1B18; --surface-2: #26231F; --surface-3: #322E28;
+  --text: #F2EEE8; --text-muted: #A39B90; --border: #34302A;
+  --accent: #E27A53; --accent-hover: #EE8C68; --accent-soft: #38231B; --accent-text: #14110E;
+  --ok: #5AC493; --ok-soft: #1B3328; --warn: #E8A948; --warn-soft: #362A16;
+  --danger: #EA6A5E; --danger-soft: #3A1D1B;
+  --shadow-sm: 0 1px 4px rgba(0,0,0,.35); --shadow-md: 0 10px 28px rgba(0,0,0,.45); --shadow-lg: 0 22px 54px rgba(0,0,0,.65);
 }
-
-[data-mode="dark"][data-theme="sage"] {
-  --bg: #111613;
-  --surface: #18201B;
-  --surface-2: #212B25;
-  --surface-3: #2C3831;
-  --border: #2D3B32;
-  --accent: #66B98C;
-  --accent-hover: #7DCAA0;
-  --accent-soft: #1B3326;
-}
-
-[data-mode="dark"][data-theme="slate"] {
-  --bg: #0F141C;
-  --surface: #161E29;
-  --surface-2: #1E2836;
-  --surface-3: #283547;
-  --border: #2A374A;
-  --accent: #639CF0;
-  --accent-hover: #7EB0F7;
-  --accent-soft: #192A42;
-}
-
-[data-mode="dark"][data-theme="rose"] {
-  --bg: #171114;
-  --surface: #22191E;
-  --surface-2: #2D2127;
-  --surface-3: #3A2B33;
-  --border: #3D2D35;
-  --accent: #E27BA5;
-  --accent-hover: #EE93B8;
-  --accent-soft: #3B1E2B;
-}
-
-[data-mode="dark"][data-theme="amber"] {
-  --bg: #16130E;
-  --surface: #201C14;
-  --surface-2: #2B251B;
-  --surface-3: #383022;
-  --border: #3C3425;
-  --accent: #E5A046;
-  --accent-hover: #F0B260;
-  --accent-soft: #3A2B16;
-}
+[data-mode="dark"][data-theme="sage"]  { --bg:#111613; --surface:#18201B; --surface-2:#212B25; --surface-3:#2C3831; --border:#2D3B32; --accent:#66B98C; --accent-hover:#7DCAA0; --accent-soft:#1B3326; }
+[data-mode="dark"][data-theme="slate"] { --bg:#0F141C; --surface:#161E29; --surface-2:#1E2836; --surface-3:#283547; --border:#2A374A; --accent:#639CF0; --accent-hover:#7EB0F7; --accent-soft:#192A42; }
+[data-mode="dark"][data-theme="rose"]  { --bg:#171114; --surface:#22191E; --surface-2:#2D2127; --surface-3:#3A2B33; --border:#3D2D35; --accent:#E27BA5; --accent-hover:#EE93B8; --accent-soft:#3B1E2B; }
+[data-mode="dark"][data-theme="amber"] { --bg:#16130E; --surface:#201C14; --surface-2:#2B251B; --surface-3:#383022; --border:#3C3425; --accent:#E5A046; --accent-hover:#F0B260; --accent-soft:#3A2B16; }
 
 /* ===== BASE & LAYOUT ===== */
 *, *::before, *::after { box-sizing: border-box; }
@@ -184,21 +95,24 @@ button { cursor: pointer; border: none; background: none; }
   background: color-mix(in srgb, var(--surface) 92%, transparent);
   backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
-  padding: 12px 18px;
+  padding: max(12px, env(safe-area-inset-top, 0px)) max(18px, env(safe-area-inset-right, 0px)) 12px max(18px, env(safe-area-inset-left, 0px));
 }
-.header-inner {
-  max-width: 1280px; margin: 0 auto;
-  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-}
+.header-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 10px; }
 .brand-dot {
   width: 34px; height: 34px; border-radius: 10px;
   background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #F2B84B));
-  display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 16px;
-  box-shadow: var(--shadow-sm);
+  display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 16px; box-shadow: var(--shadow-sm);
 }
 .brand h1 { margin: 0; font-family: var(--font-serif); font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
-.brand span { display: block; font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.brand > div > span { display: block; font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.brand-title-row { display: flex; align-items: center; gap: 7px; }
+.brand .offline-badge {
+  display: none; padding: 2px 7px; border-radius: 6px; font-size: 10px; font-weight: 800;
+  background: var(--warn-soft); color: var(--warn); border: 1px solid color-mix(in srgb, var(--warn) 35%, transparent);
+  letter-spacing: .02em;
+}
+.brand .offline-badge.show { display: inline-block; }
 
 .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .pill-btn {
@@ -211,12 +125,32 @@ button { cursor: pointer; border: none; background: none; }
 .pill-btn:active { transform: scale(.97); }
 .pill-btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
 .pill-btn.primary:hover { background: var(--accent-hover); }
+.pill-btn:disabled { opacity: .45; cursor: not-allowed; }
 .icon-btn {
   width: 34px; height: 34px; border-radius: 999px; display: grid; place-items: center;
   background: var(--surface-2); border: 1px solid var(--border); color: var(--text); font-size: 15px;
   transition: background .15s;
 }
 .icon-btn:hover { background: var(--surface-3); }
+
+/* Help (?) Info Buttons */
+.help-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0;
+  background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text-muted); font-size: 11px; font-weight: 800; line-height: 1;
+  vertical-align: middle; margin-left: 5px;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.help-btn:hover { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+
+/* Backup Reminder Dot */
+.backup-dot {
+  display: none; width: 8px; height: 8px; border-radius: 50%;
+  background: #F59E0B; box-shadow: 0 0 0 2px var(--surface);
+  position: absolute; top: 4px; right: 6px;
+}
+.backup-dot.show { display: block; }
 
 /* Theme Popover */
 .theme-wrap { position: relative; }
@@ -237,14 +171,14 @@ button { cursor: pointer; border: none; background: none; }
 .theme-dots { display: flex; gap: 4px; }
 .theme-dots i { width: 12px; height: 12px; border-radius: 50%; display: block; border: 1px solid rgba(0,0,0,.15); }
 
-/* Nav Tabs */
+/* Desktop Nav Tabs */
 .nav-bar {
   max-width: 1280px; margin: 14px auto 0; padding: 0 18px;
   display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
 }
 .nav-bar::-webkit-scrollbar { display: none; }
 .tab-btn {
-  padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
+  position: relative; padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
   color: var(--text-muted); background: transparent; border: 1px solid transparent; white-space: nowrap;
   transition: all .15s;
 }
@@ -255,11 +189,7 @@ button { cursor: pointer; border: none; background: none; }
 .main { max-width: 1280px; margin: 16px auto 64px; padding: 0 18px; }
 .panel { display: none; }
 .panel.active { display: block; }
-
-.card {
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow-sm);
-}
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow-sm); }
 
 /* Controls & Filters */
 .controls-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
@@ -268,7 +198,7 @@ button { cursor: pointer; border: none; background: none; }
   border-radius: var(--radius-sm); padding: 9px 12px; font-size: 14px; outline: none;
 }
 .input:focus, .select:focus { border-color: var(--accent); }
-.search-input { flex: 1; min-width: 210px; }
+.search-input { flex: 1; min-width: 200px; }
 
 .chip-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
 .chip {
@@ -284,17 +214,19 @@ button { cursor: pointer; border: none; background: none; }
   padding: 10px 12px; border-radius: var(--radius-sm); background: var(--surface-2);
   border: 1px solid var(--border); margin-bottom: 14px; font-size: 12px;
 }
-.sets-bar strong { color: var(--text-muted); margin-right: 4px; }
+.sets-bar strong { color: var(--text-muted); margin-right: 2px; }
 .set-btn {
   padding: 4px 10px; border-radius: 999px; background: var(--surface);
   border: 1px solid var(--border); font-size: 12px; font-weight: 600;
 }
 .set-btn:hover { border-color: var(--accent); color: var(--accent); }
+.set-btn.advisor-cta {
+  background: var(--accent); color: var(--accent-text); border-color: var(--accent);
+}
+.set-btn.advisor-cta:hover { background: var(--accent-hover); color: var(--accent-text); }
 
 /* Swatch Grid */
-.swatch-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 12px;
-}
+.swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 12px; }
 .swatch-card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   overflow: hidden; box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
@@ -302,22 +234,19 @@ button { cursor: pointer; border: none; background: none; }
 }
 .swatch-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .swatch-card.is-owned { border-color: var(--ok); }
-.swatch-color {
-  height: 78px; position: relative; display: flex; align-items: flex-end; justify-content: space-between;
-  padding: 8px;
-}
+.swatch-color { height: 78px; position: relative; display: flex; align-items: flex-end; justify-content: space-between; padding: 8px; }
 .swatch-badge {
   font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
-  background: rgba(255,255,255,.86); color: #1a1a1a; backdrop-filter: blur(4px);
+  background: rgba(255,255,255,.88); color: #1a1a1a; backdrop-filter: blur(4px);
 }
 .swatch-edit {
-  width: 24px; height: 24px; border-radius: 50%; background: rgba(255,255,255,.86); color: #1a1a1a;
+  width: 24px; height: 24px; border-radius: 50%; background: rgba(255,255,255,.88); color: #1a1a1a;
   font-size: 12px; display: grid; place-items: center;
 }
 .swatch-body { padding: 10px 11px; flex: 1; display: flex; flex-direction: column; gap: 4px; }
 .swatch-code-row { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
 .swatch-code { font-family: var(--font-mono); font-size: 14px; font-weight: 800; }
-.swatch-alt { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
+.swatch-alt { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .swatch-name { font-size: 12px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .swatch-actions { display: flex; gap: 5px; margin-top: 6px; }
 .mini-btn {
@@ -328,7 +257,6 @@ button { cursor: pointer; border: none; background: none; }
 .mini-btn.owned-on { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
 .mini-btn.wish-on { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
 .mini-icon { flex: 0 0 28px; padding: 5px 0; text-align: center; }
-
 .load-more-wrap { text-align: center; margin-top: 18px; }
 
 /* ===== COLOR MATCHER & EYEDROPPER ===== */
@@ -337,7 +265,7 @@ button { cursor: pointer; border: none; background: none; }
 
 .eye-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 10px; }
 .eye-stage {
-  position: relative; width: 100%; height: clamp(380px, 56vh, 640px);
+  position: relative; width: 100%; height: clamp(360px, 54vh, 620px);
   border-radius: var(--radius-sm); border: 1px dashed var(--border);
   background: repeating-conic-gradient(var(--surface-2) 0% 25%, var(--surface) 0% 50%) 50% / 18px 18px;
   display: flex; align-items: center; justify-content: center; overflow: hidden;
@@ -358,9 +286,7 @@ button { cursor: pointer; border: none; background: none; }
 }
 .eye-loupe canvas { width: 100%; height: 100%; image-rendering: pixelated; display: block; }
 .eye-loupe-cross { position: absolute; inset: 0; pointer-events: none; }
-.eye-loupe-cross::before, .eye-loupe-cross::after {
-  content: ""; position: absolute; background: rgba(255,255,255,.85); box-shadow: 0 0 2px #000;
-}
+.eye-loupe-cross::before, .eye-loupe-cross::after { content: ""; position: absolute; background: rgba(255,255,255,.85); box-shadow: 0 0 2px #000; }
 .eye-loupe-cross::before { left: 50%; top: 36%; bottom: 36%; width: 1.5px; transform: translateX(-50%); }
 .eye-loupe-cross::after { top: 50%; left: 36%; right: 36%; height: 1.5px; transform: translateY(-50%); }
 .eye-loupe-hex {
@@ -369,7 +295,6 @@ button { cursor: pointer; border: none; background: none; }
   padding: 1px 6px; border-radius: 999px; white-space: nowrap;
 }
 
-/* Fullscreen Eyedropper Overlay */
 .eye-fullscreen {
   position: fixed; inset: 0; z-index: 100; background: var(--bg);
   display: none; flex-direction: column; padding: 12px; gap: 10px;
@@ -410,20 +335,61 @@ button { cursor: pointer; border: none; background: none; }
   margin: 12px 0; position: relative; overflow: hidden;
   display: flex; align-items: flex-end; justify-content: space-around; padding: 10px;
 }
-.blend-label {
-  background: rgba(255,255,255,.88); color: #111; font-family: var(--font-mono);
-  font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
-}
+.blend-label { background: rgba(255,255,255,.88); color: #111; font-family: var(--font-mono); font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px; }
 .blend-slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 10px; margin-top: 12px; }
 .saved-palettes { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
 .pal-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px; }
 .pal-strip { height: 26px; border-radius: 6px; display: flex; overflow: hidden; margin: 6px 0; border: 1px solid rgba(0,0,0,.1); }
+
+/* ===== COLORING PAGE TAP-TO-FILL ===== */
+.cp-layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; align-items: start; }
+@media (max-width: 900px) { .cp-layout { grid-template-columns: 1fr; } }
+.cp-stage {
+  position: relative; width: 100%; min-height: 380px; max-height: 620px;
+  border-radius: var(--radius-sm); border: 1px dashed var(--border);
+  background: #ffffff;
+  display: flex; align-items: center; justify-content: center; overflow: hidden;
+  padding: 8px;
+}
+#cp-canvas { max-width: 100%; max-height: 600px; width: auto; height: auto; display: block; cursor: crosshair; touch-action: manipulation; }
+.cp-picker-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); gap: 6px;
+  max-height: 360px; overflow-y: auto; padding-right: 4px; margin-top: 8px;
+}
+.cp-swatch-btn {
+  display: flex; align-items: center; gap: 6px; padding: 5px 7px; border-radius: 8px;
+  background: var(--surface-2); border: 1.5px solid var(--border); text-align: left; font-size: 11px;
+  transition: border-color .12s, transform .1s;
+}
+.cp-swatch-btn:hover { border-color: var(--accent); }
+.cp-swatch-btn.active { border-color: var(--accent); background: var(--accent-soft); }
+.cp-swatch-dot { width: 18px; height: 18px; border-radius: 5px; border: 1px solid rgba(0,0,0,.18); flex-shrink: 0; }
+.cp-active-bar {
+  display: flex; align-items: center; gap: 10px; padding: 9px 11px; border-radius: var(--radius-sm);
+  background: var(--surface-2); border: 1px solid var(--border); margin-bottom: 10px;
+}
+
+/* ===== SET DUPLICATE ADVISOR ===== */
+.adv-list { display: grid; gap: 10px; margin-top: 10px; }
+.adv-card {
+  padding: 12px; border-radius: var(--radius-sm); background: var(--surface-2);
+  border: 1px solid var(--border); display: grid; gap: 8px;
+}
+.adv-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.adv-bar { height: 8px; border-radius: 999px; background: var(--surface-3); overflow: hidden; display: flex; }
+.adv-bar-new { background: var(--ok); height: 100%; transition: width .25s; }
+.adv-bar-dup { background: var(--warn); height: 100%; transition: width .25s; }
+.adv-pills { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 11.5px; font-weight: 700; }
+.pill-ok { padding: 2px 8px; border-radius: 999px; background: var(--ok-soft); color: var(--ok); }
+.pill-warn { padding: 2px 8px; border-radius: 999px; background: var(--warn-soft); color: var(--warn); }
 
 /* ===== EXPORTS TAB ===== */
 .export-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
 .export-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; gap: 8px; }
 .export-card h3 { margin: 0; font-size: 16px; }
 .export-card p { margin: 0; font-size: 13px; color: var(--text-muted); flex: 1; }
+.backup-status-line { font-size: 11.5px; font-weight: 700; color: var(--text-muted); }
+.backup-status-line.warn { color: var(--warn); }
 
 /* ===== MODALS ===== */
 .modal-backdrop {
@@ -436,21 +402,12 @@ button { cursor: pointer; border: none; background: none; }
   width: 100%; max-width: 680px; max-height: 88vh; display: flex; flex-direction: column;
   box-shadow: var(--shadow-lg); overflow: hidden;
 }
-.modal-head {
-  padding: 14px 18px; border-bottom: 1px solid var(--border);
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-}
+.modal-head { padding: 14px 18px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .modal-head h2 { margin: 0; font-family: var(--font-serif); font-size: 19px; }
 .modal-body { padding: 16px 18px; overflow-y: auto; flex: 1; }
-.modal-foot {
-  padding: 12px 18px; border-top: 1px solid var(--border);
-  display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap;
-}
+.modal-foot { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
 .col-list { display: grid; gap: 8px; margin-top: 10px; }
-.col-row {
-  display: flex; align-items: center; gap: 10px; padding: 8px 10px;
-  border-radius: var(--radius-sm); background: var(--surface-2); border: 1px solid var(--border);
-}
+.col-row { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: var(--radius-sm); background: var(--surface-2); border: 1px solid var(--border); }
 
 /* Toast */
 .toast {
@@ -463,20 +420,7 @@ button { cursor: pointer; border: none; background: none; }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
 .toast button { color: var(--accent); font-weight: 800; text-decoration: underline; }
 
-/* ===== PWA SAFE AREAS, OFFLINE BADGE & MOBILE BOTTOM NAV ===== */
-.app-header {
-  padding-top: max(12px, env(safe-area-inset-top, 0px));
-  padding-left: max(18px, env(safe-area-inset-left, 0px));
-  padding-right: max(18px, env(safe-area-inset-right, 0px));
-}
-.brand-title-row { display: flex; align-items: center; gap: 7px; }
-.offline-badge {
-  display: none; padding: 2px 7px; border-radius: 6px; font-size: 10px; font-weight: 800;
-  background: var(--warn-soft); color: var(--warn); border: 1px solid color-mix(in srgb, var(--warn) 35%, transparent);
-  letter-spacing: .02em;
-}
-.offline-badge.show { display: inline-block; }
-
+/* Mobile Bottom Nav */
 .mobile-bottom-nav {
   display: none;
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 45;
@@ -486,16 +430,13 @@ button { cursor: pointer; border: none; background: none; }
   padding-bottom: env(safe-area-inset-bottom, 0px);
   box-shadow: 0 -4px 20px rgba(0,0,0,.08);
 }
-.mob-nav-grid {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
-  max-width: 560px; margin: 0 auto; padding: 6px 8px;
-}
+.mob-nav-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; max-width: 580px; margin: 0 auto; padding: 6px 6px; }
 .mob-tab-btn {
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
-  padding: 6px 4px; border-radius: 12px; color: var(--text-muted);
-  font-size: 10.5px; font-weight: 600; transition: background .15s, color .15s;
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  padding: 6px 2px; border-radius: 11px; color: var(--text-muted);
+  font-size: 10px; font-weight: 600; transition: background .15s, color .15s;
 }
-.mob-tab-btn svg { width: 20px; height: 20px; }
+.mob-tab-btn svg { width: 19px; height: 19px; }
 .mob-tab-btn.active { background: var(--accent-soft); color: var(--accent); font-weight: 800; }
 
 @media (max-width: 767px) {
@@ -526,7 +467,7 @@ button { cursor: pointer; border: none; background: none; }
     </div>
     <div class="header-actions">
       <button class="pill-btn primary" id="btn-open-collection" title="View Owned & Wishlist">
-        <span id="owned-count-label">0 / 722 Owned</span>
+        <span id="owned-count-label">0 / 901 Owned</span>
       </button>
       <button class="pill-btn" id="btn-add-custom">+ Custom</button>
       <div class="theme-wrap">
@@ -537,7 +478,7 @@ button { cursor: pointer; border: none; background: none; }
         </div>
       </div>
       <button class="icon-btn" id="btn-mode-toggle" title="Toggle Dark / Light Mode" aria-label="Toggle Dark / Light Mode">&#9790;</button>
-      <button class="icon-btn" id="btn-open-welcome" title="Offline & Backup Guide" aria-label="Guide">?</button>
+      <button class="icon-btn" id="btn-open-welcome" title="Studio Guide" aria-label="Guide">?</button>
     </div>
   </div>
 </header>
@@ -546,18 +487,26 @@ button { cursor: pointer; border: none; background: none; }
   <button class="tab-btn active" data-tab="library">Swatch Library</button>
   <button class="tab-btn" data-tab="matcher">Color Matcher &amp; Eyedropper</button>
   <button class="tab-btn" data-tab="blender">Blending Studio</button>
-  <button class="tab-btn" data-tab="exports">Print &amp; Backup</button>
+  <button class="tab-btn" data-tab="coloring">Coloring Preview</button>
+  <button class="tab-btn" data-tab="exports">
+    Print &amp; Backup
+    <span class="backup-dot" id="backup-dot-desk" title="Backup recommended"></span>
+  </button>
 </nav>
 
 <main class="main">
+  <!-- ===== TAB 1: SWATCH LIBRARY ===== -->
   <section id="tab-library" class="panel active">
     <div class="card" style="margin-bottom:14px;">
       <div class="controls-row">
-        <input type="search" id="lib-search" class="input search-input" placeholder="Search code, new code, or name (e.g. E11, RV020, Sakura)...">
+        <input type="search" id="lib-search" class="input search-input" placeholder="Search any code (Honolulu, Oahu, Kaala, 2025 New, Copic) or name...">
         <select id="lib-brand" class="select">
-          <option value="all">All Brands (722+)</option>
+          <option value="all">All Brands (901+)</option>
           <option value="Copic">Copic Sketch (358)</option>
-          <option value="Ohuhu">Ohuhu Honolulu (364)</option>
+          <option value="Ohuhu">Ohuhu All Lines (543)</option>
+          <option value="Ohuhu-Honolulu">Ohuhu Honolulu (364)</option>
+          <option value="Ohuhu-Oahu">Ohuhu Oahu (321)</option>
+          <option value="Ohuhu-Kaala">Ohuhu Kaala (185)</option>
           <option value="Custom">Custom Markers</option>
         </select>
         <select id="lib-status" class="select">
@@ -566,11 +515,17 @@ button { cursor: pointer; border: none; background: none; }
           <option value="wish">Wishlist / Low Ink</option>
           <option value="missing">Not Owned</option>
         </select>
-        <button class="pill-btn" id="btn-ohuhu-code-toggle" title="Switch Ohuhu cap codes">Ohuhu: Classic Codes</button>
+        <select id="ohuhu-code-mode" class="select" title="Ohuhu cap code display">
+          <option value="honolulu">Ohuhu: Honolulu Classic</option>
+          <option value="new">Ohuhu: 2025 New Codes</option>
+          <option value="oahu">Ohuhu: Oahu Classic</option>
+          <option value="kaala">Ohuhu: Kaala Classic</option>
+        </select>
       </div>
       <div class="chip-row" id="family-chips"></div>
       <div class="sets-bar">
-        <strong>Quick Check-Off Sets:</strong>
+        <button class="set-btn advisor-cta" id="btn-open-advisor">&#128269; Set Duplicate Advisor</button>
+        <strong>Quick Check-Off:</strong><button type="button" class="help-btn" data-help="quicksets" title="How Quick Sets & Set Advisor work" aria-label="Quick Sets info">?</button>
         <button class="set-btn" data-set="ohuhu-sweet">Ohuhu 48 Sweetness</button>
         <button class="set-btn" data-set="ohuhu-bloss">Ohuhu 48 Blossoming</button>
         <button class="set-btn" data-set="ohuhu-mid">Ohuhu 48 Mid-Tones</button>
@@ -581,10 +536,13 @@ button { cursor: pointer; border: none; background: none; }
         <button class="set-btn" data-set="ohuhu-skin">Ohuhu 36 Skin</button>
         <button class="set-btn" data-set="ohuhu-grey">Ohuhu 36 Grey</button>
         <button class="set-btn" data-set="copic-12">Copic 12 Basic</button>
-        <button class="set-btn" data-set="copic-skin">Copic Skin Tones</button>
+        <button class="set-btn" data-set="copic-skin">Copic Skin</button>
         <button class="set-btn" data-set="copic-grays">Copic Grays</button>
       </div>
-      <div style="font-size:12px;color:var(--text-muted);" id="lib-summary">Showing 0 markers</div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+        <div style="font-size:12px;color:var(--text-muted);" id="lib-summary">Showing 0 markers</div>
+        <button type="button" class="pill-btn" style="padding:4px 10px;font-size:11px;" data-help="library">? How Swatch Library Works</button>
+      </div>
     </div>
     <div class="swatch-grid" id="swatch-grid"></div>
     <div class="load-more-wrap">
@@ -592,6 +550,7 @@ button { cursor: pointer; border: none; background: none; }
     </div>
   </section>
 
+  <!-- ===== TAB 2: COLOR MATCHER & EYEDROPPER ===== -->
   <section id="tab-matcher" class="panel">
     <div class="matcher-layout">
       <div class="card">
@@ -605,7 +564,8 @@ button { cursor: pointer; border: none; background: none; }
             <button class="pill-btn" id="btn-eye-clear" disabled>Clear</button>
           </div>
           <div style="display:flex;gap:4px;align-items:center;">
-            <span style="font-size:12px;color:var(--text-muted);margin-right:4px;">Sample:</span>
+            <span style="font-size:12px;color:var(--text-muted);margin-right:2px;">Sample:</span>
+            <button type="button" class="help-btn" data-help="eyedropper" title="How Photo Eyedropper works" aria-label="Photo Eyedropper info" style="margin-right:4px;">?</button>
             <button class="chip" data-sample="1">1&times;1</button>
             <button class="chip active" data-sample="5">5&times;5</button>
             <button class="chip" data-sample="11">11&times;11</button>
@@ -649,24 +609,34 @@ button { cursor: pointer; border: none; background: none; }
           <select id="match-brand" class="select" style="flex:1;">
             <option value="all">Match All Brands</option>
             <option value="Copic">Copic Sketch Only</option>
-            <option value="Ohuhu">Ohuhu Honolulu Only</option>
+            <option value="Ohuhu">Ohuhu All Lines</option>
+            <option value="Ohuhu-Honolulu">Ohuhu Honolulu Only</option>
+            <option value="Ohuhu-Oahu">Ohuhu Oahu Only</option>
+            <option value="Ohuhu-Kaala">Ohuhu Kaala Only</option>
             <option value="Custom">Custom Only</option>
           </select>
           <label style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;cursor:pointer;">
             <input type="checkbox" id="match-owned-only"> Owned Only
           </label>
         </div>
-        <div style="font-size:12px;color:var(--text-muted);margin-bottom:8px;">Closest CIE Lab (&Delta;E) Matches:</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-bottom:8px;display:flex;align-items:center;">
+          <span>Closest CIE Lab (&Delta;E) Matches:</span>
+          <button type="button" class="help-btn" data-help="matcher" title="How CIE Lab Color Matching works" aria-label="Color Matcher info">?</button>
+        </div>
         <div class="match-list" id="match-results"></div>
       </div>
     </div>
   </section>
 
+  <!-- ===== TAB 3: BLENDING STUDIO ===== -->
   <section id="tab-blender" class="panel">
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
         <div>
-          <h2 style="margin:0;font-family:var(--font-serif);font-size:20px;">Blending Studio</h2>
+          <h2 style="margin:0;font-family:var(--font-serif);font-size:20px;display:flex;align-items:center;">
+            Blending Studio
+            <button type="button" class="help-btn" data-help="blender" title="How Blending Studio works" aria-label="Blending Studio info">?</button>
+          </h2>
           <p style="margin:2px 0 0;font-size:13px;color:var(--text-muted);">Build 2&ndash;5 marker gradients and save reusable coloring recipes.</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -679,7 +649,7 @@ button { cursor: pointer; border: none; background: none; }
       <div class="blend-slots" id="blend-slots"></div>
       <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
         <div class="controls-row" style="margin-bottom:8px;">
-          <input type="text" id="blend-add-search" class="input search-input" placeholder="Quick-add marker by code or name (e.g. R20, B24, RV070)...">
+          <input type="text" id="blend-add-search" class="input search-input" placeholder="Quick-add marker by code or name (e.g. R20, B24, RV08)...">
         </div>
         <div class="chip-row" id="blend-suggestions"></div>
       </div>
@@ -690,47 +660,118 @@ button { cursor: pointer; border: none; background: none; }
     </div>
   </section>
 
+  <!-- ===== TAB 4: COLORING PAGE TAP-TO-FILL PREVIEW ===== -->
+  <section id="tab-coloring" class="panel">
+    <div class="cp-layout">
+      <div class="card">
+        <div class="eye-toolbar">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <label class="pill-btn primary" style="cursor:pointer;">
+              Upload Line Art
+              <input type="file" id="cp-file" accept="image/*" style="display:none;">
+            </label>
+            <button class="pill-btn" id="btn-cp-demo">Load Demo Page</button>
+            <button class="pill-btn" id="btn-cp-undo" disabled>Undo</button>
+            <button class="pill-btn" id="btn-cp-reset" disabled>Reset</button>
+            <button class="pill-btn" id="btn-cp-save" disabled>Save PNG</button>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:12px;">
+            <span style="color:var(--text-muted);">Tolerance:</span>
+            <input type="range" id="cp-tolerance" min="12" max="80" value="38" style="width:74px;">
+            <button type="button" class="help-btn" data-help="coloring" title="How Tap-to-Fill Coloring Preview works" aria-label="Coloring Preview info">?</button>
+          </div>
+        </div>
+        <div class="cp-stage" id="cp-stage">
+          <canvas id="cp-canvas"></canvas>
+        </div>
+        <div id="cp-used-wrap" style="display:none;margin-top:12px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <strong style="font-size:12px;color:var(--text-muted);">MARKERS USED ON THIS PAGE</strong>
+            <button class="pill-btn" id="btn-cp-to-blends" style="padding:4px 10px;font-size:12px;">Send Used to Blends</button>
+          </div>
+          <div class="chip-row" id="cp-used-chips" style="margin-top:8px;margin-bottom:0;"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="cp-active-bar">
+          <div class="picked-swatch" id="cp-active-swatch" style="width:42px;height:42px;background:#F9C3B4;"></div>
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:11px;font-weight:700;color:var(--text-muted);">EQUIPPED FILL MARKER</div>
+            <div id="cp-active-label" style="font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">R02 — Rose Salmon</div>
+          </div>
+          <button class="pill-btn" id="btn-cp-eraser" style="padding:5px 10px;font-size:12px;">White Eraser</button>
+        </div>
+        <div class="controls-row" style="margin-bottom:8px;">
+          <input type="search" id="cp-search" class="input search-input" style="min-width:120px;padding:7px 10px;font-size:13px;" placeholder="Filter markers...">
+          <select id="cp-brand" class="select" style="padding:7px 8px;font-size:12px;">
+            <option value="all">All Brands</option>
+            <option value="Copic">Copic</option>
+            <option value="Ohuhu">Ohuhu</option>
+            <option value="Custom">Custom</option>
+          </select>
+        </div>
+        <label style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;cursor:pointer;margin-bottom:4px;">
+          <input type="checkbox" id="cp-owned-only"> Show Owned Markers Only
+        </label>
+        <div class="cp-picker-grid" id="cp-picker-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TAB 5: PRINT & BACKUP ===== -->
   <section id="tab-exports" class="panel">
     <div class="card" style="margin-bottom:14px;">
       <div class="controls-row" style="margin-bottom:0;">
-        <label style="font-size:13px;font-weight:700;">Export Scope:</label>
+        <label style="font-size:13px;font-weight:700;display:inline-flex;align-items:center;">
+          Export Scope:
+          <button type="button" class="help-btn" data-help="exports" title="How Print & Backup works" aria-label="Print and Backup info">?</button>
+        </label>
         <select id="exp-scope" class="select">
           <option value="owned">My Owned Markers</option>
           <option value="wish">My Wishlist / Low Ink</option>
-          <option value="all">Full Catalog (722+)</option>
+          <option value="all">Full Catalog (901+)</option>
         </select>
-        <label style="font-size:13px;font-weight:700;margin-left:8px;">Swatch Sheet Fill:</label>
+        <label style="font-size:13px;font-weight:700;margin-left:6px;">Fill:</label>
         <select id="exp-fill" class="select">
           <option value="colored">Colored Reference</option>
-          <option value="blank">Blank (For Hand-Swatching)</option>
+          <option value="blank">Blank (Hand-Swatching)</option>
+        </select>
+        <label style="font-size:13px;font-weight:700;margin-left:6px;">Shape:</label>
+        <select id="exp-shape" class="select">
+          <option value="tile">Tiles (Rectangle)</option>
+          <option value="circle">Circles</option>
+          <option value="heart">Hearts</option>
+          <option value="hex">Hexagons</option>
         </select>
       </div>
     </div>
     <div class="export-grid">
       <div class="export-card">
         <h3>Printable PDF Swatch Sheet</h3>
-        <p>Multi-page US Letter PDF generated 100% offline. Choose Colored Reference or Blank boxes to color by hand on marker paper.</p>
+        <p>Multi-page US Letter PDF generated 100% offline in Tiles, Circles, Hearts, or Hexagons—Colored or Blank for real marker paper.</p>
         <button class="pill-btn primary" id="btn-exp-pdf">Download PDF</button>
       </div>
       <div class="export-card">
         <h3>Printable HTML Sheet</h3>
-        <p>Clean browser-printable swatch chart with crisp grid lines—ideal for quick printing or saving from iOS/Android.</p>
+        <p>Clean browser-printable swatch chart with your chosen swatch shape—great for quick printing on iOS/Android.</p>
         <button class="pill-btn" id="btn-exp-html">Download HTML</button>
       </div>
       <div class="export-card">
         <h3>SVG Vector Swatch Card</h3>
-        <p>Scalable vector swatch grid you can open in Cricut Design Space, Illustrator, Procreate, or Affinity.</p>
+        <p>Scalable vector swatch grid (Tiles, Circles, Hearts, or Hexagons) ready for Cricut, Procreate, Illustrator, or Affinity.</p>
         <button class="pill-btn" id="btn-exp-svg">Download SVG</button>
       </div>
       <div class="export-card">
         <h3>CSV Inventory Spreadsheet</h3>
-        <p>Export codes, names, brands, hex values, and Owned/Wishlist status for Excel or Google Sheets.</p>
+        <p>Export all codes (Copic, Ohuhu 2025 New, Honolulu, Oahu, Kaala), names, hexes, and Owned/Wishlist status for Excel or Sheets.</p>
         <button class="pill-btn" id="btn-exp-csv">Download CSV</button>
       </div>
       <div class="export-card">
         <h3>JSON Studio Backup</h3>
         <p>Saves your owned markers, wishlist, custom markers, calibrated hexes, saved palettes, and theme settings.</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <div class="backup-status-line" id="backup-status-line">Not backed up yet</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:2px;">
           <button class="pill-btn primary" id="btn-exp-json">Export Backup</button>
           <label class="pill-btn" style="cursor:pointer;">
             Restore JSON
@@ -742,12 +783,14 @@ button { cursor: pointer; border: none; background: none; }
   </section>
 </main>
 
+<!-- Magnifying Loupe -->
 <div class="eye-loupe" id="eye-loupe">
   <canvas id="loupe-canvas" width="98" height="98"></canvas>
   <div class="eye-loupe-cross"></div>
   <div class="eye-loupe-hex" id="loupe-hex">#000000</div>
 </div>
 
+<!-- Fullscreen Eyedropper -->
 <div class="eye-fullscreen" id="eye-fullscreen">
   <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
     <strong style="font-family:var(--font-serif);font-size:17px;">Fullscreen Eyedropper</strong>
@@ -762,10 +805,41 @@ button { cursor: pointer; border: none; background: none; }
   <div class="eye-fs-matches" id="eye-fs-matches"></div>
 </div>
 
+<!-- Set Duplicate Advisor Modal -->
+<div class="modal-backdrop" id="modal-advisor">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 style="display:flex;align-items:center;">
+        Set Duplicate Advisor
+        <button type="button" class="help-btn" data-help="advisor" title="How Set Duplicate Advisor works" aria-label="Set Advisor info">?</button>
+      </h2>
+      <button class="icon-btn" data-close="modal-advisor">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="controls-row" style="margin-bottom:8px;">
+        <span style="font-size:12px;color:var(--text-muted);flex:1;">Compare any retail box against your <strong id="adv-owned-total">0</strong> owned markers before buying:</span>
+        <select id="adv-sort" class="select" style="padding:6px 10px;font-size:12px;">
+          <option value="value">Sort: Best Value (% New)</option>
+          <option value="new">Sort: Most New Colors</option>
+          <option value="size">Sort: Box Size</option>
+        </select>
+      </div>
+      <div class="adv-list" id="adv-list"></div>
+    </div>
+    <div class="modal-foot">
+      <button class="pill-btn primary" data-close="modal-advisor">Done</button>
+    </div>
+  </div>
+</div>
+
+<!-- Collection Modal -->
 <div class="modal-backdrop" id="modal-collection">
   <div class="modal">
     <div class="modal-head">
-      <h2>My Marker Collection</h2>
+      <h2 style="display:flex;align-items:center;">
+        My Marker Collection
+        <button type="button" class="help-btn" data-help="collection" title="How My Marker Collection works" aria-label="Collection info">?</button>
+      </h2>
       <button class="icon-btn" data-close="modal-collection">&times;</button>
     </div>
     <div class="modal-body">
@@ -779,7 +853,10 @@ button { cursor: pointer; border: none; background: none; }
         <select id="col-brand" class="select">
           <option value="all">All Brands</option>
           <option value="Copic">Copic</option>
-          <option value="Ohuhu">Ohuhu</option>
+          <option value="Ohuhu">Ohuhu All</option>
+          <option value="Ohuhu-Honolulu">Ohuhu Honolulu</option>
+          <option value="Ohuhu-Oahu">Ohuhu Oahu</option>
+          <option value="Ohuhu-Kaala">Ohuhu Kaala</option>
           <option value="Custom">Custom</option>
         </select>
         <select id="col-family" class="select">
@@ -794,6 +871,7 @@ button { cursor: pointer; border: none; background: none; }
   </div>
 </div>
 
+<!-- Custom Marker Modal -->
 <div class="modal-backdrop" id="modal-custom">
   <div class="modal" style="max-width:440px;">
     <div class="modal-head">
@@ -827,6 +905,7 @@ button { cursor: pointer; border: none; background: none; }
   </div>
 </div>
 
+<!-- Hex Calibration Modal -->
 <div class="modal-backdrop" id="modal-hex">
   <div class="modal" style="max-width:400px;">
     <div class="modal-head">
@@ -848,6 +927,7 @@ button { cursor: pointer; border: none; background: none; }
   </div>
 </div>
 
+<!-- Welcome Modal -->
 <div class="modal-backdrop" id="modal-welcome">
   <div class="modal" style="max-width:520px;">
     <div class="modal-head">
@@ -855,18 +935,18 @@ button { cursor: pointer; border: none; background: none; }
       <button class="icon-btn" data-close="modal-welcome">&times;</button>
     </div>
     <div class="modal-body" style="display:grid;gap:12px;font-size:14px;">
-      <p style="margin:0;">Your complete offline studio for <strong>722 Copic Sketch &amp; Ohuhu Honolulu</strong> markers, photo color matching, blending recipes, and printable swatch charts.</p>
+      <p style="margin:0;">Your complete offline studio for <strong>901 Copic Sketch &amp; Ohuhu (Honolulu, Oahu &amp; Kaala)</strong> markers, Set Duplicate Advisor, Photo Eyedropper, Coloring Preview, and shaped printable swatch charts.</p>
       <div style="padding:12px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);">
-        <strong>1. Install Like an App (Offline)</strong>
+        <strong>1. Install Like an App (Works Offline)</strong>
         <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">On iPhone/iPad, tap <em>Share &rarr; Add to Home Screen</em>. On Android/Chrome, tap the menu &rarr; <em>Add to Home Screen</em>.</p>
       </div>
       <div style="padding:12px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);">
         <strong>2. Back Up Your Collection</strong>
-        <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Everything is stored privately on your device (no account required). Use <em>Print &amp; Backup &rarr; Export Backup</em> occasionally before clearing browser data.</p>
+        <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Everything is stored privately on your device. An amber dot appears on <em>Print &amp; Backup</em> after 15+ edits to remind you to save a JSON backup.</p>
       </div>
       <div style="padding:12px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border);">
-        <strong>3. Customize Your Studio</strong>
-        <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Use the <strong>&#127912;</strong> palette button and <strong>&#9790;</strong> Dark/Light button in the top bar anytime to switch styles.</p>
+        <strong>3. Customize &amp; Explore (?)</strong>
+        <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">Tap <strong>&#127912;</strong> or <strong>&#9790;</strong> to switch themes and Dark/Light mode, or tap any <strong>?</strong> icon to see how a tool works.</p>
       </div>
       <p style="margin:0;font-size:11px;color:var(--text-muted);">Independent studio tool, not affiliated with Copic or Ohuhu. Digital hex swatches approximate physical ink and vary by paper.</p>
     </div>
@@ -876,10 +956,24 @@ button { cursor: pointer; border: none; background: none; }
   </div>
 </div>
 
+<!-- Help Info Modal -->
+<div class="modal-backdrop" id="modal-help" style="z-index:110;">
+  <div class="modal" style="max-width:440px;">
+    <div class="modal-head">
+      <h2 id="help-modal-title">Feature Guide</h2>
+      <button class="icon-btn" data-close="modal-help">&times;</button>
+    </div>
+    <div class="modal-body" id="help-modal-body" style="font-size:14px;line-height:1.55;display:grid;gap:10px;"></div>
+    <div class="modal-foot">
+      <button class="pill-btn primary" data-close="modal-help">Got it</button>
+    </div>
+  </div>
+</div>
 
+<!-- Mobile Fixed Bottom Navigation (5 Tabs) -->
 <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
   <div class="mob-nav-grid">
-    <button class="mob-tab-btn active" data-mob-tab="library" aria-label="Library">
+    <button class="mob-tab-btn active" data-mob-tab="library" aria-label="Swatches">
       <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
       <span>Swatches</span>
     </button>
@@ -891,7 +985,12 @@ button { cursor: pointer; border: none; background: none; }
       <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485"/></svg>
       <span>Blends</span>
     </button>
+    <button class="mob-tab-btn" data-mob-tab="coloring" aria-label="Coloring">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
+      <span>Coloring</span>
+    </button>
     <button class="mob-tab-btn" data-mob-tab="exports" aria-label="Print and Backup">
+      <span class="backup-dot" id="backup-dot-mob" style="top:4px;right:12px;"></span>
       <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
       <span>Print</span>
     </button>
@@ -904,14 +1003,37 @@ button { cursor: pointer; border: none; background: none; }
 (function(){
   "use strict";
 
+  // ===== 1. VERIFIED 901-MARKER CATALOG (358 COPIC + 543 OHUHU) =====
   const COPIC_RAW = "0|Colorless Blender|FFFFFF;100|Black|000000;110|Special Black|000000;B00|Frost Blue|EAF6F9;B000|Pale Porcelain Blue|EDF6F6;B0000|Pale Celestine|F6FBFE;B01|Mint Blue|E1F1F3;B02|Robin's Egg Blue|C5E6F0;B04|Tahitian Blue|8DD1E7;B05|Process Blue|64C5E5;B06|Peacock Blue|00ACE2;B12|Ice Blue|D6EAF0;B14|Light Blue|8DD1EB;B16|Cyanine Blue|01BAE7;B18|Lapis Lazuli|2991C9;B21|Baby Blue|E6F1FA;B23|Phthalo Blue|ABCBE9;B24|Sky|A3D5F1;B26|Cobalt Blue|7FBBE3;B28|Royal Blue|1571B0;B29|Ultramarine|0077BA;B32|Pale Blue|EAF3F7;B34|Manganese Blue|9BCBEB;B37|Antwerp Blue|0472A3;B39|Prussian Blue|286AA7;B41|Powder Blue|EAF3FB;B45|Smoky Blue|8FC7EA;B52|Soft Greenish Blue|C1D6E1;B60|Pale Blue Gray|E4E8F4;B63|Light Hydrangea|BCC6E2;B66|Clematis|6473B4;B69|Stratospheric Blue|1967A7;B79|Iris|31418F;B91|Pale Grayish Blue|E1E9ED;B93|Light Crockery Blue|ABCBDF;B95|Light Grayish Cobalt|88B0CA;B97|Night Blue|45809D;B99|Agate|004D7A;BG000|Pale Aqua|F7FBF9;BG0000|Snow Green|F5F9F6;BG01|Aqua Blue|D6EBF8;BG02|New Blue|D4EBED;BG05|Holiday Blue|9CD5E6;BG07|Petroleum Blue|33B8D2;BG09|Blue Green|09B1CD;BG10|Cool Shadow|E7F3F2;BG11|Moon White|DAEEF2;BG13|Mint Green|D3EAEB;BG15|Aqua|B5DDD6;BG18|Teal Blue|56BEB3;BG23|Coral Sea|CDE7E0;BG32|Aqua Mint|CCE6DB;BG34|Horizon Green|B8DEDB;BG45|Nile Blue|C1E2E3;BG49|Duck Blue|15B2BC;BG53|Ice Mint|5CB6BD;BG57|Jasper|04A2AD;BG70|Ocean Mist|E5EEE3;BG72|Ice Ocean|88BEC1;BG75|Abyss Green|B5DDD6;BG78|Bronze|48756B;BG90|Gray Sky|D1CCB8;BG93|Green Gray|CBCEC4;BG96|Bush|9AB09E;BG99|Flagstone Blue|89A996;BV00|Mauve Shadow|E9E3F0;BV000|Iridescent Mauve|EEE7F1;BV0000|Pale Thistle|EEECF5;BV01|Viola|C8C4DF;BV02|Prune|BEC4DF;BV04|Blue Berry|92A4CE;BV08|Blue Violet|B08CB9;BV11|Soft Violet|E0DCEC;BV13|Hydrangea Blue|989EC9;BV17|Deep Reddish Blue|7E90BD;BV20|Dull Lavender|DCE3F2;BV23|Grayish Lavender|C4CDE1;BV25|Grayish Violet|908FAC;BV29|Slate|2E4256;BV31|Pale Lavender|E6E8F4;BV34|Bluebell|7F92BD;C-0|Cool Gray No.0|EDF2F4;C-00|Cool Gray No.00|F1F4F6;C-1|Cool Gray No.1|E4EAED;C-10|Cool Gray No.10|1F1E1E;C-2|Cool Gray No.2|D9E0E4;C-3|Cool Gray No.3|D0D5DA;C-4|Cool Gray No.4|B9C1C7;C-5|Cool Gray No.5|A4AEB2;C-6|Cool Gray No.6|939BA1;C-7|Cool Gray No.7|777F83;C-8|Cool Gray No.8|63696D;C-9|Cool Gray No.9|535150;E00|Cotton Pearl|FFF6EE;E000|Pale Fruit Pink|FFF8F1;E0000|Floral White|FFFAF3;E01|Pink Flamingo|FFF2E9;E02|Fruit Pink|FFF1E6;E04|Lipstick Rose|ECCACE;E07|Light Mahogany|D99278;E08|Brown|D5745C;E09|Burnt Sienna|E27453;E11|Barley Beige|FFEFDE;E13|Desert Sand|EFD2BB;E15|Earthenware|FDC797;E17|Reddish Brass|C46755;E18|Copper|97564A;E19|Redwood|CE5425;E21|Soft Sun|FFE9D2;E23|Hazelnut|AA6A4B;E25|Caribe Cocoa|DFB693;E27|Milk Chocolate|AC866D;E29|Burnt Umber|903F0A;E30|Bisque|F7EFCF;E31|Brick Beige|F6ECD7;E33|Sand|F6DCBD;E34|Toast|F5D7B3;E35|Chamois|EED2B2;E37|Sepia|D9A566;E39|Leather|D27D33;E40|Brick White|F7F0E5;E41|Pearl White|FFF4E8;E42|Sand White|F2E8D3;E43|Dull Ivory|F0E6CB;E44|Clay|D4C9B6;E47|Dark Brown|9A826C;E49|Dark Bark|7A5D45;E50|Egg Shell|F7F0F1;E51|Milky White|FFF1DE;E53|Raw Silk|F6ECCC;E55|Light Camel|F5E6C4;E57|Light Walnut|C29A6A;E59|Walnut|AD9076;E70|Ash Rose|F1E9E2;E71|Champagne|EBE1DA;E74|Cocoa Brown|B5998C;E77|Maroon|947157;E79|Cashew|52382D;E81|Ivory|DCCD98;E84|Khaki|B4955F;E87|Fig|5B4D38;E89|Pecan|7B746A;E93|Tea Rose|FEDBC2;E95|Tea Orange|FEC788;E97|Deep Orange|F3A962;E99|Baked Clay|C06508;FB|Fluorescent Blue|0B93CD;FBG|Fluorescent Blue Green|80CDE7;FG|Fluorescent Green|AFCE15;FRV|Fluorescent Pink|F9B0CB;FV|Fluorescent Violet|917FB3;FY|Fluorescent Yellow|FFF9A0;FYG|Fluorescent Yellow Green|DCE4AA;FYR|Fluorescent Orange|FFD7A4;G00|Jade Green|EAF5F6;G000|Pale Green|F7FBF7;G0000|Crystal Opal|F6FAF6;G02|Spectrum Green|DBECD9;G03|Meadow Green|B0DE7F;G05|Emerald Green|7DC079;G07|Nile Green|8FC676;G09|Veronese Green|8FC460;G12|Sea Green|DEECCB;G14|Apple Green|AAD294;G16|Malachite|76C19C;G17|Forest Green|27AE7D;G19|Bright Parrot Green|49B68A;G20|Wax White|F2F7E0;G21|Lime Green|D3E8D3;G24|Willow|D1E4BB;G28|Ocean Green|239665;G29|Pine Tree Green|3E8667;G40|Dim Green|ECF4E3;G43|Pistachio|92B35C;G46|Mistletoe|54895D;G82|Spring Dim Green|DBE2C4;G85|Verdigris|B3CDB5;G94|Grayish Olive|AAB38E;G99|Olive|7B8E3F;N-0|Neutral Gray No.0|F2F2F2;N-1|Neutral Gray No.1|EBEBEB;N-10|Neutral Gray No.10|1F1E1E;N-2|Neutral Gray No.2|E3E3E3;N-3|Neutral Gray No.3|DCDCDC;N-4|Neutral Gray No.4|C9C9C9;N-5|Neutral Gray No.5|B7B6B6;N-6|Neutral Gray No.6|A4A4A4;N-7|Neutral Gray No.7|858485;N-8|Neutral Gray No.8|6F6E6E;N-9|Neutral Gray No.9|535150;R00|Pinkish White|FFF5EF;R000|Cherry White|FFF6F2;R0000|Pink Beryl|FCF6F2;R01|Pinkish Vanilla|FDE0DA;R02|Rose Salmon|FEDCD0;R05|Salmon Red|F89D85;R08|Vermilion|F46D56;R11|Pale Cherry Pink|FFE8DD;R12|Light Tea Rose|FEDCCB;R14|Light Rouge|F9A89D;R17|Lipstick Orange|F78F72;R20|Blush|FEE0D9;R21|Sardonyx|FCB6AC;R22|Light Prawn|FF9999;R24|Prawn|F57F82;R27|Cadmium Red|F25364;R29|Lipstick Red|EF0047;R30|Pale Yellowish Pink|FEEAE5;R32|Peach|FCCCC4;R35|Coral|F57A8A;R37|Carmine|ED787D;R39|Garnet|D65382;R43|Bougainvillaea|F18F96;R46|Strong Red|E6506D;R56|Currant|C36679;R59|Cardinal|C55F7C;R81|Rose Pink|F6D4DC;R83|Rose Mist|F5AABF;R85|Rose Red|DE769A;R89|Dark Red|91354D;RV00|Water Lily|F3D3E9;RV000|Pale Purple|F7E9F1;RV0000|Evening Primrose|F7E9F1;RV02|Sugared Almond Pink|FCDEE9;RV04|Shock Pink|F9B0C5;RV06|Cerise|F692B3;RV09|Fuchsia|E87CAC;RV10|Pale Pink|FEF1F5;RV11|Pink|FCDFE3;RV13|Tender Pink|FCD3DE;RV14|Begonia Pink|F8A0BC;RV17|Deep Magenta|E58BB5;RV19|Red Violet|DE73A7;RV21|Light Pink|FEEEED;RV23|Pure Pink|FBC6CF;RV25|Dog Rose Flower|F8A1C1;RV29|Crimson|F14A81;RV32|Shadow Pink|FDDCD7;RV34|Dark Pink|FBBCB8;RV42|Salmon Pink|FBC7BF;RV52|Cotton Candy|DC9CB6;RV55|Hollyhock|D96196;RV63|Begonia|DB8AB5;RV66|Raspberry|8D3765;RV69|Peony|9C6276;RV91|Grayish Cherry|EDDEE8;RV93|Smoky Purple|EEC3D2;RV95|Baby Blossoms|C694AA;RV99|Argyle Purple|6E5764;T-0|Toner Gray No.0|F2F2F2;T-1|Toner Gray No.1|F0F0EE;T-10|Toner Gray No.10|1F1E1E;T-2|Toner Gray No.2|E9E9E6;T-3|Toner Gray No.3|DDDCD7;T-4|Toner Gray No.4|CAC8C4;T-5|Toner Gray No.5|B8B5B0;T-6|Toner Gray No.6|A4A29E;T-7|Toner Gray No.7|858380;T-8|Toner Gray No.8|6F6D6A;T-9|Toner Gray No.9|53504D;V000|Pale Heath|F7F2F7;V0000|Rose Quartz|F3F1F8;V01|Heath|EDCCDE;V04|Lilac|EDB9D1;V05|Azalea|ECB4CE;V06|Lavender|DBA5C6;V09|Violet|97599A;V12|Pale Lilac|F2DFEB;V15|Mallow|E0B6D1;V17|Amethyst|B3A1C7;V20|Wisteria|D5CCD6;V22|Ash Lavender|7B6F90;V25|Pale Blackberry|B6AEC6;V28|Eggplant|787AA0;V91|Pale Grape|EFD0D8;V93|Early Grape|EDCDDF;V95|Light Grape|C589AA;V99|Aubergine|4F334D;W-0|Warm Gray No.0|F7F6F0;W-00|Warm Gray No.00|F7F7F1;W-1|Warm Gray No.1|EEEDE7;W-10|Warm Gray No.10|1F1E1D;W-2|Warm Gray No.2|EEEDE9;W-3|Warm Gray No.3|DDDCD5;W-4|Warm Gray No.4|CAC9C2;W-5|Warm Gray No.5|B8B6B0;W-6|Warm Gray No.6|A4A39C;W-7|Warm Gray No.7|86847F;W-8|Warm Gray No.8|6F6E69;W-9|Warm Gray No.9|53504C;Y00|Barium Yellow|FFFEE5;Y000|Pale Lemon|FFFFF6;Y0000|Yellow Fluorite|FFFEF7;Y02|Canary Yellow|F9F5A0;Y04|Acacia|F3E953;Y06|Yellow|FFF772;Y08|Acid Yellow|FFF500;Y11|Pale Yellow|FFFCD3;Y13|Lemon Yellow|FCF9B7;Y15|Cadmium Yellow|FFEE72;Y17|Golden Yellow|FFEA55;Y18|Lightning Yellow|FFF257;Y19|Napoli Yellow|FFEE39;Y21|Buttercup Yellow|FFF2C9;Y23|Yellowish Beige|FDEABE;Y26|Mustard|F6E56F;Y28|Lionet Gold|D5B56E;Y32|Cashmere|FBE6CA;Y35|Maize|FFE081;Y38|Honey|FFFF99;YG00|Mimosa Yellow|EEEBA6;YG0000|Lily White|F7F9E4;YG01|Green Bice|EEF2C8;YG03|Yellow Green|EAEEB2;YG05|Salad|E2E999;YG06|Yellowish Green|D3E398;YG07|Acid Green|B6D135;YG09|Lettuce Green|93C560;YG11|Mignonette|ECF3D5;YG13|Chartreuse|DFE9A6;YG17|Grass Green|85BF4A;YG21|Anise|F9F8C6;YG23|New Leaf|EFEF98;YG25|Celadon Green|DCE47F;YG41|Pale Cobalt Green|E1EED9;YG45|Cobalt Green|C5E0BE;YG61|Pale Moss|B7CA90;YG63|Pea Green|B5D2AB;YG67|Moss|97C592;YG91|Putty|E4DFB8;YG93|Grayish Yellow|DEDBA6;YG95|Pale Olive|DBD267;YG97|Spanish Olive|AAA000;YG99|Marine Green|6A7800;YR00|Powder Pink|FEDFC7;YR000|Silk|FFF1E1;YR0000|Pale Chiffon|FCF6EB;YR01|Peach Puff|FDD6B7;YR02|Light Orange|FFE4CF;YR04|Chrome Orange|FFCF6D;YR07|Cadmium Orange|F67833;YR09|Chinese Orange|F35700;YR12|Loquat|FEE391;YR14|Caramel|FFD34C;YR15|Pumpkin Yellow|FFD198;YR16|Apricot|FFC417;YR18|Sanguine|F57335;YR20|Yellowish Shade|FFE9C9;YR21|Cream|F8E5BB;YR23|Yellow Ochre|F2DB98;YR24|Pale Sepia|F6DC6B;YR27|Tuscan Orange|D86745;YR30|Macadamia Nut|F7EDC9;YR31|Light Reddish Yellow|FFE6B2;YR61|Spring Orange|FEE2CC;YR65|Atoll|FEBB65;YR68|Orange|F67700;YR82|Mellow Peach|FFD198";
-  const OHUHU_RAW = "120|120|Black|2B2C2B|112;B090|B015|Celadon Blue|167AA8|72;BG4|B02|Light Minty Blue|C8E8EB|114;B030|B03|Frost|C9E1E8|97;B040|B04|Pale Cyan|BEDFE9|0;B050|B05|Robin Egg Blue|B5DDE9|97;B110|B06|Light Cerulean|94D5E8|74;PB7|B08|Cotton Candy Blue|88CFDF|112;B070|B09|Tahitian Blue|5FBDD8|68;PB8|B111|Pool Blue|1FA3D9|112;B080|B112|Process Blue|1E97C8|72;B64|B114|Cerulean Blue|1D7B9F|112;PB6|B115|Classic Blue|14629D|112;MG020|B21|Porcelain Blue|E5F2F2|353;MG030|B27|Fog Blue|C7D8E4|72;B250|B28|Smoke Blue|B0D3E4|97;BGⅡ03|B310|Blue Dusk|B1C8D1|370;MG060|B311|Stone Blue|96BCC9|324;PB11|B315|Deep Cerulean|508094|112;BGⅡ05|B411|Rich Slate Blue|7B99A8|368;MG100|B412|Gunmetal Blue|628391|72;BGⅡ09|B415|Stormy Night|4C5C66|368;G500|BG011|Teal|1DB2B7|72;G322|BG04|Sea Spray|BCE1E4|74;BG68|BG05|Light Sea Blue|AADBDE|112;G326|BG09|Aquamarine|8ED0CF|74;PB9|BG114|Faded Teal|5FBCC3|112;G324|BG19|Sea Blue|92D1D2|72;G320|BG21|Mint Whisp|EBF4ED|74;G360|BG211|Spearmint|7DC7AC|68;G4|BG212|Bright Pine Green|35B392|112;BG8|BG215|Dark Pine Green|24917A|112;G420|BG24|Sea Glass Blue|C9E4D1|97;G340|BG310|Seafoam Green|B2DDD5|97;PB10|BG311|Turquoise|4FBCA9|112;BG6|BG314|Peacock Green|22918A|112;BG7|BG315|Castleton Green|33867C|112;BG050|BGY00|Cashmere Grey|D9DFDF|353;BG9|BGY02|Pigeon Grey|BBC4C8|114;GG060|BGY13|Seagull Grey|A2A9AC|324;GG5|BGY15|Blue Steel Grey|95A1A5|368;GG9|BGY18|Graphite Grey|727B7D|368;CGⅡ07|BGY24|Storm Grey|74838B|368;CGⅡ08|BGY25|Cracked Pepper|6C777E|112;CGⅡ09|BGY35|Iron Grey|666C75|368;NG09|BGY38|Charcoal Grey|52555A|368;B380|BV013|French Ultramarine|425EAA|68;B440|BV015|Deep Ultramarine|4B56A4|72;B340|BV05|Cornflower|A9C7E9|97;B350|BV08|Havelock Blue|88AAD7|68;V450|BV115|Shadow Blue|737496|72;V340|BV15|Dusty Periwinkle|C4C8DC|72;V350|BV18|Hydrangea Blue|ADAED2|0;V390|BV210|Blueberry|5761A8|72;R25|BV26|Pale Blue Violet|B9BADE|114;V370|BV28|Bluebonnet|7082C1|68;R13|BV29|Iris|6675AA|112;BG3|BV31|Cloud Blue|E5EAEE|114;PB2|BV310|Brilliant Blue|578AC3|112;B180|BV311|Royal Blue|206AB4|72;B190|BV312|Deep Royal Blue|2168B3|72;PB3|BV314|Lapis Lazuli|4C72A7|112;PB4|BV315|Cobalt Blue|396B98|112;B220|BV32|Pale Sky Blue|DEECF3|97;B120|BV35|Arctic Blue|BCDBED|97;PB1|BV38|Sky Blue|92BAE0|114;B170|BV39|Pale Cerulean Blue|6B96CC|0;B270|BV414|Denim Blue|7198BB|72;B290|BV415|Antwerp Blue|4687AB|68;B150|BV45|Pale Hyacinth|A1C4E5|0;B260|BV48|Distressed Denim|A0BBD3|68;PB5|BV514|Vintage Navy|546E9B|112;B300|BV515|Navy|4C688D|0;B140|BV58|Crystal Blue|8FC8EA|68;CG020|CG01|Cloud Grey|EEEFEE|353;CG030|CG02|Light Grey|E8EBEA|330;CG5|CG17|Cool Grey|A3A8AE|368;CGⅡ04|CG18|Icy Grey|9EA7AF|368;CG050|CG24|Grey|BDC1C0|97;NG03|CG25|Deep Grey|A9ACAC|368;CG070|CG28|Web Grey|7E8488|324;E434|E011|Pale Camo Green|AEAA97|72;G220|E05|Pale Moss|E5E8D1|97;E432|E06|Bog Mist Green|DCD8C2|72;YG100|E111|Pewter Green|BDAD96|256;YG040|E14|Khaki Beige|DCD3C1|353;Y250|E17|Sage Grey|DBCEAA|72;YG080|E19|Dried Sage|D0C6AB|324;E440|E211|Light Elm Wood|D5BA8A|68;Y7|E212|Dusty Olive|C0AD79|112;GY173|E22|Lime Juice|F2E8C8|114;Y230|E26|Pale Celery|EAD9B1|97;E300|E311|Sandbar Brown|BDA486|68;E450|E313|Swamp Mud|907B5F|72;E460|E314|Military Olive|7A6657|72;E310|E413|Dark Brown|9E7F6A|68;BR1|E415|Cedar brown|906E59|112;E160|E44|Soft Sand|F6DABA|72;E220|E46|Coral Sand|EDBE97|97;YR209|E47|Camel|E0B892|128;Y145|E49|Honey Brown|DBAE93|128;Y12|E511|Chocolate Mocha|996E62|240;YR95|E513|Taupe Brown|827167|128;YR92|E514|Dark Chocolate|7A665E|128;Y13|E515|Black Brown|635453|240;E170|E58|Fawn Brown|C99E84|68;YR9|E59|Chestnut|AF7B65|128;E060|E610|Light Mahogany|C17466|68;YR10|E612|Brick Brown|A6796A|128;E130|E614|Maple Syrup|906256|72;YR91|E615|Cherry Cola|7F5449|128;YR148|E66|Light Fawn|CDA692|128;E120|E69|Russet brown|B77A67|72;R27|E711|Old Mahogany|AD7F74|128;R284|E713|Red Bean|9A5F5F|72;R26|E75|Light Rose Taupe|E7B8AE|128;R30|E81|Spanish Pink|F6DDD8|128;R28|E814|Caput Mortuum|826965|128;E050|E85|Cherry Taupe|E9C5C3|97;E430|E914|Bark Brown|826560|72;E380|E92|Ash Rose|E4D4CC|97;E400|E97|Deep Rose Grey|C3A79C|68;FY010|FY00|Fluorescent Yellow|EAE853|72;FY020|FY01|Fluorescent Orange|F2913F|72;FY030|FY02|Fluorescent Red|EC6A67|72;FY050|FY04|Fluorescent Violet|7E82BE|72;G330|G012|Mineral Green|A2C5B9|72;BG5|G013|Muted Turquoise|82B4B3|112;G9|G112|Pale Cobalt Green|96BDAD|112;G6|G113|Dusty Jade Green|72A897|112;G5|G114|Aged Pine Green|66998A|112;G490|G210|Sea Green|81BB9B|72;G410|G24|Celadon|C7D6C5|74;G2|G310|Shamrock Green|6AB178|112;G3|G311|Jade Green|61BB85|112;G1|G312|Emerald Green|299A73|112;G390|G313|Green|2B8761|72;BG1|G315|Dark Emerald|237F6C|112;BG2|G316|Deep Jade Green|307365|112;G120|G34|Pale Green|D3E9CD|97;G8|G36|Glass Green|96CC9D|114;G110|G41|Peppermint|DCEDD2|74;GY2|G410|Grass Green|96BD6B|112;GY172|G43|Vintage Pale Green|DFEBD1|114;G440|G44|Sea Glass Green|C3E1BC|68;G140|G47|Spring Green|ACD496|97;G150|G48|Lettuce|8EC581|0;GY1|G49|Sour Apple|B2D192|114;GG1|GG03|Silver Cloud|D7E0DD|370;GG3|GG05|Evergreen Fog|9CAFAA|368;GG110|GG07|Steel Grey|898C8C|72;CG2|GG10|Soft Cool Grey|D6D8D8|370;BG060|GG11|Fog Grey|BDC0C3|72;BG070|GG12|Pastel Icy Grey|B1BDC3|324;NG07|GG15|Dark Neutral Grey|60666A|112;NG06|GG16|Dark Anchor Grey|686E73|112;GG020|GG24|Wispy Grey|D2D7CF|353;GG040|GG25|Pilgrim Haze|BBC7C1|72;R070|R012|Fruit Punch|E36157|72;Y5|R013|Tomato|DD6C5A|112;R2|R014|Deep Vermilion|C8554E|112;R3|R015|Crimson|B2484F|112;R180|R016|Chili Red|B03F39|72;R150|R112|Reddish Pink|E66D73|72;R100|R12|Pale Coral Pink|FAD9D2|0;YR050|R14|Sheer Peach|F8C4BD|0;R110|R15|Lychee Juice|F8C6C2|97;R21|R16|Light Salmon|F8CACA|240;R1|R210|Deep Blush|DE859B|112;R230|R211|Ruby|B4516C|72;R170|R212|Mulberry|BD5071|72;R6|R213|Pomegranate|BB5164|112;R8|R215|Morello Cherry|984F56|112;RV260|R22|Ballet Pink|FCE6EA|97;RV270|R23|Sakura|FADBE2|68;RV300|R25|Tender Pink|F5B1C4|74;R190|R26|Valentine Pink|ECA7BB|72;R120|R27|Pink Satin|E493AC|97;R9|R28|Pink Carnation|ED9DB6|112;RV330|R310|Purplish Pink|CF7297|72;RV350|R312|Magenta|BE5675|72;R23|R38|Rose Pink|E590AE|112;R160|R410|Raspberry|D86877|68;R4|R412|Cerise|CE506A|112;R5|R413|Amaranth|C3546F|112;R12|R46|Old Rose|DD8D92|112;R200|R48|Cherry Rose|DF7384|68;R242|R50|Orchid Wisp|F8EBEF|74;R290|R513|Deep Wine|955561|72;R7|R514|Prune Juice|915264|112;R250|R54|Lavender Fog|E4CAD5|97;R270|R56|Puce|D6B4BF|72;R280|R57|Rose Dust|C68B9F|68;R240|R59|Wine Berry|9C576A|72;R340|R612|Raisin|825E69|72;R350|R615|Black Grape|6C5C64|72;R282|R69|Dark Mauve|A0777B|72;RV010|RV01|Water Lily|FDF4F9|74;RV120|RV02|Pale Pink Rose|FCECF3|0;RV030|RV04|Light Orchid|F4C6DD|97;RV280|RV05|Pink Pearl|F6C1D7|97;RV050|RV07|Light Disco Pink|EFA9C9|0;R10|RV08|Pastel Pink|ED9BC0|112;RV070|RV09|Disco Pink|EE86B3|68;RP6|RV111|Hot Pink|E6549A|112;R22|RV17|Pink|F3ACC0|112;R14|RV18|Bubblegum|F19BB9|112;R15|RV19|Dahlia Pink|EE91B9|112;RP1|RV212|Rich Raspberry|E13187|112;RV130|RV23|Pink Wisp|F8DFEB|74;RV180|RV25|Rosy Lilac|ECBBD4|97;RV200|RV28|Hibiscus Pink|D58DAE|68;RV320|RV29|Plum Pink|D378A3|68;RV100|RV310|Fuchsia|D55E9D|72;P2|RV311|Pansy|C64994|112;P1|RV314|Grape Juice|9D4574|112;R16|RV316|Grape Jelly|7E447E|112;V140|RV32|Lilac Blush|F8E4F1|0;RV160|RV33|Thistle|EFD4E7|97;V020|RV34|Faded Lilac|EFD4E7|97;V150|RV35|Bright Lilac|E6C9DF|74;RV080|RV39|Bright Fuchsia|E176AA|68;RV240|RV514|Violet Merlot|96637E|72;RV250|RV515|Ripe Mulberry|8B5277|72;V160|RV57|Dark Lilac|D8AED0|68;P4|V010|Faded Violet|997BB5|112;V210|V013|violet|8A5C97|72;V080|V015|Deep Violet|8A7194|72;V090|V016|Eggplant|765A82|0;V050|V08|Light Violet|AE8FC0|72;V070|V112|Vivid Violet|AB6FAD|72;R11|V13|Greyed Lavender|E1D7E8|112;V030|V14|Pale Purple|D4BAD9|97;P3|V18|Bright Lavender|DBB5D5|112;R17|V216|Morning Glory|60509F|112;V230|V22|Lavender Wisp|E1D4E9|97;V060|V29|Dull Violet|9889B7|68;V322|V32|Icy Periwinkle|E2E8F4|74;V330|V34|Periwinkle|DEDDEF|74;R24|V38|Deep Periwinkle|B2B2D9|114;V270|V412|Lobelia|A291C2|68;V320|V414|Electric Indigo|6D64A5|72;P5|V416|Deep Purple|4E4389|112;V250|V46|Lavender|B4A9D3|68;RG110|WG01|Lite Lavender|E0D8DD|353;RG120|WG04|Icy Lavender|DBD4D7|353;RG150|WG06|Star Dust|B4AAB0|324;RG080|WG08|Heathered Grape|92888E|72;CGⅡ00|WG10|Porcelain|F6F7F5|370;WG3|WG26|Silver Grey|BFB6B4|112;WG4|WG27|Antique Silver|ABA5A2|368;WG09|WG37|Dark Charcoal|646163|368;WG130|WG38|Caviar|555656|72;Y010|Y00|Lemon Mist|FCFCEF|74;Y030|Y02|Lemon Chiffon|F7F0C0|97;G030|Y03|Pastel Yellow|F7F4C9|74;Y040|Y06|Butter|F7EB92|74;GY6|Y07|Banana Cream|F0DC89|114;Y050|Y09|Summer Lemon|EDD571|68;Y090|Y110|Honeybee Yellow|F4C248|0;Y2|Y111|Mustard|F0B52E|112;G020|Y14|Pale Lemon Yellow|F2F2A3|97;Y080|Y17|Bright Lemon Yellow|F4E668|72;Y070|Y19|Canary|F5D532|72;YR34|Y210|Pumpkin Yellow|E8A046|128;Y150|Y212|Golden Yellow|DFA045|0;YR2|Y213|Dark Marigold|E39442|112;Y180|Y215|Toffee|D48A45|72;YR1|Y216|Caramel|CA9349|240;Y3|Y26|Light Gold|F0CB6E|114;Y1|Y27|Sunflower|EEC25E|112;Y6|Y28|Corn Yellow|E3BE54|112;YR33|Y29|Melon Yellow|EDA63C|112;Y270|Y311|Termite Beige|D9B56E|68;Y8|Y315|Olive Yellow|C1944B|112;Y121|Y34|Eggnog yellow|FCF4DF|202;Y260|Y39|Straw|EBC786|68;YR260|Y410|Goldenrod|ECB56D|68;E490|Y412|Apple Cider|E6AF83|68;E240|Y413|Fawn|D8A77B|68;Y9|Y415|Sand Storm|CA965F|240;Y210|Y416|Golden Brown|B0794B|72;Y110|Y42|Warm Ivory|FAE6CC|72;YR212|Y43|Warm Beige|F7E5C6|128;YR240|Y45|Cream|F2CBA1|97;YR250|Y46|Peach Yogurt|F2BC82|68;YR6|Y48|Light Apricot|ECBB7B|128;Y140|Y49|Autumn Leaf|ECB668|72;E370|Y515|Light Walnut|B98969|72;Y120|Y55|Golden Champagne|FBE7C4|97;YR230|Y56|Milkshake|F8D395|0;Y130|Y59|Marigold Yellow|E9BF7F|72;Y11|Y611|Dark Sand|D1AC82|112;E280|Y62|Sandy Beige|F8EADB|97;E210|Y69|Milk Tea|E5CAAB|97;GY4|YG012|Yellow Green|D1D376|112;GY42|YG015|Dark Olive|8F8C52|112;GY7|YG06|Sugarcane|E1E6A9|114;G050|YG07|Honeydew Melon|DEE091|74;G060|YG111|Celery|E7DE8E|68;G070|YG112|Lemon Lime|E6DA6F|68;G080|YG113|Pear Green|D8CC50|72;GY5|YG211|Edamame|B3BC54|112;GY8|YG212|Guacamole|A29650|112;G300|YG215|Thatch Green|8F8869|72;G260|YG29|Apple Green|BCC77C|72;G270|YG312|Artichoke Green|AEBF87|72;G230|YG35|Fog Green|C4D1AF|0;G240|YG36|Beige Green|BECAA7|68;G470|YG413|Fern Green|7CA16E|72;GY43|YG414|Dark Fern Green|6D8C68|112;G7|YG415|Cascade Green|5F7566|112;GY3|YG510|Bud Green|B1C763|112;G170|YG610|Bright Lime|9ECC5A|68;G190|YG611|Mantis Green|93C05C|68;G130|YG66|Fresh Green|D5E7AF|74;RG030|YGY02|Abalone Grey|E8E2DA|353;RG050|YGY05|Dovetail Grey|C2B6B4|72;WG01|YGY11|Collingwood Grey|DAD1C4|370;WG050|YGY13|Oyster Grey|DDDBCE|353;WG070|YGY17|Platinum Grey|C5B9AF|72;WG090|YGY18|Stone Grey|968C85|72;E010|YR00|Barely Blush|FCEEDF|74;E330|YR01|Milk White|FBF0E2|0;YR172|YR015|Burnt Orange|DC834A|72;WG0.5|YR02|Peach Silk|FCEDDD|384;YR220|YR03|Pastel Blush|FDEBDB|74;R18|YR04|Pastel Peach|FAE8D6|240;E020|YR05|Cotton Pearl|FBE4D5|2;E090|YR06|Raw Cashew|F9DBC2|97;YR4|YR07|Salmon Orange|F9C19F|114;YR7|YR09|Sandstone|F4A770|128;YR110|YR11|Peachy Blush|FDE2D3|97;Y10|YR111|Persimmon|F08F43|112;YR3|YR112|Orange|F0873D|112;Y4|YR17|Sunset Orange|F6BB8A|240;YR170|YR19|Marigold Orange|F6B35D|68;YR180|YR213|Squash Orange|E67D56|72;E070|YR214|Terracotta|E1886E|0;E080|YR215|Aged Cherry Wood|BB6151|72;YR205|YR25|Powder Orange|F6B799|128;YR8|YR29|Grapefruit|F29873|128;E110|YR312|Light Earth Brown|D19271|68;BR2|YR313|Potato Brown|BD7D59|240;E260|YR314|Sandalwood|AE7054|72;R19|YR33|Rose Cream|FAE1D3|242;R20|YR34|Peach Cream|F9CFC0|240;YR20|YR37|Roasted Cashew|F1B88E|128;YR107|YR38|Burnt Ochre|E6AB82|128;BR3|YR39|Cinnamon|E7A688|240;R080|YR43|Pale Cherry Pink|FDE2D7|97;E030|YR45|Rosewater|F5CFC1|74;R29|YR47|Dusty Peach|F7CDBF|202;YR090|YR511|Pale Coral|F2A183|72;YR190|YR513|Papaya|EE7D56|68;YR5|YR515|Burnt Sienna|CC795A|240;YR030|YR52|Cameo Rose|FBE6DE|97;R030|YR54|Pink Frost|FBDDD2|0;E470|YR55|Pink Lemonade|F3CCC1|97;R090|YR56|Light Apricot Pink|F7D1C3|2;BR208|YR57|Tropical Peach|F7BCA8|202;R050|YR58|Pink Sand|F9C4B7|74;YR070|YR59|Cantaloupe|F6B79E|97;0|0|Colorless Blender|FFFEFE|0";
+  const OHUHU_RAW = "120|120|120|120|Black|2B2C2B|3875;B00||||Ice|F9FCFF|0;B010||B389|B389|Blue Lagoon|65C2D9|0;B015|B090|||Celadon Blue|167AA8|2176;B02|BG4|||Light Minty Blue|C8E8EB|3944;B03|B030|B996||Frost|C9E1E8|3652;B04|B040|||Pale Cyan|BEDFE9|0;B05|B050|||Robin Egg Blue|B5DDE9|3652;B06|B110|||Light Cerulean|94D5E8|2248;B07||B292||Light Blue|9DD7EB|0;B08|PB7|B289|B289|Cotton Candy Blue|88CFDF|3875;B09|B070|||Tahitian Blue|5FBDD8|3088;B111|PB8|B883|B883|Pool Blue|1FA3D9|3875;B112|B080|B683||Process Blue|1E97C8|2176;B114|B64|B860|B860|Cerulean Blue|1D7B9F|3872;B115|PB6|B956|B956|Classic Blue|14629D|3874;B21|MG020|||Porcelain Blue|E5F2F2|11844;B210|||BG04|Daydream|A4CCE1|0;B27|MG030|MG030||Fog Blue|C7D8E4|2176;B28|B250|B190||Smoke Blue|B0D3E4|3652;B29|||BG02|Pale Classic Blue|A5D5E9|0;B30|||BG25|Bridal Blue|EFF3F5|0;B310|BGⅡ03|MG031|MG031|Blue Dusk|B1C8D1|12104;B311|MG060|MG060||Stone Blue|96BCC9|11280;B312|||BG15|Slate Blue|83ABBD|0;B315|PB11|B459|B459|Deep Cerulean|508094|3840;B38|||BG26|Bridal Shadow|D4DEE5|0;B39|||BG27|Dove Blue|C8D4DA|0;B411|BGⅡ05|MG069|MG069|Rich Slate Blue|7B99A8|12032;B412|MG100|||Gunmetal Blue|628391|2176;B415|BGⅡ09|MG170|MG170|Stormy Night|4C5C66|12032;BG010||G482|G482|Peacock Blue|3BBABA|0;BG011|G500|||Teal|1DB2B7|2176;BG04|G322|||Sea Spray|BCE1E4|2248;BG05|BG68|G191|G191|Light Sea Blue|AADBDE|3840;BG09|G326|||Aquamarine|8ED0CF|2248;BG114|PB9|||Faded Teal|5FBCC3|3875;BG115||G460|G460|Dark Teal|5094A6|0;BG19|G324|||Sea Blue|92D1D2|2176;BG21|G320|||Mint Whisp|EBF4ED|2248;BG211|G360|G382||Spearmint|7DC7AC|3088;BG212|G4|G473||Bright Pine Green|35B392|3872;BG213|||G463|Bright Parrot Green|38A98A|0;BG215|BG8|||Dark Pine Green|24917A|3840;BG22||G693||Mint Mist|D9EDDE|0;BG24|G420|G786||Sea Glass Blue|C9E4D1|3652;BG310|G340|G190||Seafoam Green|B2DDD5|3652;BG311|PB10|G477|G477|Turquoise|4FBCA9|3875;BG312||G471||Deep Turquoise|3DAEA3|0;BG313|||G474|Lake Green|31AD9E|0;BG314|BG6|G862|G862|Peacock Green|22918A|3840;BG315|BG7|G850|G850|Castleton Green|33867C|3840;BG39|||BG11|Aqua|A8D9D0|0;BGY00|BG050|BG050||Cashmere Grey|D9DFDF|11844;BGY02|BG9|||Pigeon Grey|BBC4C8|3912;BGY05||BG082|BG082|Shark Grey|8D9299|0;BGY08||MG109||Gentleman Grey|5A727E|0;BGY13|GG060|||Seagull Grey|A2A9AC|11280;BGY15|GG5|GG080||Blue Steel Grey|95A1A5|12064;BGY17||GG090|GG090|Cyberspace|727F85|0;BGY18|GG9|||Graphite Grey|727B7D|12032;BGY24|CGⅡ07|BG083|BG083|Storm Grey|74838B|12067;BGY25|CGⅡ08|||Cracked Pepper|6C777E|3840;BGY35|CGⅡ09|||Iron Grey|666C75|12032;BGY36||BG120||Navy Grey|606D75|0;BGY38|NG09|CG140||Charcoal Grey|52555A|12032;BV013|B380|B572||French Ultramarine|425EAA|3088;BV014||B768||Ultramarine|2D56A7|0;BV015|B440|||Deep Ultramarine|4B56A4|2176;BV03||B991||Powder Blue|E5E9F5|0;BV04||B188||Light Cornflower|C9D8F1|0;BV05|B340|B287||Cornflower|A9C7E9|3652;BV08|B350|||Havelock Blue|88AAD7|3088;BV09||B369||Deep Cornflower|6F8EC6|0;BV115|V450|||Shadow Blue|737496|2176;BV15|V340|||Dusty Periwinkle|C4C8DC|2176;BV18|V350|V281||Hydrangea Blue|ADAED2|0;BV19||B271||Blue Iris|A7A8C9|0;BV210|V390|V473||Blueberry|5761A8|2176;BV26|R25|B281|B281|Pale Blue Violet|B9BADE|3912;BV27||V377||Bluebell|959FCE|0;BV28|V370|V381||Bluebonnet|7082C1|3088;BV29|R13|||Iris|6675AA|3872;BV30||||Snow|F0F5F5|0;BV31|BG3|MG011|MG011|Cloud Blue|E5EAEE|3944;BV310|PB2|B575|B575|Brilliant Blue|578AC3|3875;BV311|B180|B672||Royal Blue|206AB4|2176;BV312|B190|B878||Deep Royal Blue|2168B3|2176;BV314|PB3|B659||Lapis Lazuli|4C72A7|3840;BV315|PB4|B953|B953|Cobalt Blue|396B98|3840;BV316|||B288|Prussian Blue|3E669B|0;BV32|B220|||Pale Sky Blue|DEECF3|3652;BV33||||Dewdrop|E2EEF3|0;BV34||B194||Ice Blue|D0E3EE|0;BV35|B120|B193||Arctic Blue|BCDBED|3652;BV37||B294||Glacier Blue|84B5DD|0;BV38|PB1|B290|B290|Sky Blue|92BAE0|3946;BV39|B170|||Pale Cerulean Blue|6B96CC|0;BV414|B270|B383||Denim Blue|7198BB|2176;BV415|B290|B563||Antwerp Blue|4687AB|3088;BV45|B150|||Pale Hyacinth|A1C4E5|0;BV48|B260|B291||Distressed Denim|A0BBD3|3088;BV510|||BG07|Faded Denim|83A2CD|0;BV514|PB5|B463|B463|Vintage Navy|546E9B|3840;BV515|B300|||Navy|4C688D|0;BV58|B140|||Crystal Blue|8FC8EA|3088;BV59||B384||Summer Sky|81ABDB|0;CG01|CG020|||Cloud Grey|EEEFEE|11844;CG02|CG030|||Light Grey|E8EBEA|10440;CG03||CG022||Beacon Grey|E4EBEB|0;CG11|||MG27|Cadet Grey|E3E5E3|0;CG13||CG023||Thundercloud Grey|E3E5E5|0;CG14||CG040||Pewter Grey|D8D8D8|0;CG15|||CG081|Slate Grey|BBBEC1|0;CG16|||CG083|Neutral Grey|B5BBBE|0;CG17|CG5|BG081||Cool Grey|A3A8AE|12064;CG18|CGⅡ04|||Icy Grey|9EA7AF|12067;CG24|CG050|||Grey|BDC1C0|3652;CG25|NG03|CG041||Deep Grey|A9ACAC|12032;CG26||CG051|CG051|Anchor Grey|A0A5A4|0;CG27||CG071||Dark Grey|888B90|0;CG28|CG070|CG070||Web Grey|7E8488|11280;E011|E434|||Pale Camo Green|AEAA97|2176;E03||G391||Pale Sage|EEEFE0|0;E05|G220|||Pale Moss|E5E8D1|3652;E06|E432|||Bog Mist Green|DCD8C2|2176;E111|YG100|YG100||Pewter Green|BDAD96|8192;E13||E195||Limestone|DED6C1|0;E14|YG040|||Khaki Beige|DCD3C1|11844;E17|Y250|||Sage Grey|DBCEAA|2176;E19|YG080|||Dried Sage|D0C6AB|11280;E211|E440|||Light Elm Wood|D5BA8A|3088;E212|Y7|||Dusty Olive|C0AD79|3840;E213|||YG31|Khaki Green|B59765|0;E215||YG130||Dark Khaki Green|796B59|0;E22|GY173|||Lime Juice|F2E8C8|3944;E23|||YG01|Champagne Froth|EDE2C2|0;E26|Y230|Y190||Pale Celery|EAD9B1|3652;E30||E989||French Grey|E3D6C4|0;E311|E300|||Sandbar Brown|BDA486|3088;E312||E463|E463|Fennel Seed|B49B75|0;E313|E450|||Swamp Mud|907B5F|2176;E314|E460|||Military Olive|7A6657|2176;E315||E440|E440|Vandyke Brown|7C6A5D|0;E36||E289||Old Salem Grey|DDCBA6|0;E411||E475||Tumbleweed|CB966E|0;E413|E310|E460||Dark Brown|9E7F6A|3088;E415|BR1|E557|E557|Cedar brown|906E59|3874;E44|E160|||Soft Sand|F6DABA|2176;E46|E220|||Coral Sand|EDBE97|3652;E47|YR209|E288|E288|Camel|E0B892|4096;E49|Y145|E294|E294|Honey Brown|DBAE93|4096;E50|||MG09|Modern Grey|EFE1CD|0;E511|Y12|E357|E357|Chocolate Mocha|996E62|7936;E512|||E340|Espresso|876A63|0;E513|YR95|E340||Taupe Brown|827167|4096;E514|YR92|E342|E342|Dark Chocolate|7A665E|4096;E515|Y13|E533|E533|Black Brown|635453|7936;E57|||E198|Cappuccino|D0AD94|0;E58|E170|||Fawn Brown|C99E84|3088;E59|YR9|E367|E367|Chestnut|AF7B65|4096;E610|E060|||Light Mahogany|C17466|3088;E612|YR10|E558|E558|Brick Brown|A6796A|4096;E613||E769|E769|Reddish Brown|9C6256|0;E614|E130|||Maple Syrup|906256|2176;E615|YR91|E644|E644|Cherry Cola|7F5449|4096;E64||E180||Light Taupe|D0B5A6|0;E66|YR148|E189||Light Fawn|CDA692|4096;E69|E120|E373||Russet brown|B77A67|2176;E710||E363||Copper Brown|C79087|0;E711|R27|E364|E364|Old Mahogany|AD7F74|4096;E712||E355||Sweet Rosy Brown|AA7373|0;E713|R284|||Red Bean|9A5F5F|2176;E714||R446|R446|Madder Brown|8C5755|0;E75|R26|E190|E190|Light Rose Taupe|E7B8AE|4096;E81|R30|R192|R192|Spanish Pink|F6DDD8|4096;E810|||RG28|Rosy Finch|AC8986|0;E814|R28|E258|E258|Caput Mortuum|826965|4096;E85|E050|E183||Cherry Taupe|E9C5C3|3652;E912||E262|E262|Hearthstone|AB887F|0;E913||E356||Walnut Brown|8F716A|0;E914|E430|||Bark Brown|826560|2176;E915||E530||Dark Bark Brown|655450|0;E92|E380|||Ash Rose|E4D4CC|3652;E93||E188||Rosy Grey|DDC6BE|0;E96|||RG21|Dark Rose Grey|CDACA5|0;E97|E400|||Deep Rose Grey|C3A79C|3088;FY00|FY010|FY010||Fluorescent Yellow|EAE853|2176;FY01|FY020|FY020||Fluorescent Orange|F2913F|2176;FY02|FY030|FY030||Fluorescent Red|EC6A67|2176;FY03||FY040||Fluorescent Pink|E76FA6|0;FY04|FY050|FY050||Fluorescent Violet|7E82BE|2176;G012|G330|||Mineral Green|A2C5B9|2176;G013|BG5|||Muted Turquoise|82B4B3|3872;G112|G9|G177|G177|Pale Cobalt Green|96BDAD|3872;G113|G6|||Dusty Jade Green|72A897|3872;G114|G5|||Aged Pine Green|66998A|3874;G210|G490|G370||Sea Green|81BB9B|2176;G213||G458|G458|Rainforest Green|468C6A|0;G215||G448||Dark Green|447C69|0;G24|G410|G493||Celadon|C7D6C5|2248;G29||G271||Faded Green|93B69C|0;G310|G2|G472|G472|Shamrock Green|6AB178|3875;G311|G3|||Jade Green|61BB85|3840;G312|G1|G750|G750|Emerald Green|299A73|3875;G313|G390|||Green|2B8761|2176;G315|BG1|G950|G950|Dark Emerald|237F6C|3874;G316|BG2|G840|G840|Deep Jade Green|307365|3872;G34|G120|G794||Pale Green|D3E9CD|3652;G36|G8|||Glass Green|96CC9D|3947;G37|||GG28|Rosemary Green|7EB992|0;G41|G110|G796||Peppermint|DCEDD2|2248;G410|GY2|G483|G483|Grass Green|96BD6B|3875;G42||||Limeade|E3EFD2|0;G43|GY172|||Vintage Pale Green|DFEBD1|3944;G44|G440|G185||Sea Glass Green|C3E1BC|3088;G47|G140|G189||Spring Green|ACD496|3652;G48|G150|||Lettuce|8EC581|0;G49|GY1|G284|G284|Sour Apple|B2D192|3946;GG02|||MG25|Mist|EBECE7|0;GG03|GG1|GG010|GG010|Silver Cloud|D7E0DD|12136;GG05|GG3|GG030|GG030|Evergreen Fog|9CAFAA|12064;GG07|GG110|||Steel Grey|898C8C|2176;GG10|CG2|BG042|BG042|Soft Cool Grey|D6D8D8|12136;GG11|BG060|BG043|BG043|Fog Grey|BDC0C3|2176;GG12|BG070|BG080||Pastel Icy Grey|B1BDC3|11280;GG15|NG07|CG090||Dark Neutral Grey|60666A|3840;GG16|NG06|CG080||Dark Anchor Grey|686E73|3840;GG18||CG130|CG130|Eclipse Grey|5C6069|0;GG20||CG021||Pale Grey|E4E7E2|0;GG24|GG020|||Wispy Grey|D2D7CF|11844;GG25|GG040|||Pilgrim Haze|BBC7C1|2176;GG28||YG140||Rock Bottom Grey|71746C|0;R012|R070|||Fruit Punch|E36157|2176;R013|Y5|||Tomato|DD6C5A|3872;R014|R2|R687||Deep Vermilion|C8554E|3875;R015|R3|R586|R586|Crimson|B2484F|3840;R016|R180|||Chili Red|B03F39|2176;R111||R588|R588|Hot Pink Carnation|E37078|0;R112|R150|||Reddish Pink|E66D73|2176;R114|||R688|Scarlet|D54B4A|0;R12|R100|||Pale Coral Pink|FAD9D2|0;R14|YR050|||Sheer Peach|F8C4BD|0;R15|R110|R197||Lychee Juice|F8C6C2|3652;R16|R21|R193||Light Salmon|F8CACA|7936;R17|||R188|Baby Pink|F8CDCD|0;R19||R394||Amsterdam Rose|E07A7F|0;R210|R1|R393|R393|Deep Blush|DE859B|3875;R211|R230|||Ruby|B4516C|2176;R212|R170|||Mulberry|BD5071|2176;R213|R6|RV783|RV783|Pomegranate|BB5164|3840;R214||R872|R872|Cranberry|B1495C|0;R215|R8|R865|R865|Morello Cherry|984F56|3874;R22|RV260|||Ballet Pink|FCE6EA|3652;R23|RV270|RV193||Sakura|FADBE2|3088;R25|RV300|||Tender Pink|F5B1C4|2248;R26|R190|||Valentine Pink|ECA7BB|2176;R27|R120|R296||Pink Satin|E493AC|3652;R28|R9|R293|R293|Pink Carnation|ED9DB6|3874;R29|||RG05|Dusty Fuchsia|E49AAF|0;R310|RV330|RV591||Purplish Pink|CF7297|2176;R312|RV350|||Magenta|BE5675|2176;R38|R23|RV390|RV390|Rose Pink|E590AE|3840;R410|R160|||Raspberry|D86877|3088;R412|R4|R584||Cerise|CE506A|3874;R413|R5|RV687||Amaranth|C3546F|3875;R414||R585|R585|Light Maroon|BF6277|0;R46|R12|||Old Rose|DD8D92|3872;R48|R200|R490||Cherry Rose|DF7384|3088;R50|R242|R495||Orchid Wisp|F8EBEF|2248;R510||R457|R457|Wine Red|905261|0;R513|R290|R455||Deep Wine|955561|2176;R514|R7|RV757|RV757|Prune Juice|915264|3874;R515|||R573|French Roast Coffee|7C5B5B|0;R53|||RG25|Lilac Lace|EED3DF|0;R54|R250|R189||Lavender Fog|E4CAD5|3652;R56|R270|||Puce|D6B4BF|2176;R57|R280|R278||Rose Dust|C68B9F|3088;R58||R480||Garnet Rose|BA6E81|0;R59|R240|R468||Wine Berry|9C576A|2176;R612|R340|R247||Raisin|825E69|2176;R613||R341||Burgundy Bark|7D6065|0;R614|||RG30|Plum Espresso|77626A|0;R615|R350|||Black Grape|6C5C64|2176;R68||R275|R275|Deep Mauve|AA858C|0;R69|R282|||Dark Mauve|A0777B|2176;RV00||||Evening Primrose|FCF3F9|0;RV01|RV010|||Water Lily|FDF4F9|2248;RV02|RV120|||Pale Pink Rose|FCECF3|0;RV04|RV030|RV910||Light Orchid|F4C6DD|3652;RV05|RV280|RV198||Pink Pearl|F6C1D7|3652;RV07|RV050|||Light Disco Pink|EFA9C9|0;RV08|R10|RV210||Pastel Pink|ED9BC0|3875;RV09|RV070|RV394||Disco Pink|EE86B3|3088;RV111|RP6|RV610|RV610|Hot Pink|E6549A|3872;RV17|R22|R295|R295|Pink|F3ACC0|3840;RV18|R14|RV211||Bubblegum|F19BB9|3840;RV19|R15|RV398||Dahlia Pink|EE91B9|3840;RV210||RV477||Red Violet|CC739E|0;RV211||RV593||Dragonfruit Pink|D4488D|0;RV212|RP1|RV789|RV789|Rich Raspberry|E13187|3874;RV23|RV130|RV192||Pink Wisp|F8DFEB|2248;RV24||RV194|RV194|Dull Pink|F3C3DA|0;RV25|RV180|RV295||Rosy Lilac|ECBBD4|3652;RV27||RV380||Orchid Pink|DD92BD|0;RV28|RV200|RV288||Hibiscus Pink|D58DAE|3088;RV29|RV320|RV490||Plum Pink|D378A3|3088;RV31||RV195||Lilac Mist|F9E5EE|0;RV310|RV100|||Fuchsia|D55E9D|2176;RV311|P2|V567|V567|Pansy|C64994|3875;RV313||RV777||Dark Pansy|B9398D|0;RV314|P1|RV968|RV968|Grape Juice|9D4574|3874;RV315|||V286|Deep Pansy|873E76|0;RV316|R16|V651||Grape Jelly|7E447E|3840;RV32|V140|V192||Lilac Blush|F8E4F1|0;RV33|RV160|||Thistle|EFD4E7|3652;RV34|V020|||Faded Lilac|EFD4E7|3652;RV35|V150|V191||Bright Lilac|E6C9DF|2248;RV39|RV080|RV497||Bright Fuchsia|E176AA|3088;RV44|||RG26|Aged Lilac|DFBED5|0;RV45||R186|R186|Plum Blossom|D9BBCC|0;RV514|RV240|RV457||Violet Merlot|96637E|2176;RV515|RV250|RV649||Ripe Mulberry|8B5277|2176;RV52||||Pale Lilac|F0DBEA|0;RV53||V789||Lilac|E1CCE3|0;RV57|V160|V185||Dark Lilac|D8AED0|3088;RV58||V280|V280|Deep Lilac|CB96BD|0;V010|P4|V369|V369|Faded Violet|997BB5|3875;V013|V210|V460||violet|8A5C97|2176;V015|V080|V463||Deep Violet|8A7194|2176;V016|V090|V449||Eggplant|765A82|0;V07||V276|V276|Smoky Lavender|AB94C5|0;V08|V050|||Light Violet|AE8FC0|2176;V09||V268||Vintage purple|A77FB6|0;V11|||BG35|Pale Orchid|ECE1EF|0;V112|V070|||Vivid Violet|AB6FAD|2176;V12||V890||Dusty Orchid|E6DBED|0;V13|R11|V891|V891|Greyed Lavender|E1D7E8|3874;V14|V030|||Pale Purple|D4BAD9|3652;V15|||V285|Wisteria|CBB8D6|0;V18|P3|V284||Bright Lavender|DBB5D5|3875;V214||V660|V660|Purple|7B54A0|0;V216|R17|||Morning Glory|60509F|3840;V22|V230|||Lavender Wisp|E1D4E9|3652;V23||V188||Pale Lavender|D9D1E7|0;V24||V287|V287|Evening Petunia|C9BBDA|0;V25||V289||Violet Rose|CCB5D6|0;V29|V060|V380||Dull Violet|9889B7|3088;V32|V322|V889||Icy Periwinkle|E2E8F4|2248;V33||B990|B990|Lavender Mist|E3E7F2|0;V34|V330|||Periwinkle|DEDDEF|2248;V35||V187||Lavender Silk|C7C2E1|0;V38|R24|V189|V189|Deep Periwinkle|B2B2D9|3912;V411||V366||Lavender Indigo|9C93C4|0;V412|V270|||Lobelia|A291C2|3088;V413||V558||Blue Violet|7B6EAE|0;V414|V320|||Electric Indigo|6D64A5|2176;V416|P5|||Deep Purple|4E4389|3875;V46|V250|||Lavender|B4A9D3|3088;WG01|RG110|||Lite Lavender|E0D8DD|11844;WG04|RG120|||Icy Lavender|DBD4D7|11844;WG05||RG140||Lavender Grey|DBD5D8|0;WG06|RG150|RG160||Star Dust|B4AAB0|11280;WG08|RG080|RG080||Heathered Grape|92888E|2176;WG10|CGⅡ00|BG038||Porcelain|F6F7F5|12138;WG11|||MG33|Baby Powder White|F0F0EE|0;WG12||BG041|BG041|Smoke White|E9E6E4|0;WG23||WG160|WG160|Dorian Grey|D9D4D2|0;WG24||RG040||Pavestone Grey|CDC3C3|0;WG26|WG3|||Silver Grey|BFB6B4|3872;WG27|WG4|WG170|WG170|Antique Silver|ABA5A2|12064;WG28||WG180||Jet Grey|918B88|0;WG35||WG190|WG190|Peppercorn Grey|817673|0;WG36||WG200||Deep Slate Grey|645C5E|0;WG37|WG09|||Dark Charcoal|646163|12032;WG38|WG130|||Caviar|555656|2176;Y00|Y010|||Lemon Mist|FCFCEF|2248;Y02|Y030|Y196||Lemon Chiffon|F7F0C0|3652;Y03|G030|G193||Pastel Yellow|F7F4C9|2248;Y06|Y040|||Butter|F7EB92|2248;Y07|GY6|||Banana Cream|F0DC89|3946;Y08||Y397|Y397|Pineapple|EFD97F|0;Y09|Y050|||Summer Lemon|EDD571|3088;Y110|Y090|||Honeybee Yellow|F4C248|0;Y111|Y2|Y696|Y696|Mustard|F0B52E|3875;Y14|G020|G195||Pale Lemon Yellow|F2F2A3|3652;Y17|Y080|||Bright Lemon Yellow|F4E668|2176;Y19|Y070|||Canary|F5D532|2176;Y210|YR34|Y593|Y593|Pumpkin Yellow|E8A046|4096;Y211||Y697|Y697|Deep Yellow|E09B3E|0;Y212|Y150|||Golden Yellow|DFA045|0;Y213|YR2|Y792|Y792|Dark Marigold|E39442|3874;Y214||YR593||Sweet Potato|DD8B3F|0;Y215|Y180|||Toffee|D48A45|2176;Y216|YR1|Y583|Y583|Caramel|CA9349|7971;Y26|Y3|Y295|Y295|Light Gold|F0CB6E|3947;Y27|Y1|Y494||Sunflower|EEC25E|3840;Y28|Y6|Y495|Y495|Corn Yellow|E3BE54|3840;Y29|YR33|Y691|Y691|Melon Yellow|EDA63C|3872;Y310||Y488|Y488|Gold Satin|E1B867|0;Y311|Y270|||Termite Beige|D9B56E|3088;Y312|||YG07|Dark Moon Yellow|D8B15E|0;Y315|Y8|Y764|Y764|Olive Yellow|C1944B|3840;Y34|Y121|Y195|Y195|Eggnog yellow|FCF4DF|6344;Y37||Y291||Light Wheat|ECD0A0|0;Y38|||YG05|Wheat|E2C698|0;Y39|Y260|||Straw|EBC786|3088;Y40||||Lemon Meringue|F8F2E8|0;Y41||||Vanilla Yellow|F4E5D4|0;Y410|YR260|||Goldenrod|ECB56D|3088;Y411||YR394|YR394|Eggshell Brown|F1B982|0;Y412|E490|||Apple Cider|E6AF83|3088;Y413|E240|||Fawn|D8A77B|3088;Y415|Y9|Y585|Y585|Sand Storm|CA965F|7936;Y416|Y210|Y569||Golden Brown|B0794B|2176;Y42|Y110|||Warm Ivory|FAE6CC|2176;Y43|YR212|E191|E191|Warm Beige|F7E5C6|4096;Y45|YR240|||Cream|F2CBA1|3652;Y46|YR250|||Peach Yogurt|F2BC82|3088;Y48|YR6|Y396|Y396|Light Apricot|ECBB7B|4096;Y49|Y140|||Autumn Leaf|ECB668|2176;Y515|E370|||Light Walnut|B98969|2176;Y516||E761|E761|Walnut|9D6E50|0;Y52||||Corn Silk|F9EFD4|0;Y53||||Champagne|FAEFD4|0;Y55|Y120|||Golden Champagne|FBE7C4|3652;Y56|YR230|||Milkshake|F8D395|0;Y57||E293|E293|Unbleached Titanium|FBD4A2|0;Y58|||YG04|Orange Sorbet|ECC48C|0;Y59|Y130|||Marigold Yellow|E9BF7F|2176;Y610||E182|E182|Sand|DDC5A3|0;Y611|Y11|E280||Dark Sand|D1AC82|3840;Y613||E371|E371|Twine Beige|C3A779|0;Y615||Y468|Y468|Olive Wood|A6825A|0;Y62|E280|||Sandy Beige|F8EADB|3652;Y66||E286||Almond Cream|E8C8A2|0;Y68||E187||Light Milk Tea|E9D1AD|0;Y69|E210|||Milk Tea|E5CAAB|3652;YG00||||Lemon Water|F7FAE8|0;YG011|||YG28|Wasabi|DAD68E|0;YG012|GY4|G289|G289|Yellow Green|D1D376|3874;YG013||G487|G487|Chartreuse|CCC24F|0;YG014||G369||Matcha|A5A74F|0;YG015|GY42|G554|G554|Dark Olive|8F8C52|3840;YG05|||YG27|Pale Yellow Green|D9E2A4|0;YG06|GY7|||Sugarcane|E1E6A9|3944;YG07|G050|G291||Honeydew Melon|DEE091|2248;YG111|G060|G292||Celery|E7DE8E|3088;YG112|G070|G495||Lemon Lime|E6DA6F|3088;YG113|G080|||Pear Green|D8CC50|2176;YG114||G578||Olive Green|BEAC4E|0;YG211|GY5|||Edamame|B3BC54|3874;YG212|GY8|G468|G468|Guacamole|A29650|3872;YG215|G300|G536||Thatch Green|8F8869|2176;YG29|G260|G287||Apple Green|BCC77C|2176;YG312|G270|||Artichoke Green|AEBF87|2176;YG313||G364||Camo Green|99A975|0;YG314|||GG23|Army Green|A9A87C|0;YG35|G230|||Fog Green|C4D1AF|0;YG36|G240|||Beige Green|BECAA7|3088;YG413|G470|||Fern Green|7CA16E|2176;YG414|GY43|G345|G345|Dark Fern Green|6D8C68|3840;YG415|G7|||Cascade Green|5F7566|3840;YG510|GY3|G479|G479|Bud Green|B1C763|3874;YG512|||GG20|Sap Green|98AA55|0;YG59|||GG18|Avocado Green|C2D47C|0;YG610|G170|G494||Bright Lime|9ECC5A|3088;YG611|G190|||Mantis Green|93C05C|3088;YG66|G130|G299||Fresh Green|D5E7AF|2248;YGY01||RG020||Cornforth White|EFECE7|0;YGY02|RG030|||Abalone Grey|E8E2DA|11844;YGY03||E685||Worldly Grey|E6DDD2|0;YGY05|RG050|||Dovetail Grey|C2B6B4|2176;YGY11|WG01|WG150|WG150|Collingwood Grey|DAD1C4|12138;YGY13|WG050|WG050||Oyster Grey|DDDBCE|11844;YGY17|WG070|||Platinum Grey|C5B9AF|2176;YGY18|WG090|||Stone Grey|968C85|2176;YGY20|||YG33|Shoreline Grey|EEECE7|0;YGY21||YG010||Pearl|EEEDE7|0;YGY22||YG020|YG020|Grey Tint|E1DDD8|0;YGY23|||YG35|Grey Screen|D2D0CA|0;YGY24||YG030||Horizon Grey|D1CFC8|0;YGY25||YG040|YG040|Sea Salt|D3D2CA|0;YGY26||YG051||Cement Grey|B0AEA1|0;YGY27||YG150|YG150|Deep Horizon Grey|A19D8E|0;YR00|E010|||Barely Blush|FCEEDF|2248;YR01|E330|||Milk White|FBF0E2|0;YR014||YR687||Tuscan Orange|DA8857|0;YR015|YR172|||Burnt Orange|DC834A|2176;YR016||||Canyon Red|D17B47|0;YR02|WG0.5|WG140|WG140|Peach Silk|FCEDDD|12288;YR03|YR220|||Pastel Blush|FDEBDB|2248;YR04|R18|E494|E494|Pastel Peach|FAE8D6|7936;YR05|E020|||Cotton Pearl|FBE4D5|72;YR06|E090|||Raw Cashew|F9DBC2|3652;YR07|YR4|YR295||Salmon Orange|F9C19F|3946;YR09|YR7|YR596|YR596|Sandstone|F4A770|4096;YR11|YR110|YR297||Peachy Blush|FDE2D3|3652;YR110||YR695||Light Orange|EA9150|0;YR111|Y10|||Persimmon|F08F43|3840;YR112|YR3|YR792||Orange|F0873D|3874;YR114||YR892|YR892|Deep Sunset Orange|EA704F|0;YR115|||Y794|Blood Orange|E67A49|0;YR17|Y4|||Sunset Orange|F6BB8A|7968;YR19|YR170|YR696||Marigold Orange|F6B35D|3088;YR213|YR180|||Squash Orange|E67D56|2176;YR214|E070|E686||Terracotta|E1886E|0;YR215|E080|||Aged Cherry Wood|BB6151|2176;YR25|YR205|YR196|YR196|Powder Orange|F6B799|4096;YR27||YR496||Peach Cobbler|F0A682|0;YR28|||Y360|Apricot|F5AC83|0;YR29|YR8|YR495|YR495|Grapefruit|F29873|4096;YR310||E384||Light Toffee|D49A7B|0;YR312|E110|||Light Earth Brown|D19271|3088;YR313|BR2|E763|E763|Potato Brown|BD7D59|7971;YR314|E260|||Sandalwood|AE7054|2176;YR316||E645|E645|Hazelnut Cocoa|90604C|0;YR33|R19|R196|R196|Rose Cream|FAE1D3|8008;YR34|R20|E194|E194|Peach Cream|F9CFC0|7936;YR35|||RG10|Pale Rose|F9C5B2|0;YR36||E399||Orange Pie|F2BF9E|0;YR37|YR20|E477|E477|Roasted Cashew|F1B88E|4096;YR38|YR107|YR492|YR492|Burnt Ochre|E6AB82|4096;YR39|BR3|E287|E287|Cinnamon|E7A688|7970;YR42|||RG01|Light Champagne|FCE6DA|0;YR43|R080|||Pale Cherry Pink|FDE2D7|3652;YR44||R194|R194|Pale Complexion|F4D5C6|0;YR45|E030|||Rosewater|F5CFC1|2248;YR47|R29|R195|R195|Dusty Peach|F7CDBF|6344;YR50||||Seashell|F8F4EE|0;YR510||YR493|YR493|Spicy Salmon|F4A891|0;YR511|YR090|YR494||Pale Coral|F2A183|2176;YR513|YR190|||Papaya|EE7D56|3088;YR515|YR5|E679|E679|Burnt Sienna|CC795A|7970;YR52|YR030|YR198||Cameo Rose|FBE6DE|3652;YR53||||Rose Quartz|FADDCF|0;YR54|R030|R198||Pink Frost|FBDDD2|0;YR55|E470|||Pink Lemonade|F3CCC1|3652;YR56|R090|||Light Apricot Pink|F7D1C3|72;YR57|BR208|YR296||Tropical Peach|F7BCA8|6344;YR58|R050|R294||Pink Sand|F9C4B7|2248;YR59|YR070|||Cantaloupe|F6B79E|3652;0|0|0|0|Colorless Blender|FFFEFE|0";
+
+  const KIT_META = [
+    { key: "ohuhu-24",    label: "Ohuhu Honolulu 24 Classic",     brand: "Ohuhu", bit: 0 },
+    { key: "ohuhu-48c",   label: "Ohuhu Honolulu 48 Classic",     brand: "Ohuhu", bit: 1 },
+    { key: "ohuhu-sweet", label: "Ohuhu 48 Sweetness Pastels",    brand: "Ohuhu", bit: 2 },
+    { key: "ohuhu-bloss", label: "Ohuhu 48 Blossoming Pastels",   brand: "Ohuhu", bit: 3 },
+    { key: "ohuhu-mid",   label: "Ohuhu 48 Mid-Tones",            brand: "Ohuhu", bit: 4 },
+    { key: "ohuhu-72",    label: "Ohuhu Honolulu 72 Classic",     brand: "Ohuhu", bit: 5 },
+    { key: "ohuhu-96p",   label: "Ohuhu 96 Pastels",              brand: "Ohuhu", bit: 6 },
+    { key: "ohuhu-104",   label: "Ohuhu Honolulu 104",            brand: "Ohuhu", bit: 7 },
+    { key: "ohuhu-120",   label: "Ohuhu Honolulu 120",            brand: "Ohuhu", bit: 8 },
+    { key: "ohuhu-168",   label: "Ohuhu Honolulu 168",            brand: "Ohuhu", bit: 9 },
+    { key: "ohuhu-216",   label: "Ohuhu Honolulu 216",            brand: "Ohuhu", bit: 10 },
+    { key: "ohuhu-320",   label: "Ohuhu Honolulu 320",            brand: "Ohuhu", bit: 11 },
+    { key: "ohuhu-skin",  label: "Ohuhu 36 Skin / Portrait",      brand: "Ohuhu", bit: 12 },
+    { key: "ohuhu-grey",  label: "Ohuhu 36 Grey Tones",           brand: "Ohuhu", bit: 13 },
+    { key: "copic-12",    label: "Copic Sketch 12 Basic",         brand: "Copic", bit: -1 },
+    { key: "copic-skin",  label: "Copic Earth & Skin (E)",        brand: "Copic", bit: -2 },
+    { key: "copic-grays", label: "Copic All Grays (C/N/T/W)",     brand: "Copic", bit: -3 }
+  ];
+
+  const COPIC_12 = new Set(["V09","RV11","R08","YR04","Y13","YG03","G17","B14","B29","B39","E09","100"]);
 
   function getFamily(code) {
     const c = String(code || "").toUpperCase();
     if (/^(0|100|110|120|BK)/.test(c)) return "Special";
     if (/^(FB|FG|FR|FV|FY)/.test(c)) return "Fluorescent";
-    if (/^(C-|N-|T-|W-|CG|NG|WG|GG|MG|RG)/.test(c)) return "Grays";
+    if (/^(C-|N-|T-|W-|CG|NG|WG|GG|MG|RG|BGY|YGY)/.test(c)) return "Grays";
     if (/^(BV)/.test(c)) return "Blue-Violet";
     if (/^(RV)/.test(c)) return "Red-Violet";
     if (/^(YR)/.test(c)) return "Yellow-Red";
@@ -919,7 +1041,7 @@ button { cursor: pointer; border: none; background: none; }
     if (/^(BG)/.test(c)) return "Blue-Green";
     if (/^(BR|E)/.test(c)) return "Earth & Skin";
     if (/^(PB|B)/.test(c)) return "Blue";
-    if (/^(V)/.test(c)) return "Violet";
+    if (/^(V|P)/.test(c)) return "Violet";
     if (/^(R)/.test(c)) return "Red";
     if (/^(Y)/.test(c)) return "Yellow";
     if (/^(G)/.test(c)) return "Green";
@@ -929,17 +1051,27 @@ button { cursor: pointer; border: none; background: none; }
   const BASE_MARKERS = [];
   COPIC_RAW.split(";").forEach(row => {
     const [code, name, hex] = row.split("|");
-    BASE_MARKERS.push({ id: "C:" + code, brand: "Copic", code, newCode: "", name, hex: "#" + hex, family: getFamily(code), setMask: 0 });
+    BASE_MARKERS.push({
+      id: "C:" + code, brand: "Copic", code, newCode: "", oldHon: "", oldOahu: "", oldKaala: "",
+      name, hex: "#" + hex, family: getFamily(code), setMask: 0
+    });
   });
   OHUHU_RAW.split(";").forEach(row => {
-    const [code, newCode, name, hex, mask] = row.split("|");
-    BASE_MARKERS.push({ id: "O:" + code, brand: "Ohuhu", code, newCode: newCode || "", name, hex: "#" + hex, family: getFamily(code), setMask: parseInt(mask, 10) || 0 });
+    const [newCode, oldHon, oldOahu, oldKaala, name, hex, mask] = row.split("|");
+    const id = oldHon ? ("O:" + oldHon) : ("ON:" + newCode);
+    const primaryClassic = oldHon || oldOahu || oldKaala || newCode;
+    BASE_MARKERS.push({
+      id, brand: "Ohuhu", code: primaryClassic, newCode, oldHon, oldOahu, oldKaala,
+      name, hex: "#" + hex, family: getFamily(newCode), setMask: parseInt(mask, 10) || 0
+    });
   });
 
+  // ===== 2. STORAGE & STATE =====
   const K = {
     owned: "inkAndHue_owned_v2", wish: "inkAndHue_wish_v2", custom: "inkAndHue_custom_v2",
     hexMap: "inkAndHue_hexMap_v2", palettes: "inkAndHue_palettes_v2", welcome: "inkAndHue_seenWelcome_v1",
-    mode: "inkAndHue_mode_v1", theme: "inkAndHue_theme_v1", ohuhuNew: "inkAndHue_ohuhuNew_v1"
+    mode: "inkAndHue_mode_v1", theme: "inkAndHue_theme_v1", ohuhuMode: "inkAndHue_ohuhuMode_v1",
+    edits: "inkAndHue_editsSinceBackup_v1", lastBackup: "inkAndHue_lastBackupAt_v1"
   };
 
   function loadJSON(key, fallback) {
@@ -956,34 +1088,104 @@ button { cursor: pointer; border: none; background: none; }
     custom: loadJSON(K.custom, []),
     hexMap: loadJSON(K.hexMap, {}),
     palettes: loadJSON(K.palettes, []),
-    ohuhuNew: loadJSON(K.ohuhuNew, false),
+    ohuhuMode: localStorage.getItem(K.ohuhuMode) || "honolulu",
     mode: localStorage.getItem(K.mode) || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"),
     theme: localStorage.getItem(K.theme) || "studio",
     family: "All", limit: 60, colTab: "owned",
     blendIds: ["C:R20", "C:R22", "C:R24", "C:R27"],
     sampleSize: 5, recentPicks: [], domPalette: [],
-    lastPickPx: null, eyeImg: null, eyeFs: false, calId: null
+    lastPickPx: null, eyeImg: null, eyeFs: false, calId: null,
+    cpActiveId: "C:R02", cpEraser: false, cpUsedIds: [], cpUndo: [], cpBaseImg: null
   };
 
   function allMarkers() { return BASE_MARKERS.concat(state.custom); }
   function markerById(id) { return allMarkers().find(m => m.id === id); }
   function markerHex(m) { return state.hexMap[m.id] || m.hex; }
-  function displayCode(m) { return (m.brand === "Ohuhu" && state.ohuhuNew && m.newCode) ? m.newCode : m.code; }
-  function secondaryCode(m) {
-    if (m.brand !== "Ohuhu" || !m.newCode || m.newCode === m.code) return "";
-    return state.ohuhuNew ? ("Old: " + m.code) : ("New: " + m.newCode);
+
+  function matchesBrandFilter(m, brandVal) {
+    if (brandVal === "all") return true;
+    if (brandVal === "Custom") return m.brand === "Custom" || Boolean(m.isCustom);
+    if (brandVal === "Copic") return m.brand === "Copic";
+    if (brandVal === "Ohuhu") return m.brand === "Ohuhu";
+    if (brandVal === "Ohuhu-Honolulu") return m.brand === "Ohuhu" && Boolean(m.oldHon);
+    if (brandVal === "Ohuhu-Oahu") return m.brand === "Ohuhu" && Boolean(m.oldOahu);
+    if (brandVal === "Ohuhu-Kaala") return m.brand === "Ohuhu" && Boolean(m.oldKaala);
+    return m.brand === brandVal;
   }
 
-  function persist() {
+  function displayCode(m) {
+    if (m.brand !== "Ohuhu") return m.code;
+    if (state.ohuhuMode === "new") return m.newCode || m.code;
+    if (state.ohuhuMode === "oahu") return m.oldOahu || m.newCode;
+    if (state.ohuhuMode === "kaala") return m.oldKaala || m.newCode;
+    return m.oldHon || m.newCode;
+  }
+
+  function secondaryCode(m) {
+    if (m.brand !== "Ohuhu") return "";
+    const shown = displayCode(m);
+    if (state.ohuhuMode === "new") {
+      const bits = [];
+      if (m.oldHon && m.oldHon !== shown) bits.push("H:" + m.oldHon);
+      if (m.oldOahu && m.oldOahu !== shown) bits.push("O:" + m.oldOahu);
+      if (m.oldKaala && m.oldKaala !== shown) bits.push("K:" + m.oldKaala);
+      return bits.slice(0, 2).join(" ");
+    }
+    return (m.newCode && m.newCode !== shown) ? ("New: " + m.newCode) : "";
+  }
+
+  function lineTags(m) {
+    if (m.brand !== "Ohuhu") return m.brand;
+    const t = [];
+    if (m.oldHon) t.push("Hon");
+    if (m.oldOahu) t.push("Oahu");
+    if (m.oldKaala) t.push("Kaala");
+    return t.length ? ("Ohuhu · " + t.join("/")) : "Ohuhu";
+  }
+
+  function updateBackupReminderUI() {
+    const edits = parseInt(localStorage.getItem(K.edits) || "0", 10) || 0;
+    const lastTs = parseInt(localStorage.getItem(K.lastBackup) || "0", 10) || 0;
+    const daysAgo = lastTs ? Math.floor((Date.now() - lastTs) / 86400000) : null;
+    const remind = (edits >= 15) || (daysAgo !== null && daysAgo >= 14 && edits > 0);
+
+    document.getElementById("backup-dot-desk").classList.toggle("show", remind);
+    document.getElementById("backup-dot-mob").classList.toggle("show", remind);
+
+    const line = document.getElementById("backup-status-line");
+    if (line) {
+      if (remind) {
+        line.textContent = `${edits} unsaved edits — backup recommended`;
+        line.classList.add("warn");
+      } else if (daysAgo === null) {
+        line.textContent = edits > 0 ? `${edits} edits since start (not backed up yet)` : "Not backed up yet";
+        line.classList.remove("warn");
+      } else if (daysAgo === 0) {
+        line.textContent = "Backed up today";
+        line.classList.remove("warn");
+      } else {
+        line.textContent = `Last backup: ${daysAgo}d ago`;
+        line.classList.remove("warn");
+      }
+    }
+  }
+
+  function persist(countAsEdit = true) {
     saveJSON(K.owned, Array.from(state.owned));
     saveJSON(K.wish, Array.from(state.wish));
     saveJSON(K.custom, state.custom);
     saveJSON(K.hexMap, state.hexMap);
     saveJSON(K.palettes, state.palettes);
-    saveJSON(K.ohuhuNew, state.ohuhuNew);
+    localStorage.setItem(K.ohuhuMode, state.ohuhuMode);
+    if (countAsEdit) {
+      const cur = parseInt(localStorage.getItem(K.edits) || "0", 10) || 0;
+      localStorage.setItem(K.edits, String(cur + 1));
+    }
     updateHeaderCount();
+    updateBackupReminderUI();
   }
 
+  // ===== 3. THEME & MODE =====
   const THEMES = [
     { id: "studio", name: "Warm Studio", dots: ["#FAF8F5", "#C85A32", "#1F1D1A"] },
     { id: "sage",   name: "Matcha Sage", dots: ["#F5F7F4", "#3D7A5A", "#1A241C"] },
@@ -1003,24 +1205,19 @@ button { cursor: pointer; border: none; background: none; }
     const bg = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
     const meta = document.getElementById("meta-theme-color");
     if (meta && bg) meta.setAttribute("content", bg);
-    renderThemeMenu();
-  }
-
-  function renderThemeMenu() {
     document.getElementById("theme-options").innerHTML = THEMES.map(t => `
       <button class="theme-opt ${state.theme === t.id ? "active" : ""}" data-theme-pick="${t.id}">
         <span>${t.name}</span>
         <span class="theme-dots">${t.dots.map(c => `<i style="background:${c}"></i>`).join("")}</span>
-      </button>
-    `).join("");
+      </button>`).join("");
   }
 
+  // ===== 4. COLOR MATH =====
   function hexToRgb(hex) {
     let h = String(hex || "#000000").replace("#", "").trim();
     if (h.length === 3) h = h[0]+h[0]+h[1]+h[1]+h[2]+h[2];
     const n = parseInt(h, 16);
-    if (isNaN(n)) return [0, 0, 0];
-    return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    return isNaN(n) ? [0, 0, 0] : [(n >> 16) & 255, (n >> 8) & 255, n & 255];
   }
   function rgbToHex(r, g, b) {
     return "#" + [r, g, b].map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, "0")).join("").toUpperCase();
@@ -1050,6 +1247,7 @@ button { cursor: pointer; border: none; background: none; }
     toastTimer = setTimeout(() => t.classList.remove("show"), 4000);
   }
 
+  // ===== 5. SWATCH LIBRARY & KIT HELPERS =====
   const FAMILIES = ["All","Red","Red-Violet","Violet","Blue-Violet","Blue","Blue-Green","Green","Yellow-Green","Yellow","Yellow-Red","Earth & Skin","Grays","Fluorescent","Special"];
 
   function renderFamilyChips() {
@@ -1063,20 +1261,41 @@ button { cursor: pointer; border: none; background: none; }
     document.getElementById("owned-count-label").textContent = `${state.owned.size} / ${allMarkers().length} Owned`;
   }
 
+  function getKitMarkers(setKey) {
+    const meta = KIT_META.find(k => k.key === setKey);
+    if (!meta) return [];
+    return allMarkers().filter(m => {
+      if (meta.bit >= 0) return m.brand === "Ohuhu" && Boolean(m.setMask & (1 << meta.bit));
+      if (meta.bit === -1) return m.brand === "Copic" && COPIC_12.has(m.code);
+      if (meta.bit === -2) return m.brand === "Copic" && m.family === "Earth & Skin";
+      if (meta.bit === -3) return m.brand === "Copic" && m.family === "Grays";
+      return false;
+    });
+  }
+
+  function applyQuickSet(setKey) {
+    const items = getKitMarkers(setKey);
+    let added = 0;
+    items.forEach(m => { if (!state.owned.has(m.id)) { state.owned.add(m.id); added++; } });
+    persist(added > 0);
+    renderLibrary();
+    showToast(`Added ${added} new markers (${items.length - added} already owned)`);
+  }
+
   function getFilteredMarkers() {
     const q = document.getElementById("lib-search").value.trim().toLowerCase();
     const brand = document.getElementById("lib-brand").value;
     const status = document.getElementById("lib-status").value;
     return allMarkers().filter(m => {
-      if (brand !== "all") {
-        if (brand === "Custom" && m.brand !== "Custom" && !m.isCustom) return false;
-        if (brand !== "Custom" && m.brand !== brand) return false;
-      }
+      if (!matchesBrandFilter(m, brand)) return false;
       if (state.family !== "All" && m.family !== state.family) return false;
       if (status === "owned" && !state.owned.has(m.id)) return false;
       if (status === "wish" && !state.wish.has(m.id)) return false;
       if (status === "missing" && state.owned.has(m.id)) return false;
-      if (q && !`${m.code} ${m.newCode || ""} ${m.name} ${m.brand} ${m.family}`.toLowerCase().includes(q)) return false;
+      if (q) {
+        const hay = `${m.code} ${m.newCode || ""} ${m.oldHon || ""} ${m.oldOahu || ""} ${m.oldKaala || ""} ${m.name} ${m.brand} ${m.family}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
       return true;
     });
   }
@@ -1093,7 +1312,7 @@ button { cursor: pointer; border: none; background: none; }
       return `
         <div class="swatch-card ${isOwned ? "is-owned" : ""}">
           <div class="swatch-color" style="background:${hex};">
-            <span class="swatch-badge">${m.brand}</span>
+            <span class="swatch-badge">${lineTags(m)}</span>
             <button class="swatch-edit" data-cal="${m.id}" title="Calibrate Hex">&#9998;</button>
           </div>
           <div class="swatch-body">
@@ -1119,29 +1338,45 @@ button { cursor: pointer; border: none; background: none; }
     } else { moreBtn.style.display = "none"; }
   }
 
-  function applyQuickSet(setKey) {
-    let added = 0;
-    const copic12 = new Set(["V09","RV11","R08","YR04","Y13","YG03","G17","B14","B29","B39","E09","100"]);
-    allMarkers().forEach(m => {
-      let match = false;
-      if (setKey === "ohuhu-sweet" && m.brand === "Ohuhu" && (m.setMask & 1)) match = true;
-      if (setKey === "ohuhu-bloss" && m.brand === "Ohuhu" && (m.setMask & 2)) match = true;
-      if (setKey === "ohuhu-mid" && m.brand === "Ohuhu" && (m.setMask & 4)) match = true;
-      if (setKey === "ohuhu-104" && m.brand === "Ohuhu" && (m.setMask & 8)) match = true;
-      if (setKey === "ohuhu-120" && m.brand === "Ohuhu" && (m.setMask & 16)) match = true;
-      if (setKey === "ohuhu-168" && m.brand === "Ohuhu" && (m.setMask & 32)) match = true;
-      if (setKey === "ohuhu-320" && m.brand === "Ohuhu" && (m.setMask & 64)) match = true;
-      if (setKey === "ohuhu-skin" && m.brand === "Ohuhu" && (m.setMask & 128)) match = true;
-      if (setKey === "ohuhu-grey" && m.brand === "Ohuhu" && (m.setMask & 256)) match = true;
-      if (setKey === "copic-12" && m.brand === "Copic" && copic12.has(m.code)) match = true;
-      if (setKey === "copic-skin" && m.brand === "Copic" && m.family === "Earth & Skin") match = true;
-      if (setKey === "copic-grays" && m.brand === "Copic" && m.family === "Grays") match = true;
-      if (match && !state.owned.has(m.id)) { state.owned.add(m.id); added++; }
+  // ===== 6. SET DUPLICATE ADVISOR =====
+  function renderAdvisorModal() {
+    document.getElementById("adv-owned-total").textContent = state.owned.size;
+    const sortBy = document.getElementById("adv-sort").value;
+    const rows = KIT_META.map(k => {
+      const items = getKitMarkers(k.key);
+      const total = items.length;
+      const dupes = items.filter(m => state.owned.has(m.id)).length;
+      const fresh = total - dupes;
+      const pctNew = total ? Math.round((fresh / total) * 100) : 0;
+      return { ...k, total, dupes, fresh, pctNew };
     });
-    persist(); renderLibrary();
-    showToast(`Added ${added} markers to your Owned collection`);
+    if (sortBy === "value") rows.sort((a, b) => (b.pctNew - a.pctNew) || (b.fresh - a.fresh));
+    else if (sortBy === "new") rows.sort((a, b) => (b.fresh - a.fresh) || (b.pctNew - a.pctNew));
+    else rows.sort((a, b) => b.total - a.total);
+
+    document.getElementById("adv-list").innerHTML = rows.map(r => `
+      <div class="adv-card">
+        <div class="adv-top">
+          <div>
+            <strong style="font-size:14px;">${r.label}</strong>
+            <span style="font-size:11px;color:var(--text-muted);margin-left:6px;">(${r.total} markers)</span>
+          </div>
+          <button class="pill-btn" style="padding:4px 10px;font-size:11.5px;" data-adv-add="${r.key}" ${r.fresh === 0 ? "disabled" : ""}>
+            ${r.fresh === 0 ? "All Owned" : `+ Check Off ${r.fresh} New`}
+          </button>
+        </div>
+        <div class="adv-bar">
+          <div class="adv-bar-new" style="width:${r.pctNew}%;"></div>
+          <div class="adv-bar-dup" style="width:${100 - r.pctNew}%;"></div>
+        </div>
+        <div class="adv-pills">
+          <span class="pill-ok">${r.fresh} New Colors (${r.pctNew}%)</span>
+          <span class="pill-warn">${r.dupes} Duplicates</span>
+        </div>
+      </div>`).join("");
   }
 
+  // ===== 7. COLLECTION MODAL =====
   function renderCollectionModal() {
     document.getElementById("col-tab-owned").textContent = `Owned (${state.owned.size})`;
     document.getElementById("col-tab-wish").textContent = `Wishlist / Low Ink (${state.wish.size})`;
@@ -1155,9 +1390,9 @@ button { cursor: pointer; border: none; background: none; }
 
     const items = allMarkers().filter(m => {
       if (!set.has(m.id)) return false;
-      if (b !== "all" && m.brand !== b && !(b === "Custom" && m.isCustom)) return false;
+      if (!matchesBrandFilter(m, b)) return false;
       if (f !== "all" && m.family !== f) return false;
-      if (q && !`${m.code} ${m.newCode} ${m.name}`.toLowerCase().includes(q)) return false;
+      if (q && !`${m.code} ${m.newCode} ${m.oldHon} ${m.oldOahu} ${m.oldKaala} ${m.name}`.toLowerCase().includes(q)) return false;
       return true;
     });
 
@@ -1171,7 +1406,7 @@ button { cursor: pointer; border: none; background: none; }
         <div class="match-chip" style="background:${markerHex(m)};"></div>
         <div class="match-info">
           <div class="match-title"><span>${displayCode(m)}</span><span style="font-weight:500;color:var(--text-muted);">${m.name}</span></div>
-          <div class="match-sub">${m.brand} &bull; ${m.family}</div>
+          <div class="match-sub">${lineTags(m)} &bull; ${m.family}</div>
         </div>
         <button class="pill-btn" style="padding:5px 10px;font-size:12px;" data-col-move="${m.id}">
           ${state.colTab === "owned" ? "To Wish" : "To Owned"}
@@ -1180,13 +1415,14 @@ button { cursor: pointer; border: none; background: none; }
       </div>`).join("");
   }
 
+  // ===== 8. COLOR MATCHER & PRECISION EYEDROPPER =====
   function findClosestMarkers(hex, limit = 8) {
     const [r, g, b] = hexToRgb(hex);
     const lab = rgbToLab(r, g, b);
     const brand = document.getElementById("match-brand").value;
     const ownedOnly = document.getElementById("match-owned-only").checked;
     const pool = allMarkers().filter(m => {
-      if (brand !== "all" && m.brand !== brand && !(brand === "Custom" && m.isCustom)) return false;
+      if (!matchesBrandFilter(m, brand)) return false;
       if (ownedOnly && !state.owned.has(m.id)) return false;
       return true;
     });
@@ -1215,7 +1451,7 @@ button { cursor: pointer; border: none; background: none; }
             <div class="match-chip" style="background:${markerHex(m)};"></div>
             <div class="match-info">
               <div class="match-title"><span>${displayCode(m)}</span><span style="font-weight:500;">${m.name}</span>${ownedTag}</div>
-              <div class="match-sub">${m.brand} ${secondaryCode(m) ? "&bull; " + secondaryCode(m) : ""}</div>
+              <div class="match-sub">${lineTags(m)} ${secondaryCode(m) ? "&bull; " + secondaryCode(m) : ""}</div>
             </div>
             <span class="delta-pill">${pct}%</span>
             <button class="mini-btn mini-icon" data-blend="${m.id}" title="Add to Blends">+</button>
@@ -1228,7 +1464,7 @@ button { cursor: pointer; border: none; background: none; }
           <div class="match-chip" style="background:${markerHex(m)};"></div>
           <div class="match-info">
             <div class="match-title">${displayCode(m)} &bull; ${m.name}</div>
-            <div class="match-sub">${m.brand} &bull; &Delta;E ${de.toFixed(1)}</div>
+            <div class="match-sub">${lineTags(m)} &bull; &Delta;E ${de.toFixed(1)}</div>
           </div>
         </div>`).join("");
     }
@@ -1351,6 +1587,7 @@ button { cursor: pointer; border: none; background: none; }
   eyeCanvas.addEventListener("pointerup", endEyeDrag);
   eyeCanvas.addEventListener("pointercancel", () => { eyeDragging = false; eyeLoupe.style.display = "none"; });
 
+  // ===== 9. BLENDING STUDIO =====
   function renderBlender() {
     const items = state.blendIds.map(markerById).filter(Boolean);
     const prev = document.getElementById("blend-preview");
@@ -1372,7 +1609,7 @@ button { cursor: pointer; border: none; background: none; }
       </div>`).join("");
 
     const q = document.getElementById("blend-add-search").value.trim().toLowerCase();
-    const sug = (q ? allMarkers().filter(m => `${m.code} ${m.newCode} ${m.name}`.toLowerCase().includes(q)) : allMarkers().slice(0, 12)).slice(0, 12);
+    const sug = (q ? allMarkers().filter(m => `${m.code} ${m.newCode} ${m.oldHon} ${m.oldOahu} ${m.oldKaala} ${m.name}`.toLowerCase().includes(q)) : allMarkers().slice(0, 12)).slice(0, 12);
     document.getElementById("blend-suggestions").innerHTML = sug.map(m => `
       <button class="chip" data-blend="${m.id}" style="display:inline-flex;align-items:center;gap:6px;">
         <span style="width:10px;height:10px;border-radius:50%;background:${markerHex(m)};border:1px solid rgba(0,0,0,.2);"></span>
@@ -1405,6 +1642,241 @@ button { cursor: pointer; border: none; background: none; }
     state.blendIds.push(id); renderBlender(); showToast("Added to Blending Studio");
   }
 
+  // ===== 10. COLORING PAGE TAP-TO-FILL PREVIEW =====
+  const cpCanvas = document.getElementById("cp-canvas");
+  const cpCtx = cpCanvas.getContext("2d", { willReadFrequently: true });
+
+  function updateCpButtons() {
+    const hasImg = Boolean(state.cpBaseImg);
+    document.getElementById("btn-cp-undo").disabled = state.cpUndo.length === 0;
+    document.getElementById("btn-cp-reset").disabled = !hasImg;
+    document.getElementById("btn-cp-save").disabled = !hasImg;
+  }
+
+  function renderCpActiveMarker() {
+    const sw = document.getElementById("cp-active-swatch");
+    const lbl = document.getElementById("cp-active-label");
+    if (state.cpEraser) {
+      sw.style.background = "#FFFFFF";
+      lbl.textContent = "White Paper Eraser (#FFFFFF)";
+      return;
+    }
+    const m = markerById(state.cpActiveId) || allMarkers()[0];
+    if (!m) return;
+    state.cpActiveId = m.id;
+    sw.style.background = markerHex(m);
+    lbl.textContent = `${displayCode(m)} — ${m.name}`;
+  }
+
+  function renderCpUsed() {
+    const wrap = document.getElementById("cp-used-wrap");
+    const items = state.cpUsedIds.map(markerById).filter(Boolean);
+    wrap.style.display = items.length ? "block" : "none";
+    document.getElementById("cp-used-chips").innerHTML = items.map(m => `
+      <button class="chip" data-cp-pick="${m.id}" style="display:inline-flex;align-items:center;gap:5px;">
+        <span style="width:10px;height:10px;border-radius:50%;background:${markerHex(m)};border:1px solid rgba(0,0,0,.2);"></span>
+        ${displayCode(m)}
+      </button>`).join("");
+  }
+
+  function renderCpPicker() {
+    const q = document.getElementById("cp-search").value.trim().toLowerCase();
+    const b = document.getElementById("cp-brand").value;
+    const ownedOnly = document.getElementById("cp-owned-only").checked;
+    const pool = allMarkers().filter(m => {
+      if (!matchesBrandFilter(m, b)) return false;
+      if (ownedOnly && !state.owned.has(m.id)) return false;
+      if (q && !`${m.code} ${m.newCode} ${m.oldHon} ${m.oldOahu} ${m.oldKaala} ${m.name}`.toLowerCase().includes(q)) return false;
+      return true;
+    }).slice(0, 96);
+
+    const grid = document.getElementById("cp-picker-grid");
+    if (!pool.length) {
+      grid.innerHTML = `<div style="grid-column:1/-1;padding:16px;text-align:center;font-size:12px;color:var(--text-muted);">No markers match filter.</div>`;
+      return;
+    }
+    grid.innerHTML = pool.map(m => `
+      <button class="cp-swatch-btn ${!state.cpEraser && state.cpActiveId === m.id ? "active" : ""}" data-cp-pick="${m.id}" title="${m.name}">
+        <span class="cp-swatch-dot" style="background:${markerHex(m)};"></span>
+        <span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700;">${displayCode(m)}</span>
+      </button>`).join("");
+  }
+
+  function drawDemoColoringPage() {
+    const W = 720, H = 560;
+    cpCanvas.width = W; cpCanvas.height = H;
+    cpCtx.fillStyle = "#FFFFFF";
+    cpCtx.fillRect(0, 0, W, H);
+    cpCtx.strokeStyle = "#181818";
+    cpCtx.lineWidth = 6;
+    cpCtx.lineCap = "round";
+    cpCtx.lineJoin = "round";
+
+    // Cozy framed backdrop
+    cpCtx.strokeRect(24, 24, W - 48, H - 48);
+
+    // Table surface line
+    cpCtx.beginPath(); cpCtx.moveTo(24, 415); cpCtx.lineTo(W - 24, 415); cpCtx.stroke();
+
+    // Window & Sun / Clouds in background
+    cpCtx.beginPath(); cpCtx.arc(140, 120, 48, 0, Math.PI * 2); cpCtx.fillStyle = "#FFFFFF"; cpCtx.fill(); cpCtx.stroke();
+    cpCtx.beginPath(); cpCtx.arc(540, 118, 34, 0, Math.PI * 2); cpCtx.arc(578, 112, 40, 0, Math.PI * 2); cpCtx.arc(616, 122, 30, 0, Math.PI * 2);
+    cpCtx.closePath(); cpCtx.fill(); cpCtx.stroke();
+
+    // Teacup saucer
+    cpCtx.beginPath(); cpCtx.ellipse(360, 422, 165, 34, 0, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
+
+    // Teacup handle
+    cpCtx.beginPath(); cpCtx.arc(478, 322, 46, -Math.PI * 0.45, Math.PI * 0.45); cpCtx.stroke();
+    cpCtx.beginPath(); cpCtx.arc(478, 322, 26, -Math.PI * 0.42, Math.PI * 0.42); cpCtx.stroke();
+
+    // Teacup body
+    cpCtx.beginPath();
+    cpCtx.moveTo(240, 260);
+    cpCtx.quadraticCurveTo(245, 418, 360, 418);
+    cpCtx.quadraticCurveTo(475, 418, 480, 260);
+    cpCtx.closePath();
+    cpCtx.fill(); cpCtx.stroke();
+
+    // Decorative band on cup
+    cpCtx.beginPath(); cpCtx.moveTo(246, 315); cpCtx.quadraticCurveTo(360, 336, 474, 315); cpCtx.stroke();
+    cpCtx.beginPath(); cpCtx.moveTo(258, 355); cpCtx.quadraticCurveTo(360, 376, 462, 355); cpCtx.stroke();
+
+    // Heart emblem on cup
+    cpCtx.beginPath();
+    cpCtx.moveTo(360, 365);
+    cpCtx.bezierCurveTo(334, 346, 332, 320, 350, 320);
+    cpCtx.bezierCurveTo(356, 320, 360, 326, 360, 330);
+    cpCtx.bezierCurveTo(360, 326, 364, 320, 370, 320);
+    cpCtx.bezierCurveTo(388, 320, 386, 346, 360, 365);
+    cpCtx.closePath(); cpCtx.fill(); cpCtx.stroke();
+
+    // Cup rim & tea surface
+    cpCtx.beginPath(); cpCtx.ellipse(360, 260, 120, 24, 0, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
+
+    // Botanical leaves & flower sprouting above cup
+    const drawLeaf = (cx, cy, rx, ry, rot) => {
+      cpCtx.save(); cpCtx.translate(cx, cy); cpCtx.rotate(rot);
+      cpCtx.beginPath(); cpCtx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
+      cpCtx.restore();
+    };
+    drawLeaf(270, 200, 44, 22, -0.55);
+    drawLeaf(450, 200, 44, 22, 0.55);
+    drawLeaf(305, 148, 38, 19, -0.95);
+    drawLeaf(415, 148, 38, 19, 0.95);
+
+    // Center flower petals
+    for (let i = 0; i < 6; i++) {
+      const ang = (i * Math.PI) / 3;
+      drawLeaf(360 + Math.cos(ang) * 34, 178 + Math.sin(ang) * 34, 22, 16, ang);
+    }
+    cpCtx.beginPath(); cpCtx.arc(360, 178, 20, 0, Math.PI * 2); cpCtx.fill(); cpCtx.stroke();
+
+    state.cpBaseImg = cpCtx.getImageData(0, 0, W, H);
+    state.cpUndo = [];
+    state.cpUsedIds = [];
+    updateCpButtons();
+    renderCpUsed();
+  }
+
+  function loadColoringImage(src) {
+    const img = new Image();
+    img.onload = () => {
+      const maxDim = 960;
+      const ratio = Math.min(maxDim / img.naturalWidth, maxDim / img.naturalHeight, 1);
+      cpCanvas.width = Math.max(1, Math.round(img.naturalWidth * ratio));
+      cpCanvas.height = Math.max(1, Math.round(img.naturalHeight * ratio));
+      cpCtx.fillStyle = "#FFFFFF";
+      cpCtx.fillRect(0, 0, cpCanvas.width, cpCanvas.height);
+      cpCtx.drawImage(img, 0, 0, cpCanvas.width, cpCanvas.height);
+      state.cpBaseImg = cpCtx.getImageData(0, 0, cpCanvas.width, cpCanvas.height);
+      state.cpUndo = [];
+      state.cpUsedIds = [];
+      updateCpButtons();
+      renderCpUsed();
+      showToast("Coloring page loaded — tap any white area to fill!");
+    };
+    img.src = src;
+  }
+
+  function floodFill(startX, startY, fillRgb, tol) {
+    const w = cpCanvas.width, h = cpCanvas.height;
+    const imgData = cpCtx.getImageData(0, 0, w, h);
+    const data = imgData.data;
+    const startIdx = (startY * w + startX) * 4;
+    const sr = data[startIdx], sg = data[startIdx + 1], sb = data[startIdx + 2];
+
+    // Guard against accidentally tapping a black outline
+    if (0.299 * sr + 0.587 * sg + 0.114 * sb < 72) {
+      showToast("Tapped an outline — tap inside an open area");
+      return false;
+    }
+    if (Math.abs(sr - fillRgb[0]) < 4 && Math.abs(sg - fillRgb[1]) < 4 && Math.abs(sb - fillRgb[2]) < 4) return false;
+
+    state.cpUndo.push(cpCtx.getImageData(0, 0, w, h));
+    if (state.cpUndo.length > 20) state.cpUndo.shift();
+
+    const visited = new Uint8Array(w * h);
+    const stack = [startX, startY];
+    const [fr, fg, fb] = fillRgb;
+    const tolSq = tol * tol * 3;
+
+    function match(pos) {
+      const idx = pos * 4;
+      const dr = data[idx] - sr, dg = data[idx + 1] - sg, db = data[idx + 2] - sb;
+      return (dr * dr + dg * dg + db * db) <= tolSq;
+    }
+
+    while (stack.length) {
+      const y = stack.pop();
+      let x = stack.pop();
+      let pos = y * w + x;
+      while (x >= 0 && !visited[pos] && match(pos)) { x--; pos--; }
+      x++; pos++;
+      let spanAbove = false, spanBelow = false;
+      while (x < w && !visited[pos] && match(pos)) {
+        visited[pos] = 1;
+        const idx = pos * 4;
+        data[idx] = fr; data[idx + 1] = fg; data[idx + 2] = fb; data[idx + 3] = 255;
+
+        if (y > 0) {
+          const up = pos - w;
+          const okUp = !visited[up] && match(up);
+          if (!spanAbove && okUp) { stack.push(x, y - 1); spanAbove = true; }
+          else if (spanAbove && !okUp) spanAbove = false;
+        }
+        if (y < h - 1) {
+          const dn = pos + w;
+          const okDn = !visited[dn] && match(dn);
+          if (!spanBelow && okDn) { stack.push(x, y + 1); spanBelow = true; }
+          else if (spanBelow && !okDn) spanBelow = false;
+        }
+        x++; pos++;
+      }
+    }
+    cpCtx.putImageData(imgData, 0, 0);
+    return true;
+  }
+
+  cpCanvas.addEventListener("pointerdown", e => {
+    if (!state.cpBaseImg) return;
+    const rect = cpCanvas.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    const x = Math.max(0, Math.min(cpCanvas.width - 1, Math.floor(((e.clientX - rect.left) / rect.width) * cpCanvas.width)));
+    const y = Math.max(0, Math.min(cpCanvas.height - 1, Math.floor(((e.clientY - rect.top) / rect.height) * cpCanvas.height)));
+    const tol = parseInt(document.getElementById("cp-tolerance").value, 10) || 38;
+    const fillHex = state.cpEraser ? "#FFFFFF" : markerHex(markerById(state.cpActiveId) || allMarkers()[0]);
+    const ok = floodFill(x, y, hexToRgb(fillHex), tol);
+    if (ok) {
+      if (!state.cpEraser && state.cpActiveId && !state.cpUsedIds.includes(state.cpActiveId)) {
+        state.cpUsedIds.push(state.cpActiveId);
+        renderCpUsed();
+      }
+      updateCpButtons();
+    }
+  });
+
+  // ===== 11. EXPORTS WITH SHAPES (TILES, CIRCLES, HEARTS, HEXAGONS) =====
   function getExportMarkers() {
     const scope = document.getElementById("exp-scope").value;
     if (scope === "owned") return allMarkers().filter(m => state.owned.has(m.id));
@@ -1421,7 +1893,37 @@ button { cursor: pointer; border: none; background: none; }
 
   function pdfEscape(s) { return String(s).replace(/[^\x20-\x7E]/g, "").replace(/([\\()])/g, "\\$1"); }
 
-  function generatePurePDF(markers, blankMode) {
+  function pdfShapePath(shape, x, y, w, h) {
+    const f = n => n.toFixed(2);
+    if (shape === "circle") {
+      const cx = x + w / 2, cy = y + h / 2, r = Math.min(w, h) * 0.46, k = r * 0.55228;
+      return `${f(cx)} ${f(cy + r)} m ` +
+        `${f(cx + k)} ${f(cy + r)} ${f(cx + r)} ${f(cy + k)} ${f(cx + r)} ${f(cy)} c ` +
+        `${f(cx + r)} ${f(cy - k)} ${f(cx + k)} ${f(cy - r)} ${f(cx)} ${f(cy - r)} c ` +
+        `${f(cx - k)} ${f(cy - r)} ${f(cx - r)} ${f(cy - k)} ${f(cx - r)} ${f(cy)} c ` +
+        `${f(cx - r)} ${f(cy + k)} ${f(cx - k)} ${f(cy + r)} ${f(cx)} ${f(cy + r)} c h`;
+    }
+    if (shape === "hex") {
+      const cx = x + w / 2, cy = y + h / 2, r = Math.min(w, h) * 0.48;
+      let pts = [];
+      for (let i = 0; i < 6; i++) {
+        const a = (Math.PI / 3) * i - Math.PI / 6;
+        pts.push(`${f(cx + r * Math.cos(a))} ${f(cy + r * Math.sin(a))}`);
+      }
+      return `${pts[0]} m ` + pts.slice(1).map(p => p + " l").join(" ") + " h";
+    }
+    if (shape === "heart") {
+      const cx = x + w / 2, s = Math.min(w, h) * 0.44, by = y + h * 0.14;
+      return `${f(cx)} ${f(by)} m ` +
+        `${f(cx - s * 1.15)} ${f(by + s * 0.65)} ${f(cx - s * 1.1)} ${f(by + s * 1.65)} ${f(cx - s * 0.5)} ${f(by + s * 1.65)} c ` +
+        `${f(cx - s * 0.2)} ${f(by + s * 1.65)} ${f(cx)} ${f(by + s * 1.38)} ${f(cx)} ${f(by + s * 1.25)} c ` +
+        `${f(cx)} ${f(by + s * 1.38)} ${f(cx + s * 0.2)} ${f(by + s * 1.65)} ${f(cx + s * 0.5)} ${f(by + s * 1.65)} c ` +
+        `${f(cx + s * 1.1)} ${f(by + s * 1.65)} ${f(cx + s * 1.15)} ${f(by + s * 0.65)} ${f(cx)} ${f(by)} c h`;
+    }
+    return `${f(x)} ${f(y)} ${f(w)} ${f(h)} re`;
+  }
+
+  function generatePurePDF(markers, blankMode, shape) {
     if (!markers.length) { showToast("No markers in selected scope"); return; }
     const cols = 5, rows = 8, perPage = cols * rows, pages = [];
     for (let i = 0; i < markers.length; i += perPage) pages.push(markers.slice(i, i + perPage));
@@ -1432,19 +1934,19 @@ button { cursor: pointer; border: none; background: none; }
     const pageIds = [];
 
     pages.forEach((chunk, pIdx) => {
-      let stream = `BT /F2 15 Tf 42 752 Td (Ink & Hue - ${blankMode ? "Blank Swatch Sheet" : "Color Swatch Sheet"}) Tj ET\n`;
-      stream += `BT /F1 9 Tf 42 736 Td (Page ${pIdx + 1} of ${pages.length}  |  ${markers.length} Markers) Tj ET\n`;
+      let stream = `BT /F2 15 Tf 42 752 Td (Ink & Hue - ${blankMode ? "Blank" : "Colored"} Swatch Sheet) Tj ET\n`;
+      stream += `BT /F1 9 Tf 42 736 Td (Page ${pIdx + 1} of ${pages.length}  |  ${markers.length} Markers  |  Shape: ${shape}) Tj ET\n`;
       const startX = 42, startY = 716, cellW = 102, cellH = 82, gapX = 6, gapY = 6;
       chunk.forEach((m, idx) => {
         const c = idx % cols, r = Math.floor(idx / cols);
         const x = startX + c * (cellW + gapX), y = startY - (r + 1) * cellH - r * gapY;
-        stream += `0.82 0.80 0.77 RG 0.7 w ${x} ${y} ${cellW} ${cellH} re S\n`;
-        const swY = y + 32, swH = 44;
+        stream += `0.84 0.82 0.79 RG 0.6 w ${x} ${y} ${cellW} ${cellH} re S\n`;
+        const path = pdfShapePath(shape, x + 5, y + 30, cellW - 10, 46);
         if (blankMode) {
-          stream += `1 1 1 rg 0.75 0.75 0.75 RG 0.6 w ${x + 5} ${swY} ${cellW - 10} ${swH} re B\n`;
+          stream += `1 1 1 rg 0.55 0.55 0.55 RG 0.8 w ${path} B\n`;
         } else {
           const [rr, gg, bb] = hexToRgb(markerHex(m)).map(v => (v / 255).toFixed(3));
-          stream += `${rr} ${gg} ${bb} rg ${x + 5} ${swY} ${cellW - 10} ${swH} re f\n`;
+          stream += `${rr} ${gg} ${bb} rg 0.78 0.78 0.78 RG 0.4 w ${path} B\n`;
         }
         stream += `0.12 0.11 0.10 rg\n`;
         stream += `BT /F2 9.5 Tf ${x + 6} ${y + 18} Td (${pdfEscape(displayCode(m))}  [${pdfEscape(m.brand[0])}]) Tj ET\n`;
@@ -1467,45 +1969,87 @@ button { cursor: pointer; border: none; background: none; }
     for (let i = 1; i < offsets.length; i++) pdf += String(offsets[i]).padStart(10, "0") + " 00000 n \n";
     pdf += `trailer\n<< /Size ${objs.length + 1} /Root ${catalogId} 0 R >>\nstartxref\n${xrefStart}\n%%EOF`;
 
-    downloadBlob(new Blob([pdf], { type: "application/pdf" }), `ink-and-hue-${blankMode ? "blank" : "colored"}-swatches.pdf`);
+    downloadBlob(new Blob([pdf], { type: "application/pdf" }), `ink-and-hue-${blankMode ? "blank" : "colored"}-${shape}.pdf`);
     showToast("PDF downloaded!");
   }
 
-  function exportHTML(markers, blankMode) {
+  function svgShapeElement(shape, x, y, w, h, fill, stroke) {
+    if (shape === "circle") {
+      const r = Math.min(w, h) * 0.45;
+      return `<circle cx="${x + w/2}" cy="${y + h/2}" r="${r.toFixed(1)}" fill="${fill}" stroke="${stroke}" stroke-width="1"/>`;
+    }
+    if (shape === "hex") {
+      const cx = x + w/2, cy = y + h/2, r = Math.min(w, h) * 0.47;
+      const pts = [];
+      for (let i = 0; i < 6; i++) {
+        const a = (Math.PI / 3) * i - Math.PI / 6;
+        pts.push(`${(cx + r * Math.cos(a)).toFixed(1)},${(cy + r * Math.sin(a)).toFixed(1)}`);
+      }
+      return `<polygon points="${pts.join(" ")}" fill="${fill}" stroke="${stroke}" stroke-width="1"/>`;
+    }
+    if (shape === "heart") {
+      const cx = x + w/2, top = y + h * 0.14, s = Math.min(w, h) * 0.44;
+      const d = `M ${cx} ${(top + s * 1.75).toFixed(1)} ` +
+        `C ${(cx - s * 1.15).toFixed(1)} ${(top + s * 1.1).toFixed(1)}, ${(cx - s * 1.1).toFixed(1)} ${(top + s * 0.1).toFixed(1)}, ${(cx - s * 0.5).toFixed(1)} ${(top + s * 0.1).toFixed(1)} ` +
+        `C ${(cx - s * 0.18).toFixed(1)} ${(top + s * 0.1).toFixed(1)}, ${cx} ${(top + s * 0.36).toFixed(1)}, ${cx} ${(top + s * 0.5).toFixed(1)} ` +
+        `C ${cx} ${(top + s * 0.36).toFixed(1)}, ${(cx + s * 0.18).toFixed(1)} ${(top + s * 0.1).toFixed(1)}, ${(cx + s * 0.5).toFixed(1)} ${(top + s * 0.1).toFixed(1)} ` +
+        `C ${(cx + s * 1.1).toFixed(1)} ${(top + s * 0.1).toFixed(1)}, ${(cx + s * 1.15).toFixed(1)} ${(top + s * 1.1).toFixed(1)}, ${cx} ${(top + s * 1.75).toFixed(1)} Z`;
+      return `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="1"/>`;
+    }
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${fill}" stroke="${stroke}" stroke-width="1"/>`;
+  }
+
+  function exportHTML(markers, blankMode, shape) {
     if (!markers.length) { showToast("No markers in selected scope"); return; }
-    const cards = markers.map(m => `<div class="cell"><div class="box" style="background:${blankMode ? "#FFFFFF" : markerHex(m)};"></div><div class="code">${displayCode(m)} <small>${m.brand}</small></div><div class="name">${m.name}</div></div>`).join("");
-    const doc = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Ink & Hue Swatch Sheet</title><style>body{font-family:system-ui,sans-serif;margin:20px;color:#1a1a1a}h1{font-size:18px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.cell{border:1px solid #ccc;border-radius:6px;padding:6px;break-inside:avoid}.box{height:38px;border:1px solid #bbb;border-radius:4px;margin-bottom:5px}.code{font-weight:700;font-size:12px}.code small{font-weight:400;color:#666}.name{font-size:10px;color:#555;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media print{body{margin:8mm}}</style></head><body><h1>Ink &amp; Hue &mdash; ${blankMode ? "Blank" : "Colored"} Swatch Sheet (${markers.length})</h1><div class="grid">${cards}</div></body></html>`;
-    downloadBlob(new Blob([doc], { type: "text/html" }), "ink-and-hue-swatches.html");
+    const cards = markers.map(m => {
+      const fill = blankMode ? "#FFFFFF" : markerHex(m);
+      const svg = `<svg viewBox="0 0 100 44" width="100%" height="44" style="display:block;margin-bottom:4px;">${svgShapeElement(shape, 4, 2, 92, 40, fill, blankMode ? "#888" : "#bbb")}</svg>`;
+      return `<div class="cell">${svg}<div class="code">${displayCode(m)} <small>${m.brand}</small></div><div class="name">${m.name}</div></div>`;
+    }).join("");
+    const doc = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Ink & Hue Swatch Sheet</title><style>body{font-family:system-ui,sans-serif;margin:20px;color:#1a1a1a}h1{font-size:18px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.cell{border:1px solid #ccc;border-radius:6px;padding:6px;break-inside:avoid}.code{font-weight:700;font-size:12px}.code small{font-weight:400;color:#666}.name{font-size:10px;color:#555;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media print{body{margin:8mm}}</style></head><body><h1>Ink &amp; Hue &mdash; ${blankMode ? "Blank" : "Colored"} Swatch Sheet (${markers.length})</h1><div class="grid">${cards}</div></body></html>`;
+    downloadBlob(new Blob([doc], { type: "text/html" }), `ink-and-hue-${shape}-swatches.html`);
     showToast("HTML swatch sheet downloaded!");
   }
 
-  function exportSVG(markers, blankMode) {
+  function exportSVG(markers, blankMode, shape) {
     if (!markers.length) { showToast("No markers in selected scope"); return; }
-    const cols = 6, cw = 120, ch = 80, gap = 10, pad = 20;
+    const cols = 6, cw = 120, ch = 84, gap = 10, pad = 20;
     const rows = Math.ceil(markers.length / cols);
     const W = pad * 2 + cols * cw + (cols - 1) * gap, H = pad * 2 + 28 + rows * ch + (rows - 1) * gap;
     const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
     let body = `<rect width="${W}" height="${H}" fill="#FFFFFF"/><text x="${pad}" y="${pad + 14}" font-family="sans-serif" font-size="14" font-weight="700" fill="#1a1a1a">Ink &amp; Hue Swatches (${markers.length})</text>`;
     markers.forEach((m, i) => {
       const x = pad + (i % cols) * (cw + gap), y = pad + 28 + Math.floor(i / cols) * (ch + gap);
-      body += `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="6" fill="#fff" stroke="#ccc"/><rect x="${x+6}" y="${y+6}" width="${cw-12}" height="40" rx="4" fill="${blankMode ? "#FFFFFF" : markerHex(m)}" stroke="#bbb"/><text x="${x+7}" y="${y+60}" font-family="monospace" font-size="11" font-weight="700" fill="#111">${esc(displayCode(m))}</text><text x="${x+7}" y="${y+73}" font-family="sans-serif" font-size="9" fill="#555">${esc(m.name.slice(0,18))}</text>`;
+      const fill = blankMode ? "#FFFFFF" : markerHex(m);
+      body += `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="6" fill="#fff" stroke="#ccc"/>`;
+      body += svgShapeElement(shape, x + 6, y + 6, cw - 12, 44, fill, blankMode ? "#888" : "#bbb");
+      body += `<text x="${x+7}" y="${y+64}" font-family="monospace" font-size="11" font-weight="700" fill="#111">${esc(displayCode(m))}</text>`;
+      body += `<text x="${x+7}" y="${y+77}" font-family="sans-serif" font-size="9" fill="#555">${esc(m.name.slice(0,18))}</text>`;
     });
-    downloadBlob(new Blob([`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${body}</svg>`], { type: "image/svg+xml" }), "ink-and-hue-swatches.svg");
+    downloadBlob(new Blob([`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${body}</svg>`], { type: "image/svg+xml" }), `ink-and-hue-${shape}-swatches.svg`);
     showToast("SVG downloaded!");
   }
 
   function exportCSV(markers) {
     if (!markers.length) { showToast("No markers in selected scope"); return; }
     const esc = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
-    const rows = [["Brand","Code","NewCode","Name","Family","Hex","Owned","Wishlist"].join(",")];
-    markers.forEach(m => rows.push([m.brand, m.code, m.newCode, m.name, m.family, markerHex(m), state.owned.has(m.id) ? "Yes" : "No", state.wish.has(m.id) ? "Yes" : "No"].map(esc).join(",")));
+    const rows = [["Brand","DisplayCode","Ohuhu2025New","HonoluluClassic","OahuClassic","KaalaClassic","Name","Family","Hex","Owned","Wishlist"].join(",")];
+    markers.forEach(m => rows.push([m.brand, displayCode(m), m.newCode, m.oldHon, m.oldOahu, m.oldKaala, m.name, m.family, markerHex(m), state.owned.has(m.id) ? "Yes" : "No", state.wish.has(m.id) ? "Yes" : "No"].map(esc).join(",")));
     downloadBlob(new Blob([rows.join("\n")], { type: "text/csv;charset=utf-8" }), "ink-and-hue-inventory.csv");
     showToast("CSV downloaded!");
   }
 
   function exportJSONBackup() {
-    const payload = { app: "Ink & Hue", version: 2, exportedAt: new Date().toISOString(), owned: Array.from(state.owned), wish: Array.from(state.wish), custom: state.custom, hexMap: state.hexMap, palettes: state.palettes, mode: state.mode, theme: state.theme, ohuhuNew: state.ohuhuNew };
+    const payload = {
+      app: "Ink & Hue", version: 3, exportedAt: new Date().toISOString(),
+      owned: Array.from(state.owned), wish: Array.from(state.wish),
+      custom: state.custom, hexMap: state.hexMap, palettes: state.palettes,
+      mode: state.mode, theme: state.theme, ohuhuMode: state.ohuhuMode
+    };
     downloadBlob(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }), "ink-and-hue-backup.json");
+    localStorage.setItem(K.edits, "0");
+    localStorage.setItem(K.lastBackup, String(Date.now()));
+    updateBackupReminderUI();
     showToast("Backup JSON saved!");
   }
 
@@ -1521,14 +2065,20 @@ button { cursor: pointer; border: none; background: none; }
         if (Array.isArray(d.palettes)) state.palettes = d.palettes;
         if (d.mode === "dark" || d.mode === "light") state.mode = d.mode;
         if (d.theme) state.theme = d.theme;
-        if (typeof d.ohuhuNew === "boolean") state.ohuhuNew = d.ohuhuNew;
-        persist(); applyAppearance(); renderLibrary(); renderBlender();
+        if (d.ohuhuMode) state.ohuhuMode = d.ohuhuMode;
+        else if (typeof d.ohuhuNew === "boolean") state.ohuhuMode = d.ohuhuNew ? "new" : "honolulu";
+        localStorage.setItem(K.edits, "0");
+        localStorage.setItem(K.lastBackup, String(Date.now()));
+        persist(false); applyAppearance();
+        document.getElementById("ohuhu-code-mode").value = state.ohuhuMode;
+        renderLibrary(); renderBlender(); renderCpPicker();
         showToast("Backup restored successfully!");
       } catch (err) { showToast("Invalid backup JSON file"); }
     };
     reader.readAsText(file);
   }
 
+  // ===== 12. NAVIGATION, PWA & HELP MODALS =====
   function openModal(id) { document.getElementById(id).classList.add("open"); }
   function closeModal(id) { document.getElementById(id).classList.remove("open"); }
 
@@ -1539,6 +2089,11 @@ button { cursor: pointer; border: none; background: none; }
     window.scrollTo({ top: 0, behavior: "instant" });
     if (tab === "matcher") setTimeout(fitEyeCanvas, 30);
     if (tab === "blender") renderBlender();
+    if (tab === "coloring") {
+      if (!state.cpBaseImg) drawDemoColoringPage();
+      renderCpActiveMarker();
+      renderCpPicker();
+    }
   }
 
   function updateOnlineStatus(notify) {
@@ -1554,9 +2109,74 @@ button { cursor: pointer; border: none; background: none; }
     }
   }
 
+  const HELP_COPY = {
+    library: {
+      title: "Swatch Library (901 Markers)",
+      body: `<p style="margin:0;">Browse all <strong>358 Copic Sketch</strong> + <strong>543 Ohuhu (Honolulu, Oahu &amp; Kaala)</strong> markers plus your custom markers.</p>
+        <ul style="margin:0;padding-left:18px;display:grid;gap:6px;font-size:13px;color:var(--text-muted);">
+          <li><strong>Ohuhu Code Selector:</strong> Switch cap codes between <em>Honolulu Classic</em>, <em>2025 New</em>, <em>Oahu Classic</em>, and <em>Kaala Classic</em>.</li>
+          <li><strong>+ Own / ☆ Wish:</strong> Track what you own and markers running low on ink.</li>
+          <li><strong>+ / ⇄ / ✎:</strong> Send to Blending Studio, find closest cross-brand match, or calibrate the digital hex to your paper.</li>
+        </ul>`
+    },
+    quicksets: {
+      title: "Quick Check-Off Sets & Advisor",
+      body: `<p style="margin:0;">Tap any retail box button to check off every marker from that exact set as <strong>Owned</strong> in one tap.</p>
+        <p style="margin:0;font-size:13px;color:var(--text-muted);">Use <strong>Set Duplicate Advisor</strong> before buying a new Ohuhu box to see exactly how many new colors vs. duplicates you'll get.</p>`
+    },
+    advisor: {
+      title: "Set Duplicate Advisor",
+      body: `<p style="margin:0;">Compares every major Ohuhu Honolulu retail box (and Copic sets) against the markers you already marked as <strong>Owned</strong>.</p>
+        <p style="margin:0;font-size:13px;color:var(--text-muted);">Sort by <strong>Best Value (% New)</strong> to avoid buying boxes full of duplicates, or tap <strong>+ Check Off</strong> once a new set arrives.</p>`
+    },
+    eyedropper: {
+      title: "Photo Eyedropper",
+      body: `<p style="margin:0;">Upload any photo—or press <strong>Ctrl+V / Cmd+V</strong>—then tap or drag anywhere on the image with the magnifying loupe.</p>
+        <p style="margin:0;font-size:13px;color:var(--text-muted);">Use <strong>1×1 / 5×5 / 11×11</strong> averaging to smooth out photo grain, or tap <strong>Expand Fullscreen</strong> for live top-3 matches.</p>`
+    },
+    matcher: {
+      title: "CIE Lab Color Matcher",
+      body: `<p style="margin:0;">Uses perceptual <strong>CIE Lab (&Delta;E)</strong> math to rank the closest markers to any picked hex color.</p>
+        <p style="margin:0;font-size:13px;color:var(--text-muted);">Turn on <strong>Owned Only</strong> to match strictly from markers already on your desk.</p>`
+    },
+    blender: {
+      title: "Blending Studio",
+      body: `<p style="margin:0;">Test <strong>2 to 5 marker gradients</strong> before touching paper. Use <strong>Sort Light → Dark</strong> to order your blend smoothly and <strong>Save Palette</strong> to keep favorite recipes.</p>`
+    },
+    coloring: {
+      title: "Coloring Page Tap-to-Fill Preview",
+      body: `<p style="margin:0;">Test your marker palette digitally before coloring real paper!</p>
+        <ul style="margin:0;padding-left:18px;display:grid;gap:6px;font-size:13px;color:var(--text-muted);">
+          <li><strong>Upload Line Art:</strong> Load any black-and-white coloring page (or tap <em>Load Demo Page</em>).</li>
+          <li><strong>Tap to Fill:</strong> Pick a marker on the right and tap any enclosed white area to flood-fill it.</li>
+          <li><strong>Tolerance Slider:</strong> Increase slightly if edges leave thin white halos; decrease if ink leaks through faint lines.</li>
+          <li><strong>Used Markers Strip:</strong> Automatically records every code you used—tap <em>Save PNG</em> to keep your color test.</li>
+        </ul>`
+    },
+    exports: {
+      title: "Print & Backup",
+      body: `<p style="margin:0;">Generate print-ready swatch sheets 100% offline in <strong>Tiles, Circles, Hearts, or Hexagons</strong>—either Colored or Blank for hand-swatching.</p>
+        <p style="margin:0;font-size:13px;color:var(--text-muted);">An amber dot appears on this tab after 15+ collection edits to remind you to save a <strong>JSON Backup</strong>.</p>`
+    },
+    collection: {
+      title: "My Marker Collection",
+      body: `<p style="margin:0;">Filter your <strong>Owned</strong> and <strong>Wishlist / Low Ink</strong> markers by brand, Ohuhu line, or family, move items between tabs, or use Clear Tab with instant Undo.</p>`
+    }
+  };
+
+  document.addEventListener("click", e => {
+    const h = e.target.closest("[data-help]");
+    if (!h) return;
+    const item = HELP_COPY[h.dataset.help];
+    if (!item) return;
+    document.getElementById("help-modal-title").textContent = item.title;
+    document.getElementById("help-modal-body").innerHTML = item.body;
+    openModal("modal-help");
+  });
+
   document.addEventListener("DOMContentLoaded", () => {
-    applyAppearance(); renderFamilyChips(); updateHeaderCount();
-    document.getElementById("btn-ohuhu-code-toggle").textContent = state.ohuhuNew ? "Ohuhu: 2025 New Codes" : "Ohuhu: Classic Codes";
+    applyAppearance(); renderFamilyChips(); updateHeaderCount(); updateBackupReminderUI();
+    document.getElementById("ohuhu-code-mode").value = state.ohuhuMode;
     renderLibrary(); renderMatchResults("#D96E4B"); renderBlender();
     if (!localStorage.getItem(K.welcome)) openModal("modal-welcome");
 
@@ -1566,6 +2186,7 @@ button { cursor: pointer; border: none; background: none; }
     window.addEventListener("online", () => updateOnlineStatus(true));
     window.addEventListener("offline", () => updateOnlineStatus(true));
     registerServiceWorker();
+
     document.getElementById("btn-mode-toggle").addEventListener("click", () => { state.mode = state.mode === "dark" ? "light" : "dark"; applyAppearance(); });
 
     const pop = document.getElementById("theme-popover");
@@ -1587,28 +2208,39 @@ button { cursor: pointer; border: none; background: none; }
       if (e.target === bd) { if (bd.id === "modal-welcome") localStorage.setItem(K.welcome, "1"); bd.classList.remove("open"); }
     }));
 
+    // Library
     ["lib-search", "lib-brand", "lib-status"].forEach(id => {
       document.getElementById(id).addEventListener("input", () => { state.limit = 60; renderLibrary(); });
       document.getElementById(id).addEventListener("change", () => { state.limit = 60; renderLibrary(); });
+    });
+    document.getElementById("ohuhu-code-mode").addEventListener("change", e => {
+      state.ohuhuMode = e.target.value;
+      persist(false); renderLibrary(); renderBlender(); renderCpActiveMarker(); renderCpPicker();
+      renderMatchResults(document.getElementById("match-hex-input").value);
     });
     document.getElementById("family-chips").addEventListener("click", e => {
       const b = e.target.closest("[data-fam]");
       if (!b) return;
       state.family = b.dataset.fam; state.limit = 60; renderFamilyChips(); renderLibrary();
     });
-    document.getElementById("btn-ohuhu-code-toggle").addEventListener("click", () => {
-      state.ohuhuNew = !state.ohuhuNew;
-      document.getElementById("btn-ohuhu-code-toggle").textContent = state.ohuhuNew ? "Ohuhu: 2025 New Codes" : "Ohuhu: Classic Codes";
-      persist(); renderLibrary(); renderBlender(); renderMatchResults(document.getElementById("match-hex-input").value);
-    });
     document.querySelectorAll("[data-set]").forEach(b => b.addEventListener("click", () => applyQuickSet(b.dataset.set)));
     document.getElementById("btn-load-more").addEventListener("click", () => { state.limit += 60; renderLibrary(); });
 
+    // Set Advisor
+    document.getElementById("btn-open-advisor").addEventListener("click", () => { renderAdvisorModal(); openModal("modal-advisor"); });
+    document.getElementById("adv-sort").addEventListener("change", renderAdvisorModal);
+    document.getElementById("adv-list").addEventListener("click", e => {
+      const b = e.target.closest("[data-adv-add]");
+      if (!b) return;
+      applyQuickSet(b.dataset.advAdd);
+      renderAdvisorModal();
+    });
+
     document.getElementById("swatch-grid").addEventListener("click", e => {
       const own = e.target.closest("[data-own]");
-      if (own) { const id = own.dataset.own; if (state.owned.has(id)) state.owned.delete(id); else { state.owned.add(id); state.wish.delete(id); } persist(); renderLibrary(); return; }
+      if (own) { const id = own.dataset.own; if (state.owned.has(id)) state.owned.delete(id); else { state.owned.add(id); state.wish.delete(id); } persist(true); renderLibrary(); return; }
       const wish = e.target.closest("[data-wish]");
-      if (wish) { const id = wish.dataset.wish; if (state.wish.has(id)) state.wish.delete(id); else state.wish.add(id); persist(); renderLibrary(); return; }
+      if (wish) { const id = wish.dataset.wish; if (state.wish.has(id)) state.wish.delete(id); else state.wish.add(id); persist(true); renderLibrary(); return; }
       const blend = e.target.closest("[data-blend]");
       if (blend) { addToBlend(blend.dataset.blend); return; }
       const cross = e.target.closest("[data-cross]");
@@ -1616,7 +2248,7 @@ button { cursor: pointer; border: none; background: none; }
         const m = markerById(cross.dataset.cross); if (!m) return;
         document.getElementById("match-brand").value = m.brand === "Copic" ? "Ohuhu" : "Copic";
         switchTab("matcher"); renderMatchResults(markerHex(m));
-        showToast(`Matching ${displayCode(m)} in ${document.getElementById("match-brand").value}`); return;
+        showToast(`Matching ${displayCode(m)} in ${m.brand === "Copic" ? "Ohuhu" : "Copic"}`); return;
       }
       const cal = e.target.closest("[data-cal]");
       if (cal) {
@@ -1629,17 +2261,19 @@ button { cursor: pointer; border: none; background: none; }
       }
     });
 
+    // Hex Calibration
     document.getElementById("hex-cal-picker").addEventListener("input", e => { document.getElementById("hex-cal-input").value = e.target.value.toUpperCase(); });
     document.getElementById("hex-cal-input").addEventListener("input", e => { if (/^#[0-9A-Fa-f]{6}$/.test(e.target.value)) document.getElementById("hex-cal-picker").value = e.target.value; });
     document.getElementById("btn-hex-save").addEventListener("click", () => {
       const val = document.getElementById("hex-cal-input").value.trim().toUpperCase();
       if (!/^#[0-9A-F]{6}$/.test(val)) { showToast("Enter a valid 6-digit hex like #E4A5CB"); return; }
-      state.hexMap[state.calId] = val; persist(); renderLibrary(); renderBlender(); closeModal("modal-hex"); showToast("Swatch calibrated");
+      state.hexMap[state.calId] = val; persist(true); renderLibrary(); renderBlender(); closeModal("modal-hex"); showToast("Swatch calibrated");
     });
     document.getElementById("btn-hex-reset").addEventListener("click", () => {
-      delete state.hexMap[state.calId]; persist(); renderLibrary(); renderBlender(); closeModal("modal-hex"); showToast("Reset to default swatch");
+      delete state.hexMap[state.calId]; persist(true); renderLibrary(); renderBlender(); closeModal("modal-hex"); showToast("Reset to default swatch");
     });
 
+    // Custom Marker
     document.getElementById("btn-add-custom").addEventListener("click", () => openModal("modal-custom"));
     document.getElementById("cust-color").addEventListener("input", e => { document.getElementById("cust-hex").value = e.target.value.toUpperCase(); });
     document.getElementById("cust-hex").addEventListener("input", e => { if (/^#[0-9A-Fa-f]{6}$/.test(e.target.value)) document.getElementById("cust-color").value = e.target.value; });
@@ -1650,12 +2284,13 @@ button { cursor: pointer; border: none; background: none; }
       const hex = document.getElementById("cust-hex").value.trim().toUpperCase();
       if (!code || !name || !/^#[0-9A-F]{6}$/.test(hex)) { showToast("Please fill code, name, and valid hex"); return; }
       const id = "X:" + Date.now();
-      state.custom.push({ id, brand, code, newCode: "", name, hex, family: getFamily(code), setMask: 0, isCustom: true });
-      state.owned.add(id); persist(); renderLibrary(); closeModal("modal-custom");
+      state.custom.push({ id, brand, code, newCode: "", oldHon: "", oldOahu: "", oldKaala: "", name, hex, family: getFamily(code), setMask: 0, isCustom: true });
+      state.owned.add(id); persist(true); renderLibrary(); closeModal("modal-custom");
       document.getElementById("cust-code").value = ""; document.getElementById("cust-name").value = "";
       showToast(`Added ${brand} ${code} to Owned`);
     });
 
+    // Collection Modal
     document.getElementById("btn-open-collection").addEventListener("click", () => { renderCollectionModal(); openModal("modal-collection"); });
     document.getElementById("col-tab-owned").addEventListener("click", () => { state.colTab = "owned"; renderCollectionModal(); });
     document.getElementById("col-tab-wish").addEventListener("click", () => { state.colTab = "wish"; renderCollectionModal(); });
@@ -1668,23 +2303,24 @@ button { cursor: pointer; border: none; background: none; }
       if (mv) {
         const id = mv.dataset.colMove;
         if (state.colTab === "owned") { state.owned.delete(id); state.wish.add(id); } else { state.wish.delete(id); state.owned.add(id); }
-        persist(); renderCollectionModal(); renderLibrary(); return;
+        persist(true); renderCollectionModal(); renderLibrary(); return;
       }
       const dl = e.target.closest("[data-col-del]");
-      if (dl) { const id = dl.dataset.colDel; if (state.colTab === "owned") state.owned.delete(id); else state.wish.delete(id); persist(); renderCollectionModal(); renderLibrary(); }
+      if (dl) { const id = dl.dataset.colDel; if (state.colTab === "owned") state.owned.delete(id); else state.wish.delete(id); persist(true); renderCollectionModal(); renderLibrary(); }
     });
     document.getElementById("btn-col-clear").addEventListener("click", () => {
       const target = state.colTab;
       const backup = Array.from(target === "owned" ? state.owned : state.wish);
       if (!backup.length) return;
       if (target === "owned") state.owned.clear(); else state.wish.clear();
-      persist(); renderCollectionModal(); renderLibrary();
+      persist(true); renderCollectionModal(); renderLibrary();
       showToast(`Cleared ${backup.length} markers`, "Undo", () => {
         backup.forEach(id => (target === "owned" ? state.owned : state.wish).add(id));
-        persist(); renderCollectionModal(); renderLibrary();
+        persist(false); renderCollectionModal(); renderLibrary();
       });
     });
 
+    // Matcher & Eyedropper
     document.getElementById("match-color-picker").addEventListener("input", e => renderMatchResults(e.target.value));
     document.getElementById("match-hex-input").addEventListener("input", e => { if (/^#[0-9A-Fa-f]{6}$/.test(e.target.value)) renderMatchResults(e.target.value); });
     document.getElementById("match-brand").addEventListener("change", () => renderMatchResults(document.getElementById("match-hex-input").value));
@@ -1694,7 +2330,6 @@ button { cursor: pointer; border: none; background: none; }
       state.sampleSize = parseInt(btn.dataset.sample, 10);
       document.querySelectorAll("[data-sample]").forEach(x => x.classList.toggle("active", parseInt(x.dataset.sample, 10) === state.sampleSize));
     }));
-
     document.getElementById("eye-file").addEventListener("change", e => {
       const f = e.target.files[0]; if (!f) return;
       const r = new FileReader(); r.onload = () => loadEyeImage(r.result); r.readAsDataURL(f); e.target.value = "";
@@ -1727,7 +2362,6 @@ button { cursor: pointer; border: none; background: none; }
       setTimeout(fitEyeCanvas, 30);
     });
     window.addEventListener("resize", fitEyeCanvas);
-
     document.getElementById("dom-palette-dots").addEventListener("click", e => { const b = e.target.closest("[data-pick-hex]"); if (b) renderMatchResults(b.dataset.pickHex); });
     document.getElementById("recent-picks-dots").addEventListener("click", e => { const b = e.target.closest("[data-pick-hex]"); if (b) renderMatchResults(b.dataset.pickHex); });
     document.getElementById("btn-send-dom-blends").addEventListener("click", () => {
@@ -1737,6 +2371,7 @@ button { cursor: pointer; border: none; background: none; }
       if (ids.length) { state.blendIds = ids; switchTab("blender"); showToast("Loaded photo palette into Blending Studio"); }
     });
 
+    // Blender
     document.getElementById("blend-add-search").addEventListener("input", renderBlender);
     document.getElementById("blend-suggestions").addEventListener("click", e => { const b = e.target.closest("[data-blend]"); if (b) addToBlend(b.dataset.blend); });
     document.getElementById("blend-slots").addEventListener("click", e => { const b = e.target.closest("[data-blend-rm]"); if (b) { state.blendIds.splice(parseInt(b.dataset.blendRm, 10), 1); renderBlender(); } });
@@ -1749,16 +2384,62 @@ button { cursor: pointer; border: none; background: none; }
       if (!state.blendIds.length) { showToast("Add at least 1 marker first"); return; }
       const name = prompt("Name this palette recipe:", "My Blend " + (state.palettes.length + 1));
       if (!name) return;
-      state.palettes.unshift({ name: name.trim(), ids: [...state.blendIds] }); persist(); renderBlender(); showToast("Palette saved!");
+      state.palettes.unshift({ name: name.trim(), ids: [...state.blendIds] }); persist(true); renderBlender(); showToast("Palette saved!");
     });
     document.getElementById("saved-palettes").addEventListener("click", e => {
       const ld = e.target.closest("[data-pal-load]"); if (ld) { state.blendIds = [...state.palettes[parseInt(ld.dataset.palLoad, 10)].ids]; renderBlender(); return; }
-      const dl = e.target.closest("[data-pal-del]"); if (dl) { state.palettes.splice(parseInt(dl.dataset.palDel, 10), 1); persist(); renderBlender(); }
+      const dl = e.target.closest("[data-pal-del]"); if (dl) { state.palettes.splice(parseInt(dl.dataset.palDel, 10), 1); persist(true); renderBlender(); }
     });
 
-    document.getElementById("btn-exp-pdf").addEventListener("click", () => generatePurePDF(getExportMarkers(), document.getElementById("exp-fill").value === "blank"));
-    document.getElementById("btn-exp-html").addEventListener("click", () => exportHTML(getExportMarkers(), document.getElementById("exp-fill").value === "blank"));
-    document.getElementById("btn-exp-svg").addEventListener("click", () => exportSVG(getExportMarkers(), document.getElementById("exp-fill").value === "blank"));
+    // Coloring Page Preview
+    document.getElementById("cp-file").addEventListener("change", e => {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader(); r.onload = () => loadColoringImage(r.result); r.readAsDataURL(f); e.target.value = "";
+    });
+    document.getElementById("btn-cp-demo").addEventListener("click", () => { drawDemoColoringPage(); showToast("Demo coloring page loaded!"); });
+    document.getElementById("btn-cp-undo").addEventListener("click", () => {
+      if (!state.cpUndo.length) return;
+      cpCtx.putImageData(state.cpUndo.pop(), 0, 0);
+      updateCpButtons();
+    });
+    document.getElementById("btn-cp-reset").addEventListener("click", () => {
+      if (!state.cpBaseImg) return;
+      cpCtx.putImageData(state.cpBaseImg, 0, 0);
+      state.cpUndo = []; state.cpUsedIds = [];
+      updateCpButtons(); renderCpUsed();
+    });
+    document.getElementById("btn-cp-save").addEventListener("click", () => {
+      cpCanvas.toBlob(blob => { if (blob) downloadBlob(blob, "ink-and-hue-coloring-preview.png"); showToast("PNG saved!"); });
+    });
+    document.getElementById("btn-cp-eraser").addEventListener("click", () => {
+      state.cpEraser = !state.cpEraser;
+      renderCpActiveMarker(); renderCpPicker();
+    });
+    ["cp-search", "cp-brand", "cp-owned-only"].forEach(id => {
+      document.getElementById(id).addEventListener("input", renderCpPicker);
+      document.getElementById(id).addEventListener("change", renderCpPicker);
+    });
+    document.getElementById("cp-picker-grid").addEventListener("click", e => {
+      const b = e.target.closest("[data-cp-pick]"); if (!b) return;
+      state.cpEraser = false; state.cpActiveId = b.dataset.cpPick;
+      renderCpActiveMarker(); renderCpPicker();
+    });
+    document.getElementById("cp-used-chips").addEventListener("click", e => {
+      const b = e.target.closest("[data-cp-pick]"); if (!b) return;
+      state.cpEraser = false; state.cpActiveId = b.dataset.cpPick;
+      renderCpActiveMarker(); renderCpPicker();
+    });
+    document.getElementById("btn-cp-to-blends").addEventListener("click", () => {
+      if (!state.cpUsedIds.length) return;
+      state.blendIds = state.cpUsedIds.slice(0, 5);
+      switchTab("blender");
+      showToast("Loaded coloring markers into Blending Studio");
+    });
+
+    // Exports
+    document.getElementById("btn-exp-pdf").addEventListener("click", () => generatePurePDF(getExportMarkers(), document.getElementById("exp-fill").value === "blank", document.getElementById("exp-shape").value));
+    document.getElementById("btn-exp-html").addEventListener("click", () => exportHTML(getExportMarkers(), document.getElementById("exp-fill").value === "blank", document.getElementById("exp-shape").value));
+    document.getElementById("btn-exp-svg").addEventListener("click", () => exportSVG(getExportMarkers(), document.getElementById("exp-fill").value === "blank", document.getElementById("exp-shape").value));
     document.getElementById("btn-exp-csv").addEventListener("click", () => exportCSV(getExportMarkers()));
     document.getElementById("btn-exp-json").addEventListener("click", exportJSONBackup);
     document.getElementById("imp-json-file").addEventListener("change", e => { if (e.target.files[0]) importJSONBackup(e.target.files[0]); e.target.value = ""; });
